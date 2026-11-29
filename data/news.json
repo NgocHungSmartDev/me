@@ -1,6 +1,6 @@
 {
   "monitoringStartedAt": "2026-09-28T00:17:35.319Z",
-  "updatedAt": "2026-11-28T20:27:52.993Z",
+  "updatedAt": "2026-11-29T01:32:00.652Z",
   "sources": {
     "kongehuset": {
       "name": "Kongehuset",
@@ -522,24 +522,24 @@
       "titleVi": "Đón tiếp và ăn tối cho các lãnh sự danh dự của Đan Mạch tại Hoa Kỳ"
     },
     {
+      "id": "https://nyheder.tv2.dk/udland/2026-11-28-han-gik-viralt-under-corona-og-samlede-flere-millioner-ind-nu-er-fonden-blevet-oploest",
+      "source": "tv2",
+      "title": "Han gik viralt under corona og samlede flere millioner ind – nu er fonden blevet opløst",
+      "url": "https://nyheder.tv2.dk/udland/2026-11-28-han-gik-viralt-under-corona-og-samlede-flere-millioner-ind-nu-er-fonden-blevet-oploest",
+      "date": "28/11/2026",
+      "type": "Udland",
+      "firstSeenAt": "2026-11-29T01:32:00.652Z",
+      "titleVi": "Ông trở nên nổi tiếng trên mạng xã hội trong thời kỳ đại dịch COVID-19 và quyên góp được hàng triệu đô la – giờ đây, quỹ đã bị giải thể"
+    },
+    {
       "id": "https://nyheder.tv2.dk/live/kort-nyt",
       "source": "tv2",
-      "title": "Belarus blokerer Spotify",
+      "title": "Arabisk parti i Israel betegner Hamas som terrorgruppe",
       "url": "https://nyheder.tv2.dk/live/kort-nyt",
       "date": "—",
       "type": "Live",
       "firstSeenAt": "2026-09-28T00:30:42.330Z",
-      "titleVi": "Belarus chặn Spotify"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/samfund/2026-11-28-bedemaend-underviser-konfirmander-om-doeden",
-      "source": "tv2",
-      "title": "Bedemænd underviser konfirmander om døden",
-      "url": "https://nyheder.tv2.dk/samfund/2026-11-28-bedemaend-underviser-konfirmander-om-doeden",
-      "date": "28/11/2026",
-      "type": "Samfund",
-      "firstSeenAt": "2026-11-28T20:27:52.993Z",
-      "titleVi": "Nhân viên nhà tang lễ giảng dạy cho các em chuẩn bị lễ rửa tội về cái chết"
+      "titleVi": "Đảng Ả Rập ở Israel gọi Hamas là một nhóm khủng bố"
     },
     {
       "id": "https://nyheder.tv2.dk/live/2024-09-08-seneste-nyt-om-krigen-i-ukraine-70b1d6cc-0720-404e-9878-45546e1999e7",
@@ -550,6 +550,36 @@
       "type": "Live",
       "firstSeenAt": "2026-09-28T00:30:42.330Z",
       "titleVi": "Giảng viên đại học gọi cuộc phỏng vấn Zelensky là \"rất thú vị\""
+    },
+    {
+      "id": "https://nyheder.tv2.dk/udland/2026-11-28-soendag-kan-en-af-europas-sidste-roede-bastioner-falde",
+      "source": "tv2",
+      "title": "Søndag kan en af Europas sidste røde bastioner falde",
+      "url": "https://nyheder.tv2.dk/udland/2026-11-28-soendag-kan-en-af-europas-sidste-roede-bastioner-falde",
+      "date": "28/11/2026",
+      "type": "Udland",
+      "firstSeenAt": "2026-11-29T01:32:00.652Z",
+      "titleVi": "Chủ nhật này, một trong những thành trì đỏ cuối cùng của châu Âu có thể sụp đổ"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/krimi/2026-11-28-kaerestepar-faengslet-for-hjemmeroeveri-mod-familie",
+      "source": "tv2",
+      "title": "Kærestepar fængslet for hjemmerøveri mod familie",
+      "url": "https://nyheder.tv2.dk/krimi/2026-11-28-kaerestepar-faengslet-for-hjemmeroeveri-mod-familie",
+      "date": "28/11/2026",
+      "type": "Krimi",
+      "firstSeenAt": "2026-11-29T01:32:00.652Z",
+      "titleVi": "Cặp đôi yêu nhau bị bỏ tù vì tội cướp nhà của một gia đình"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/samfund/2026-11-28-bedemaend-underviser-konfirmander-om-doeden",
+      "source": "tv2",
+      "title": "Bedemænd underviser konfirmander om døden",
+      "url": "https://nyheder.tv2.dk/samfund/2026-11-28-bedemaend-underviser-konfirmander-om-doeden",
+      "date": "28/11/2026",
+      "type": "Samfund",
+      "firstSeenAt": "2026-11-28T20:27:52.993Z",
+      "titleVi": "Nhân viên nhà tang lễ giảng dạy cho các em chuẩn bị lễ rửa tội về cái chết"
     },
     {
       "id": "https://nyheder.tv2.dk/samfund/2026-11-28-flere-virksomheder-ramt-af-sikkerhedsbrud-nu-ogsaa-tdc-yousee-og-telmore",
@@ -780,36 +810,6 @@
       "type": "Krimi",
       "firstSeenAt": "2026-11-28T12:24:24.844Z",
       "titleVi": "Nam thanh niên 21 tuổi tử vong sau khi bị đâm bằng dao ở Gentofte"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/udland/2026-11-28-joe-bidens-bog-flopper",
-      "source": "tv2",
-      "title": "Joe Bidens bog flopper",
-      "url": "https://nyheder.tv2.dk/udland/2026-11-28-joe-bidens-bog-flopper",
-      "date": "28/11/2026",
-      "type": "Udland",
-      "firstSeenAt": "2026-11-28T12:24:24.844Z",
-      "titleVi": "Cuốn sách của Joe Biden thất bại"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/samfund/2026-10-13-han-har-vaeret-skilt-to-gange-nu-ser-han-anderledes-paa-kaerligheden",
-      "source": "tv2",
-      "title": "Han har været skilt to gange – nu ser han anderledes på kærligheden",
-      "url": "https://nyheder.tv2.dk/samfund/2026-10-13-han-har-vaeret-skilt-to-gange-nu-ser-han-anderledes-paa-kaerligheden",
-      "date": "13/10/2026",
-      "type": "Samfund",
-      "firstSeenAt": "2026-11-28T12:24:24.844Z",
-      "titleVi": "Ông đã ly hôn hai lần – bây giờ ông nhìn nhận tình yêu theo một cách khác"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/udland/2026-11-27-vaabenfabrik-frygter-honningfaelder-ser-usaedvanlig-aktivitet-paa-datingapps",
-      "source": "tv2",
-      "title": "Våbenfabrik frygter \"honningfælder\" – ser usædvanlig aktivitet på datingapps",
-      "url": "https://nyheder.tv2.dk/udland/2026-11-27-vaabenfabrik-frygter-honningfaelder-ser-usaedvanlig-aktivitet-paa-datingapps",
-      "date": "27/11/2026",
-      "type": "Udland",
-      "firstSeenAt": "2026-11-28T12:24:24.844Z",
-      "titleVi": "Nhà máy sản xuất vũ khí lo ngại về \"bẫy tình\" – phát hiện hoạt động bất thường trên các ứng dụng hẹn hò"
     },
     {
       "id": "https://www.kungahuset.se/arkiv/nyheter/2026-11-27-kronprinsessparet-besokte-vasterbotten",
