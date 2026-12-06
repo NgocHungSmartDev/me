@@ -1,6 +1,6 @@
 {
   "monitoringStartedAt": "2026-09-28T00:17:35.319Z",
-  "updatedAt": "2026-12-05T21:44:19.750Z",
+  "updatedAt": "2026-12-06T02:48:27.315Z",
   "sources": {
     "kongehuset": {
       "name": "Kongehuset",
@@ -524,12 +524,12 @@
     {
       "id": "https://nyheder.tv2.dk/live/kort-nyt",
       "source": "tv2",
-      "title": "Mercedes-ansatte skal arbejde ekstra uden løn",
+      "title": "Politiet søger vidner efter fund af omkring 100 efterladte bildæk",
       "url": "https://nyheder.tv2.dk/live/kort-nyt",
       "date": "—",
       "type": "Live",
       "firstSeenAt": "2026-09-28T00:30:42.330Z",
-      "titleVi": "Nhân viên Mercedes phải làm thêm giờ mà không được trả lương"
+      "titleVi": "Cảnh sát đang tìm kiếm nhân chứng sau khi phát hiện khoảng 100 lốp xe bị bỏ lại"
     },
     {
       "id": "https://nyheder.tv2.dk/live/udland/2026-12-05-usa-udfoerer-omstridt-henrettelse",
@@ -1142,6 +1142,28 @@
       "titleVi": "Cập nhật thói quen chăm sóc bản thân cho mùa đông khô hanh"
     },
     {
+      "id": "https://www.svenskdam.se/kungligt/kungafamiljens-underbara-julhalsning-far-alla-att-reagera/11744482",
+      "source": "svenskdam",
+      "title": "Kungafamiljens underbara julhälsning – får alla att reagera!",
+      "url": "https://www.svenskdam.se/kungligt/kungafamiljens-underbara-julhalsning-far-alla-att-reagera/11744482",
+      "date": "6/12/2026",
+      "publishedAt": "2026-12-06T00:00:00+01:00",
+      "type": "Kungligt",
+      "firstSeenAt": "2026-12-06T02:48:27.315Z",
+      "titleVi": "Lời chúc Giáng sinh tuyệt vời của Hoàng gia – khiến mọi người đều phản ứng!"
+    },
+    {
+      "id": "https://www.svenskdam.se/noje/par-lernstrom-lamnar-efter-bilderna-i-tv4/11744514",
+      "source": "svenskdam",
+      "title": "Pär Lernström lämnar – efter bilderna i TV4",
+      "url": "https://www.svenskdam.se/noje/par-lernstrom-lamnar-efter-bilderna-i-tv4/11744514",
+      "date": "6/12/2026",
+      "publishedAt": "2026-12-06T00:00:00+01:00",
+      "type": "Nöje",
+      "firstSeenAt": "2026-12-06T02:48:27.315Z",
+      "titleVi": "Pär Lernström rời đi – sau những bức ảnh trên kênh TV4"
+    },
+    {
       "id": "https://www.svenskdam.se/kungligt/situationen-med-drottning-silvia-sprids-utomlands-far-alla-att-undra/11744560",
       "source": "svenskdam",
       "title": "Situationen med drottning Silvia sprids utomlands – får alla att undra",
@@ -1307,6 +1329,50 @@
       "titleVi": "Người thân của Công nương Sofia xuất hiện trên kênh SVT – khiến mọi người đều phản ứng!"
     },
     {
+      "id": "https://www.svenskdam.se/kungligt/hovet-bekraftar-drottning-silvia-lamnar-drottningholm/11741632",
+      "source": "svenskdam",
+      "title": "Hovet bekräftar: Drottning Silvia lämnar Drottningholm",
+      "url": "https://www.svenskdam.se/kungligt/hovet-bekraftar-drottning-silvia-lamnar-drottningholm/11741632",
+      "date": "4/12/2026",
+      "publishedAt": "2026-12-04T06:00:00+01:00",
+      "type": "Kungligt",
+      "firstSeenAt": "2026-12-04T07:15:24.047Z",
+      "titleVi": "Cung điện Hoàng gia xác nhận: Hoàng hậu Silvia rời Drottningholm"
+    },
+    {
+      "id": "https://www.svenskdam.se/noje/anders-pihlblads-stora-familjelycka-med-maken-henrik-innan-jul-jattekul/11740751",
+      "source": "svenskdam",
+      "title": "Anders Pihlblads stora familjelycka med maken Henrik före jul: \"Jättekul\"",
+      "url": "https://www.svenskdam.se/noje/anders-pihlblads-stora-familjelycka-med-maken-henrik-innan-jul-jattekul/11740751",
+      "date": "3/12/2026",
+      "publishedAt": "2026-12-03T19:00:00+01:00",
+      "type": "Nöje",
+      "firstSeenAt": "2026-12-04T07:15:24.047Z",
+      "titleVi": "Hạnh phúc gia đình lớn của Anders Pihlblad với chồng Henrik trước Giáng sinh: \"Vui lắm\""
+    },
+    {
+      "id": "https://www.svenskdam.se/kungligt/hovets-oknamn-pa-drottningen-sa-kallas-hon-bakom-sin-rygg/11741158",
+      "source": "svenskdam",
+      "title": "Hovets öknamn på drottningen – så kallas hon bakom sin rygg",
+      "url": "https://www.svenskdam.se/kungligt/hovets-oknamn-pa-drottningen-sa-kallas-hon-bakom-sin-rygg/11741158",
+      "date": "4/12/2026",
+      "publishedAt": "2026-12-04T00:00:00+01:00",
+      "type": "Kungligt",
+      "firstSeenAt": "2026-12-06T02:48:27.315Z",
+      "titleVi": "Biệt danh của Nữ hoàng ở cung điện – đây là cách người ta gọi bà sau lưng"
+    },
+    {
+      "id": "https://www.svenskdam.se/noje/pernilla-wahlgrens-besked-med-christian-efter-aren-ihop/11740214",
+      "source": "svenskdam",
+      "title": "Pernilla Wahlgrens besked med Christian – efter åren ihop",
+      "url": "https://www.svenskdam.se/noje/pernilla-wahlgrens-besked-med-christian-efter-aren-ihop/11740214",
+      "date": "3/12/2026",
+      "publishedAt": "2026-12-03T15:00:00+01:00",
+      "type": "Nöje",
+      "firstSeenAt": "2026-12-06T02:48:27.315Z",
+      "titleVi": "Thông báo của Pernilla Wahlgren về Christian – sau nhiều năm bên nhau"
+    },
+    {
       "id": "https://www.svenskdam.se/noje/vader-maddes-lycka-med-tv4-mannen-berattar-nu-harliga-tillsammans/11742395",
       "source": "svenskdam",
       "title": "Väder-Maddes lycka med TV4-mannen – berättar nu: \"Härliga tillsammans\"",
@@ -1329,50 +1395,6 @@
       "titleVi": "Martin Järborg mất kiên nhẫn với đồng nghiệp – gầm lên: \"Anh biết mà\""
     },
     {
-      "id": "https://www.svenskdam.se/kungligt/hovet-bekraftar-drottning-silvia-lamnar-drottningholm/11741632",
-      "source": "svenskdam",
-      "title": "Hovet bekräftar: Drottning Silvia lämnar Drottningholm",
-      "url": "https://www.svenskdam.se/kungligt/hovet-bekraftar-drottning-silvia-lamnar-drottningholm/11741632",
-      "date": "4/12/2026",
-      "publishedAt": "2026-12-04T06:00:00+01:00",
-      "type": "Kungligt",
-      "firstSeenAt": "2026-12-04T07:15:24.047Z",
-      "titleVi": "Cung điện Hoàng gia xác nhận: Hoàng hậu Silvia rời Drottningholm"
-    },
-    {
-      "id": "https://www.svenskdam.se/noje/sonen-leos-gladjebesked-till-bjorn-borg-bekraftar-forsta/11742194",
-      "source": "svenskdam",
-      "title": "Sonen Leos glädjebesked till Björn Borg – bekräftar första!",
-      "url": "https://www.svenskdam.se/noje/sonen-leos-gladjebesked-till-bjorn-borg-bekraftar-forsta/11742194",
-      "date": "4/12/2026",
-      "publishedAt": "2026-12-04T07:00:00+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-04T07:15:24.047Z",
-      "titleVi": "Tin vui từ con trai Leo gửi đến Björn Borg – xác nhận lần đầu tiên!"
-    },
-    {
-      "id": "https://www.svenskdam.se/kungligt/hovets-besked-drottning-silvia-sjuk-bara-dagar-innan-nobelfesten/11740601",
-      "source": "svenskdam",
-      "title": "Hovets besked: Drottning Silvia sjuk – bara dagar före Nobelfesten",
-      "url": "https://www.svenskdam.se/kungligt/hovets-besked-drottning-silvia-sjuk-bara-dagar-innan-nobelfesten/11740601",
-      "date": "3/12/2026",
-      "publishedAt": "2026-12-03T10:20:18+01:00",
-      "type": "Kungligt",
-      "firstSeenAt": "2026-12-03T10:40:56.909Z",
-      "titleVi": "Thông báo của Hoàng gia: Nữ hoàng Silvia lâm bệnh – chỉ vài ngày trước lễ trao giải Nobel"
-    },
-    {
-      "id": "https://www.svenskdam.se/noje/anders-pihlblads-stora-familjelycka-med-maken-henrik-innan-jul-jattekul/11740751",
-      "source": "svenskdam",
-      "title": "Anders Pihlblads stora familjelycka med maken Henrik före jul: \"Jättekul\"",
-      "url": "https://www.svenskdam.se/noje/anders-pihlblads-stora-familjelycka-med-maken-henrik-innan-jul-jattekul/11740751",
-      "date": "3/12/2026",
-      "publishedAt": "2026-12-03T19:00:00+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-04T07:15:24.047Z",
-      "titleVi": "Hạnh phúc gia đình lớn của Anders Pihlblad với chồng Henrik trước Giáng sinh: \"Vui lắm\""
-    },
-    {
       "id": "https://www.svenskdam.se/noje/annette-vann-100-000-kronor-svenska-spels-besked-gammal-trisslott/11740627",
       "source": "svenskdam",
       "title": "Annette vann triss i tv – beskedet: \"Gammal trisslott\" • Det händer nu",
@@ -1393,28 +1415,6 @@
       "type": "Nöje",
       "firstSeenAt": "2026-12-04T16:16:31.820Z",
       "titleVi": "Vấn đề lớn của TV4 với chương trình Idol – chỉ còn vài giờ nữa là đến đêm chung kết!"
-    },
-    {
-      "id": "https://www.svenskdam.se/noje/e-types-hemlighet-ute-familjelyckan-ett-faktum-ar-glad/11742447",
-      "source": "svenskdam",
-      "title": "E-Types hemlighet ute – berättar om lyckan med familjen: \"Är glad\"",
-      "url": "https://www.svenskdam.se/noje/e-types-hemlighet-ute-familjelyckan-ett-faktum-ar-glad/11742447",
-      "date": "4/12/2026",
-      "publishedAt": "2026-12-04T13:00:00+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-04T16:16:31.820Z",
-      "titleVi": "Bí mật của E-Type đã bị tiết lộ – anh chia sẻ về hạnh phúc gia đình: \"Tôi rất vui\""
-    },
-    {
-      "id": "https://www.svenskdam.se/noje/pernilla-wahlgren-tar-farval-bekraftar-sjalv/11742668",
-      "source": "svenskdam",
-      "title": "Pernilla Wahlgren tar farväl – bekräftar själv",
-      "url": "https://www.svenskdam.se/noje/pernilla-wahlgren-tar-farval-bekraftar-sjalv/11742668",
-      "date": "4/12/2026",
-      "publishedAt": "2026-12-04T12:03:00+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-04T16:16:31.820Z",
-      "titleVi": "Pernilla Wahlgren nói lời tạm biệt – chính cô xác nhận"
     },
     {
       "id": "https://www.kongehuset.no/nyheter/internasjonal-konferanse-om-demokrati-og-apenhet",
