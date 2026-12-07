@@ -1,6 +1,6 @@
 {
   "monitoringStartedAt": "2026-09-28T00:17:35.319Z",
-  "updatedAt": "2026-12-06T19:28:23.845Z",
+  "updatedAt": "2026-12-07T01:26:40.513Z",
   "sources": {
     "kongehuset": {
       "name": "Kongehuset",
@@ -57,17 +57,17 @@
       "language": "no",
       "monitoringStartedAt": "2026-10-01T16:30:06.936Z",
       "status": {
-        "state": "ok",
-        "message": "",
-        "changedAt": "2026-12-05T21:44:19.750Z"
+        "state": "error",
+        "message": "HTTP 401 Unauthorized",
+        "changedAt": "2026-12-07T01:26:40.513Z"
       }
     }
   },
   "translation": {
     "status": {
-      "state": "ok",
-      "message": "",
-      "changedAt": "2026-11-26T11:23:54.572Z"
+      "state": "error",
+      "message": "9 tiêu đề chưa dịch được. Lỗi gần nhất: Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests",
+      "changedAt": "2026-12-07T01:26:40.513Z"
     }
   },
   "articles": [
@@ -522,54 +522,48 @@
       "titleVi": "VIDEO: Cuộc săn Hubertus ở Dyrehaven 2026"
     },
     {
-      "id": "https://nyheder.tv2.dk/live/2024-09-08-seneste-nyt-om-krigen-i-ukraine-70b1d6cc-0720-404e-9878-45546e1999e7",
+      "id": "https://nyheder.tv2.dk/business/2026-12-06-wall-street-staar-foran-historisk-aendring",
       "source": "tv2",
-      "title": "Putin viser, hvem der bestemmer, siger Zelenskyj",
-      "url": "https://nyheder.tv2.dk/live/2024-09-08-seneste-nyt-om-krigen-i-ukraine-70b1d6cc-0720-404e-9878-45546e1999e7",
-      "date": "08/09/2024",
-      "type": "Live",
-      "firstSeenAt": "2026-09-28T00:30:42.330Z",
-      "titleVi": "Ông Zelenskyj cho biết, ông Putin đang thể hiện ai là người nắm quyền quyết định"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/live/udland/2026-10-26-valg-i-israel",
-      "source": "tv2",
-      "title": "Oppositionsleders frist for regeringsdannelse udløber i dag",
-      "url": "https://nyheder.tv2.dk/live/udland/2026-10-26-valg-i-israel",
-      "date": "26/10/2026",
-      "type": "Live",
-      "firstSeenAt": "2026-12-06T19:28:23.845Z",
-      "titleVi": "Hôm nay là hạn chót để lãnh đạo phe đối lập thành lập chính phủ"
+      "title": "Wall Street står foran historisk ændring",
+      "url": "https://nyheder.tv2.dk/business/2026-12-06-wall-street-staar-foran-historisk-aendring",
+      "date": "06/12/2026",
+      "type": "Business",
+      "firstSeenAt": "2026-12-07T01:26:40.513Z",
+      "titleVi": "",
+      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
     },
     {
       "id": "https://nyheder.tv2.dk/live/kort-nyt",
       "source": "tv2",
-      "title": "Vold truer indsatsen mod ebola, advarer WHO",
+      "title": "Tornado sender 36 personer på hospitalet i USA",
       "url": "https://nyheder.tv2.dk/live/kort-nyt",
       "date": "—",
       "type": "Live",
       "firstSeenAt": "2026-09-28T00:30:42.330Z",
-      "titleVi": "Tổ chức Y tế Thế giới (WHO) cảnh báo bạo lực đang đe dọa nỗ lực chống lại bệnh Ebola"
+      "titleVi": "",
+      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
     },
     {
-      "id": "https://nyheder.tv2.dk/samfund/2026-12-06-niaarig-indsamler-populaere-kort-til-moedrehjaelpen",
+      "id": "https://nyheder.tv2.dk/business/2026-12-06-vinge-knaekkede-paa-vestas-vindmoelle",
       "source": "tv2",
-      "title": "Niårig indsamler populære kort til Mødrehjælpen",
-      "url": "https://nyheder.tv2.dk/samfund/2026-12-06-niaarig-indsamler-populaere-kort-til-moedrehjaelpen",
+      "title": "Vinge knækkede på Vestas-vindmølle",
+      "url": "https://nyheder.tv2.dk/business/2026-12-06-vinge-knaekkede-paa-vestas-vindmoelle",
       "date": "06/12/2026",
-      "type": "Samfund",
-      "firstSeenAt": "2026-12-06T19:28:23.845Z",
-      "titleVi": "Bé gái 9 tuổi thu thập các tấm thiệp được nhiều người yêu thích để quyên góp cho Tổ chức Hỗ trợ Phụ nữ"
+      "type": "Business",
+      "firstSeenAt": "2026-12-07T01:26:40.513Z",
+      "titleVi": "",
+      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
     },
     {
-      "id": "https://nyheder.tv2.dk/udland/2026-12-06-cia-direktoer-afsloerer-detaljer-om-moskva-moede-meget-interessant-siger-tantholdt",
+      "id": "https://nyheder.tv2.dk/2026-12-03-43-aarig-ventede-i-koe-i-naesten-halvanden-time-med-staerke-mavesmerter",
       "source": "tv2",
-      "title": "CIA-direktør afslører detaljer om Moskva-møde – \"meget interessant\", siger Tantholdt",
-      "url": "https://nyheder.tv2.dk/udland/2026-12-06-cia-direktoer-afsloerer-detaljer-om-moskva-moede-meget-interessant-siger-tantholdt",
-      "date": "06/12/2026",
-      "type": "Udland",
-      "firstSeenAt": "2026-12-06T19:28:23.845Z",
-      "titleVi": "Giám đốc CIA tiết lộ chi tiết về cuộc họp ở Moscow – \"rất thú vị\", ông Tantholdt cho biết"
+      "title": "43-årig ventede i kø i næsten halvanden time med stærke mavesmerter",
+      "url": "https://nyheder.tv2.dk/2026-12-03-43-aarig-ventede-i-koe-i-naesten-halvanden-time-med-staerke-mavesmerter",
+      "date": "03/12/2026",
+      "type": "Nyheder",
+      "firstSeenAt": "2026-12-07T01:26:40.513Z",
+      "titleVi": "",
+      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
     },
     {
       "id": "https://nyheder.tv2.dk/live/udland/2026-01-08-krig-i-mellemoesten",
@@ -582,14 +576,68 @@
       "titleVi": "Theo lời kể của nhân chứng, một chiếc máy bay không người lái đã đâm vào tòa nhà chọc trời ở Riyadh"
     },
     {
+      "id": "https://nyheder.tv2.dk/live/udland/2026-10-26-valg-i-israel",
+      "source": "tv2",
+      "title": "Gadi Eisenkot klar til at danne regering",
+      "url": "https://nyheder.tv2.dk/live/udland/2026-10-26-valg-i-israel",
+      "date": "26/10/2026",
+      "type": "Live",
+      "firstSeenAt": "2026-12-06T19:28:23.845Z",
+      "titleVi": "",
+      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
+    },
+    {
       "id": "https://nyheder.tv2.dk/live/politik/2025-08-11-dansk-politik",
       "source": "tv2",
-      "title": "Morten Messerschmidt får lønforhøjelse",
+      "title": "Inger Støjberg vil melde Danmark ud af Menneskerettighedskonventionen",
       "url": "https://nyheder.tv2.dk/live/politik/2025-08-11-dansk-politik",
       "date": "11/08/2025",
       "type": "Live",
       "firstSeenAt": "2026-11-07T15:49:51.486Z",
-      "titleVi": "Morten Messerschmidt được tăng lương"
+      "titleVi": "",
+      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/udland/2026-12-02-magtskifte-i-israel-eisenkot-overtager-for-netanyahu",
+      "source": "tv2",
+      "title": "Magtskifte i Israel – Eisenkot overtager for Netanyahu",
+      "url": "https://nyheder.tv2.dk/udland/2026-12-02-magtskifte-i-israel-eisenkot-overtager-for-netanyahu",
+      "date": "02/12/2026",
+      "type": "Udland",
+      "firstSeenAt": "2026-12-07T01:26:40.513Z",
+      "titleVi": "",
+      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/live/2024-09-08-seneste-nyt-om-krigen-i-ukraine-70b1d6cc-0720-404e-9878-45546e1999e7",
+      "source": "tv2",
+      "title": "Putin viser, hvem der bestemmer, siger Zelenskyj",
+      "url": "https://nyheder.tv2.dk/live/2024-09-08-seneste-nyt-om-krigen-i-ukraine-70b1d6cc-0720-404e-9878-45546e1999e7",
+      "date": "08/09/2024",
+      "type": "Live",
+      "firstSeenAt": "2026-09-28T00:30:42.330Z",
+      "titleVi": "Ông Zelenskyj cho biết, ông Putin đang thể hiện ai là người nắm quyền quyết định"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/samfund/2026-12-06-niaarig-indsamler-populaere-kort-til-moedrehjaelpen",
+      "source": "tv2",
+      "title": "Niårig indsamler populære kort til Mødrehjælpen",
+      "url": "https://nyheder.tv2.dk/samfund/2026-12-06-niaarig-indsamler-populaere-kort-til-moedrehjaelpen",
+      "date": "06/12/2026",
+      "type": "Samfund",
+      "firstSeenAt": "2026-12-06T19:28:23.845Z",
+      "titleVi": "Bé gái 9 tuổi thu thập các tấm thiệp được nhiều người yêu thích để quyên góp cho Tổ chức Hỗ trợ Phụ nữ"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/udland/2026-12-06-cia-direktoer-afsloerer-detaljer-om-moskva-moede",
+      "source": "tv2",
+      "title": "CIA-direktør afslører detaljer om Moskva-møde",
+      "url": "https://nyheder.tv2.dk/udland/2026-12-06-cia-direktoer-afsloerer-detaljer-om-moskva-moede",
+      "date": "06/12/2026",
+      "type": "Udland",
+      "firstSeenAt": "2026-12-07T01:26:40.513Z",
+      "titleVi": "",
+      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
     },
     {
       "id": "https://nyheder.tv2.dk/live/udland/2026-05-16-midtvejsvalg-i-usa",
@@ -770,46 +818,6 @@
       "type": "Samfund",
       "firstSeenAt": "2026-12-05T21:44:19.750Z",
       "titleVi": "Ba người phụ nữ đã trải qua cùng một cơn ác mộng – giờ đây họ đã tìm thấy nhau"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/samfund/2026-12-05-fiskehandler-kalder-juletradition-en-skaendsel",
-      "source": "tv2",
-      "title": "Fiskehandler kalder juletradition en \"skændsel\"",
-      "url": "https://nyheder.tv2.dk/samfund/2026-12-05-fiskehandler-kalder-juletradition-en-skaendsel",
-      "date": "05/12/2026",
-      "type": "Samfund",
-      "firstSeenAt": "2026-12-05T21:44:19.750Z",
-      "titleVi": "Người bán cá gọi truyền thống Giáng sinh là \"nỗi ô nhục\""
-    },
-    {
-      "id": "https://nyheder.tv2.dk/samfund/2026-12-05-kaotisk-forloeb-afsloeret-op-til-aflysning-af-stor-kandis-julefest",
-      "source": "tv2",
-      "title": "Kaotisk forløb afsløret op til aflysning af stor Kandis-julefest",
-      "url": "https://nyheder.tv2.dk/samfund/2026-12-05-kaotisk-forloeb-afsloeret-op-til-aflysning-af-stor-kandis-julefest",
-      "date": "05/12/2026",
-      "type": "Samfund",
-      "firstSeenAt": "2026-12-05T21:44:19.750Z",
-      "titleVi": "Tiết lộ diễn biến hỗn loạn trước khi hủy bỏ bữa tiệc Giáng sinh lớn của Kandis"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/samfund/2026-12-05-rekordjul-i-sigte-danskere-lever-i-to-fuldstaendigt-forskellige-verdener-siger-moedrehjaelpen",
-      "source": "tv2",
-      "title": "Rekordjul i sigte – danskere \"lever i to fuldstændigt forskellige verdener\", siger Mødrehjælpen",
-      "url": "https://nyheder.tv2.dk/samfund/2026-12-05-rekordjul-i-sigte-danskere-lever-i-to-fuldstaendigt-forskellige-verdener-siger-moedrehjaelpen",
-      "date": "05/12/2026",
-      "type": "Samfund",
-      "firstSeenAt": "2026-12-05T21:44:19.750Z",
-      "titleVi": "Sắp có một mùa Giáng sinh kỷ lục – người Đan Mạch \"đang sống trong hai thế giới hoàn toàn khác nhau\", tổ chức Mødrehjælpen cho biết"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/business/2026-12-05-supermarkedskaeder-skruer-op-for-priskrig",
-      "source": "tv2",
-      "title": "Supermarkedskæder skruer op for priskrig",
-      "url": "https://nyheder.tv2.dk/business/2026-12-05-supermarkedskaeder-skruer-op-for-priskrig",
-      "date": "05/12/2026",
-      "type": "Business",
-      "firstSeenAt": "2026-12-05T21:44:19.750Z",
-      "titleVi": "Các chuỗi siêu thị đẩy mạnh cuộc chiến giá cả"
     },
     {
       "id": "https://www.kungahuset.se/arkiv/nyheter/2026-12-06-h.k.h.-prinsessan-sofia-42-ar",
@@ -1142,6 +1150,18 @@
       "titleVi": "Cập nhật thói quen chăm sóc bản thân cho mùa đông khô hanh"
     },
     {
+      "id": "https://www.svenskdam.se/kungligt/martin-melin-pa-bb-med-victoria-och-daniel-skulle-bevaka-nyfodda-estelle/11744893",
+      "source": "svenskdam",
+      "title": "Martin Melin på BB med Victoria och Daniel – skulle bevaka nyfödda Estelle!",
+      "url": "https://www.svenskdam.se/kungligt/martin-melin-pa-bb-med-victoria-och-daniel-skulle-bevaka-nyfodda-estelle/11744893",
+      "date": "6/12/2026",
+      "publishedAt": "2026-12-06T21:00:00+01:00",
+      "type": "Kungligt",
+      "firstSeenAt": "2026-12-07T01:26:40.513Z",
+      "titleVi": "",
+      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
+    },
+    {
       "id": "https://www.svenskdam.se/kungligt/hovexpertens-skrack-infor-nobelfesten-en-mardrom/11744974",
       "source": "svenskdam",
       "title": "Hovexpertens skräck inför Nobelfesten: \"En mardröm\"",
@@ -1318,17 +1338,6 @@
       "titleVi": "Nỗi buồn lớn của Charlotte Perrelli về người cha – lời của chính bà: \"Một phần của cuộc sống\""
     },
     {
-      "id": "https://www.svenskdam.se/kungligt/drottning-marys-lycka-nya-familjebeskedet/11744392",
-      "source": "svenskdam",
-      "title": "Drottning Marys lycka – nya familjebeskedet!",
-      "url": "https://www.svenskdam.se/kungligt/drottning-marys-lycka-nya-familjebeskedet/11744392",
-      "date": "5/12/2026",
-      "publishedAt": "2026-12-05T14:00:00+01:00",
-      "type": "Kungligt",
-      "firstSeenAt": "2026-12-05T13:47:05.447Z",
-      "titleVi": "Niềm hạnh phúc của Nữ hoàng Mary – tin vui mới về gia đình!"
-    },
-    {
       "id": "https://www.svenskdam.se/noje/anja-parson-och-filippa-radin-bekraftar-familjelyckan-nu-borjar-gladjen/11743372",
       "source": "svenskdam",
       "title": "Anja Pärsons och Filippa Rådins stora familjelycka: \"Nu börjar glädjen\"",
@@ -1340,37 +1349,15 @@
       "titleVi": "Hạnh phúc gia đình lớn của Anja Pärson và Filippa Rådin: \"Bây giờ niềm vui bắt đầu\""
     },
     {
-      "id": "https://www.svenskdam.se/noje/vader-maddes-lycka-med-tv4-mannen-berattar-nu-harliga-tillsammans/11742395",
+      "id": "https://www.svenskdam.se/kungligt/drottning-marys-lycka-nya-familjebeskedet/11744392",
       "source": "svenskdam",
-      "title": "Väder-Maddes lycka med TV4-mannen – berättar nu: \"Härliga tillsammans\"",
-      "url": "https://www.svenskdam.se/noje/vader-maddes-lycka-med-tv4-mannen-berattar-nu-harliga-tillsammans/11742395",
-      "date": "4/12/2026",
-      "publishedAt": "2026-12-04T16:00:00+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-04T16:16:31.820Z",
-      "titleVi": "Hạnh phúc của người dẫn chương trình thời tiết Madde với người đàn ông của kênh TV4 – giờ đây cô chia sẻ: \"Thật tuyệt vời khi ở bên nhau\""
-    },
-    {
-      "id": "https://www.svenskdam.se/noje/kollegan-trader-fram-med-sanningen-om-tareq-taylor-personangrepp/11743228",
-      "source": "svenskdam",
-      "title": "Kollegan träder fram med sanningen om Tareq Taylor: \"Personangrepp\"",
-      "url": "https://www.svenskdam.se/noje/kollegan-trader-fram-med-sanningen-om-tareq-taylor-personangrepp/11743228",
-      "date": "4/12/2026",
-      "publishedAt": "2026-12-04T20:00:00+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-04T23:26:11.151Z",
-      "titleVi": "Đồng nghiệp lên tiếng về sự thật liên quan đến Tareq Taylor: \"Tấn công cá nhân\""
-    },
-    {
-      "id": "https://www.svenskdam.se/kungligt/hovet-bekraftar-drottning-silvia-lamnar-drottningholm/11741632",
-      "source": "svenskdam",
-      "title": "Hovet bekräftar: Drottning Silvia lämnar Drottningholm",
-      "url": "https://www.svenskdam.se/kungligt/hovet-bekraftar-drottning-silvia-lamnar-drottningholm/11741632",
-      "date": "4/12/2026",
-      "publishedAt": "2026-12-04T06:00:00+01:00",
+      "title": "Drottning Marys lycka – nya familjebeskedet!",
+      "url": "https://www.svenskdam.se/kungligt/drottning-marys-lycka-nya-familjebeskedet/11744392",
+      "date": "5/12/2026",
+      "publishedAt": "2026-12-05T14:00:00+01:00",
       "type": "Kungligt",
-      "firstSeenAt": "2026-12-04T07:15:24.047Z",
-      "titleVi": "Cung điện Hoàng gia xác nhận: Hoàng hậu Silvia rời Drottningholm"
+      "firstSeenAt": "2026-12-05T13:47:05.447Z",
+      "titleVi": "Niềm hạnh phúc của Nữ hoàng Mary – tin vui mới về gia đình!"
     },
     {
       "id": "https://www.svenskdam.se/noje/kristin-kaspersen-lamnar-sverige-for-usa-efter-kaoset-med-nya-huset/11743215",
@@ -1404,17 +1391,6 @@
       "type": "Kungligt",
       "firstSeenAt": "2026-12-05T13:47:05.447Z",
       "titleVi": "Bộ phim truyền hình về Nữ hoàng Margrethe bị dừng lại – sau những cảnh gây tranh cãi"
-    },
-    {
-      "id": "https://www.svenskdam.se/noje/carola-haggkvist-visar-upp-lyckan-med-mannen-berattar-nu-en-seglare/11743381",
-      "source": "svenskdam",
-      "title": "Carola Häggkvist visar upp lyckan med mannen – berättar nu: \"En seglare\"",
-      "url": "https://www.svenskdam.se/noje/carola-haggkvist-visar-upp-lyckan-med-mannen-berattar-nu-en-seglare/11743381",
-      "date": "5/12/2026",
-      "publishedAt": "2026-12-05T08:00:00+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-05T13:47:05.447Z",
-      "titleVi": "Carola Häggkvist khoe hạnh phúc bên chồng – giờ đây cô chia sẻ: \"Một thủy thủ\""
     },
     {
       "id": "https://www.kongehuset.no/nyheter/internasjonal-konferanse-om-demokrati-og-apenhet",
