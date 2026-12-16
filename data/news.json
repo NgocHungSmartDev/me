@@ -1,6 +1,6 @@
 {
   "monitoringStartedAt": "2026-09-28T00:17:35.319Z",
-  "updatedAt": "2026-12-15T22:42:36.508Z",
+  "updatedAt": "2026-12-16T09:58:19.842Z",
   "sources": {
     "kongehuset": {
       "name": "Kongehuset",
@@ -65,12 +65,34 @@
   },
   "translation": {
     "status": {
-      "state": "ok",
-      "message": "",
-      "changedAt": "2026-12-10T10:24:21.617Z"
+      "state": "error",
+      "message": "22 tiêu đề chưa dịch được. Lỗi gần nhất: Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests",
+      "changedAt": "2026-12-16T09:58:19.842Z"
     }
   },
   "articles": [
+    {
+      "id": "https://www.kongehuset.dk/foto-video/modtagelse-af-nyudnaevnte-premierloejtnanter-fra-flyvevaabnet-og-korpsmestre-fra-beredskabsstyrelsen-i-fremstilling-2026",
+      "source": "kongehuset",
+      "title": "Modtagelse af nyudnævnte premierløjtnanter fra Flyvevåbnet og korpsmestre fra Beredskabsstyrelsen i fremstilling",
+      "url": "https://www.kongehuset.dk/foto-video/modtagelse-af-nyudnaevnte-premierloejtnanter-fra-flyvevaabnet-og-korpsmestre-fra-beredskabsstyrelsen-i-fremstilling-2026",
+      "date": "16. december 2026",
+      "type": "Galleri",
+      "firstSeenAt": "2026-12-16T09:58:19.842Z",
+      "titleVi": "",
+      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
+    },
+    {
+      "id": "https://www.kongehuset.dk/foto-video/h-k-h-prinsesse-benedikte-modtog-%C3%A5rets-%C3%A6resrummelpot-2026",
+      "source": "kongehuset",
+      "title": "H.K.H. Prinsesse Benedikte modtog Årets Æresrummelpot 2026",
+      "url": "https://www.kongehuset.dk/foto-video/h-k-h-prinsesse-benedikte-modtog-%C3%A5rets-%C3%A6resrummelpot-2026",
+      "date": "15. december 2026",
+      "type": "Galleri",
+      "firstSeenAt": "2026-12-16T09:58:19.842Z",
+      "titleVi": "",
+      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
+    },
     {
       "id": "https://www.kongehuset.dk/foto-video/%C3%A5rets-sidste-statsraad-2026",
       "source": "kongehuset",
@@ -94,12 +116,13 @@
     {
       "id": "https://www.kongehuset.dk/foto-video/h-k-h-prinsesse-benedikte-overvaerede-julekoncert-i-benediktekirken",
       "source": "kongehuset",
-      "title": "H.K.H. Prinsesse Benedikte overværede julekoncert i Benediktekirken",
+      "title": "H.K.H. Prinsesse Benedikte overværede julekoncert i Hamborg",
       "url": "https://www.kongehuset.dk/foto-video/h-k-h-prinsesse-benedikte-overvaerede-julekoncert-i-benediktekirken",
       "date": "14. december 2026",
       "type": "Galleri",
       "firstSeenAt": "2026-12-15T22:42:36.508Z",
-      "titleVi": "Công chúa Benedikte đã tham dự buổi hòa nhạc Giáng sinh tại Nhà thờ Benedikte"
+      "titleVi": "",
+      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
     },
     {
       "id": "https://www.kongehuset.dk/foto-video/h-m-kongen-deltog-i-det-kgl-danske-geografiske-selskabs-julemoede",
@@ -502,64 +525,80 @@
       "titleVi": "Thông cáo báo chí: Nữ hoàng Margrethe hủy tham dự"
     },
     {
-      "id": "https://www.kongehuset.dk/foto-video/h-m-dronningen-deltog-i-copenhagen-summit-on-gender-equality-and-women-s-and-girl-s-rights",
-      "source": "kongehuset",
-      "title": "H.M. Dronningen deltog i Copenhagen Summit on Gender Equality and Women's and Girl's Rights",
-      "url": "https://www.kongehuset.dk/foto-video/h-m-dronningen-deltog-i-copenhagen-summit-on-gender-equality-and-women-s-and-girl-s-rights",
-      "date": "16. november 2026",
-      "type": "Galleri",
-      "firstSeenAt": "2026-11-17T12:20:00.686Z",
-      "titleVi": "Nữ hoàng Margrethe II đã tham dự Hội nghị thượng đỉnh Copenhagen về Bình đẳng giới và Quyền của phụ nữ và trẻ em gái"
-    },
-    {
-      "id": "https://www.kongehuset.dk/foto-video/%C3%A5bning-af-the-danish-club-of-washington-d-c-inc-%E2%80%99s-danske-julebasar-2026",
-      "source": "kongehuset",
-      "title": "Åbning af The Danish Club of Washington D.C. Inc.’s Danske Julebasar",
-      "url": "https://www.kongehuset.dk/foto-video/%C3%A5bning-af-the-danish-club-of-washington-d-c-inc-%E2%80%99s-danske-julebasar-2026",
-      "date": "14. november 2026",
-      "type": "Galleri",
-      "firstSeenAt": "2026-11-15T12:44:23.436Z",
-      "titleVi": "Khai mạc Chợ Giáng sinh Đan Mạch của Câu lạc bộ Đan Mạch tại Washington D.C. Inc."
-    },
-    {
-      "id": "https://nyheder.tv2.dk/live/udland/2026-12-14-g20-topmoede-afholdes-i-usa",
-      "source": "tv2",
-      "title": "Andy Burnham fordømmer krigen i Ukraine og opfordrer Putin til at afslutte den",
-      "url": "https://nyheder.tv2.dk/live/udland/2026-12-14-g20-topmoede-afholdes-i-usa",
-      "date": "14/12/2026",
-      "type": "Live",
-      "firstSeenAt": "2026-12-14T06:40:11.255Z",
-      "titleVi": "Andy Burnham lên án cuộc chiến ở Ukraine và kêu gọi ông Putin chấm dứt cuộc chiến này"
-    },
-    {
       "id": "https://nyheder.tv2.dk/live/kort-nyt",
       "source": "tv2",
-      "title": "Sårbare områder er der, hvor der fiskes mest",
+      "title": "Studie peger på trussel mod mænds frugtbarhed",
       "url": "https://nyheder.tv2.dk/live/kort-nyt",
       "date": "—",
       "type": "Live",
       "firstSeenAt": "2026-09-28T00:30:42.330Z",
-      "titleVi": "Các khu vực dễ bị tổn thương là nơi có hoạt động đánh bắt cá nhiều nhất"
+      "titleVi": "",
+      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
     },
     {
-      "id": "https://nyheder.tv2.dk/live/udland/2026-05-16-midtvejsvalg-i-usa",
+      "id": "https://livsstil.tv2.dk/live/2025-12-01-danskernes-sundhed",
       "source": "tv2",
-      "title": "Republikanernes flertal skrumper",
-      "url": "https://nyheder.tv2.dk/live/udland/2026-05-16-midtvejsvalg-i-usa",
-      "date": "16/05/2026",
+      "title": "SSI holder øje med stigning i syfilis blandt gravide",
+      "url": "https://livsstil.tv2.dk/live/2025-12-01-danskernes-sundhed",
+      "date": "01/12/2025",
       "type": "Live",
-      "firstSeenAt": "2026-12-15T22:42:36.508Z",
-      "titleVi": "Đa số đảng Cộng hòa đang thu hẹp"
+      "firstSeenAt": "2026-12-16T09:58:19.842Z",
+      "titleVi": "",
+      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
     },
     {
       "id": "https://nyheder.tv2.dk/live/2024-09-08-seneste-nyt-om-krigen-i-ukraine-70b1d6cc-0720-404e-9878-45546e1999e7",
       "source": "tv2",
-      "title": "Udvekslede ukrainske krigsfanger mødes af pårørende med tårer i øjnene",
+      "title": "Trumps påstande \"ekstremt kritisk\" for Europa, siger TV 2-korrespondent",
       "url": "https://nyheder.tv2.dk/live/2024-09-08-seneste-nyt-om-krigen-i-ukraine-70b1d6cc-0720-404e-9878-45546e1999e7",
       "date": "08/09/2024",
       "type": "Live",
       "firstSeenAt": "2026-09-28T00:30:42.330Z",
-      "titleVi": "Những tù binh chiến tranh Ukraine được trao đổi gặp gỡ người thân với đôi mắt đẫm lệ"
+      "titleVi": "",
+      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/live/udland/2026-12-12-stor-eksplosion-naer-beograd",
+      "source": "tv2",
+      "title": "Styrelse holder øje med efterforskningen",
+      "url": "https://nyheder.tv2.dk/live/udland/2026-12-12-stor-eksplosion-naer-beograd",
+      "date": "12/12/2026",
+      "type": "Live",
+      "firstSeenAt": "2026-12-16T09:58:19.842Z",
+      "titleVi": "",
+      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/live/politik/2025-08-11-dansk-politik",
+      "source": "tv2",
+      "title": "Henrik Frandsen bekræfter salg af grise kontant og uden kvittering",
+      "url": "https://nyheder.tv2.dk/live/politik/2025-08-11-dansk-politik",
+      "date": "11/08/2025",
+      "type": "Live",
+      "firstSeenAt": "2026-11-07T15:49:51.486Z",
+      "titleVi": "",
+      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/live/business/2025-03-12-seneste-nyt-fra-de-finansielle-markeder",
+      "source": "tv2",
+      "title": "Amerikanske aktier lukker i fald efter AI-bekymringer",
+      "url": "https://nyheder.tv2.dk/live/business/2025-03-12-seneste-nyt-fra-de-finansielle-markeder",
+      "date": "12/03/2025",
+      "type": "Live",
+      "firstSeenAt": "2026-12-15T02:47:15.970Z",
+      "titleVi": "Chứng khoán Mỹ đóng cửa trong tình trạng giảm giá do những lo ngại về trí tuệ nhân tạo (AI)"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/samfund/2026-12-14-2027-kan-blive-aaret-hvor-hybridkrigen-for-alvor-tager-til",
+      "source": "tv2",
+      "title": "2027 kan blive året, hvor hybridkrigen for alvor tager til",
+      "url": "https://nyheder.tv2.dk/samfund/2026-12-14-2027-kan-blive-aaret-hvor-hybridkrigen-for-alvor-tager-til",
+      "date": "14/12/2026",
+      "type": "Samfund",
+      "firstSeenAt": "2026-12-16T09:58:19.842Z",
+      "titleVi": "",
+      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
     },
     {
       "id": "https://nyheder.tv2.dk/live/udland/2026-01-08-krig-i-mellemoesten",
@@ -570,6 +609,71 @@
       "type": "Live",
       "firstSeenAt": "2026-12-15T22:42:36.508Z",
       "titleVi": "Đài truyền hình TV 2 được cấp thị thực đến một trong những quốc gia khép kín nhất thế giới"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/live/tech/2026-09-09-seneste-nyt-om-ai",
+      "source": "tv2",
+      "title": "Afgørende AI-vendepunkt er her, siger Anthropic-stifter",
+      "url": "https://nyheder.tv2.dk/live/tech/2026-09-09-seneste-nyt-om-ai",
+      "date": "09/09/2026",
+      "type": "Live",
+      "firstSeenAt": "2026-12-15T02:47:15.970Z",
+      "titleVi": "",
+      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/udland/2026-12-15-voldsom-anholdelse-af-70-aarig-kvinde-har-faaet-hele-byens-politistyrke-til-at-traekke-sig",
+      "source": "tv2",
+      "title": "Voldsom anholdelse af 70-årig kvinde har fået hele byens politistyrke til at trække sig",
+      "url": "https://nyheder.tv2.dk/udland/2026-12-15-voldsom-anholdelse-af-70-aarig-kvinde-har-faaet-hele-byens-politistyrke-til-at-traekke-sig",
+      "date": "15/12/2026",
+      "type": "Udland",
+      "firstSeenAt": "2026-12-16T09:58:19.842Z",
+      "titleVi": "",
+      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/politik/2026-12-15-folketingets-formand-solgte-brokgrise-kontant-og-uden-kvittering",
+      "source": "tv2",
+      "title": "Folketingets formand solgte brokgrise kontant og uden kvittering",
+      "url": "https://nyheder.tv2.dk/politik/2026-12-15-folketingets-formand-solgte-brokgrise-kontant-og-uden-kvittering",
+      "date": "15/12/2026",
+      "type": "Politik",
+      "firstSeenAt": "2026-12-16T09:58:19.842Z",
+      "titleVi": "",
+      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/business/2026-12-16-3-millioner-gange-har-danskerne-tjekket-forskudsopgoerelsen",
+      "source": "tv2",
+      "title": "3 millioner gange har danskerne tjekket forskudsopgørelsen",
+      "url": "https://nyheder.tv2.dk/business/2026-12-16-3-millioner-gange-har-danskerne-tjekket-forskudsopgoerelsen",
+      "date": "16/12/2026",
+      "type": "Business",
+      "firstSeenAt": "2026-12-16T09:58:19.842Z",
+      "titleVi": "",
+      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/live/udland/2026-12-14-g20-topmoede-afholdes-i-usa",
+      "source": "tv2",
+      "title": "- Vi har Grønland for evigt, siger Trump",
+      "url": "https://nyheder.tv2.dk/live/udland/2026-12-14-g20-topmoede-afholdes-i-usa",
+      "date": "14/12/2026",
+      "type": "Live",
+      "firstSeenAt": "2026-12-14T06:40:11.255Z",
+      "titleVi": "",
+      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/live/udland/2026-05-16-midtvejsvalg-i-usa",
+      "source": "tv2",
+      "title": "Republikanernes flertal skrumper",
+      "url": "https://nyheder.tv2.dk/live/udland/2026-05-16-midtvejsvalg-i-usa",
+      "date": "16/05/2026",
+      "type": "Live",
+      "firstSeenAt": "2026-12-15T22:42:36.508Z",
+      "titleVi": "Đa số đảng Cộng hòa đang thu hẹp"
     },
     {
       "id": "https://nyheder.tv2.dk/udland/2026-12-15-betjent-tiltalt-for-skuddrab-paa-alex-pretti",
@@ -600,16 +704,6 @@
       "type": "Business",
       "firstSeenAt": "2026-12-15T22:42:36.508Z",
       "titleVi": "Các siêu thị thông báo bánh æbleskiver đã bán hết sau những sự cố rất đáng tiếc"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/live/politik/2025-08-11-dansk-politik",
-      "source": "tv2",
-      "title": "Partier ønsker opgørelse over indvandreres børnebørn",
-      "url": "https://nyheder.tv2.dk/live/politik/2025-08-11-dansk-politik",
-      "date": "11/08/2025",
-      "type": "Live",
-      "firstSeenAt": "2026-11-07T15:49:51.486Z",
-      "titleVi": "Các đảng muốn có danh sách các cháu của người nhập cư"
     },
     {
       "id": "https://nyheder.tv2.dk/live/samfund/2026-10-23-kaotiske-tilstande-i-koebenhavns-lufthavn",
@@ -730,86 +824,6 @@
       "type": "Krimi",
       "firstSeenAt": "2026-12-15T22:42:36.508Z",
       "titleVi": "Thanh thiếu niên gây mất an ninh tại một công viên nổi tiếng – có cả người tị nạn Ukraine trong nhóm"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/samfund/2026-12-14-et-besoeg-kostede-74-aarig-de-oejne-han-har-haft-i-25-aar",
-      "source": "tv2",
-      "title": "Ét besøg kostede 74-årig de \"øjne\", han har haft i 25 år",
-      "url": "https://nyheder.tv2.dk/samfund/2026-12-14-et-besoeg-kostede-74-aarig-de-oejne-han-har-haft-i-25-aar",
-      "date": "14/12/2026",
-      "type": "Samfund",
-      "firstSeenAt": "2026-12-15T22:42:36.508Z",
-      "titleVi": "Một lần thăm khám khiến người đàn ông 74 tuổi mất \"đôi mắt\" mà ông đã có trong 25 năm"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/samfund/2026-12-14-salg-af-fyrvaerkeri-til-private-skal-forbydes-forlanger-flere-organisationer",
-      "source": "tv2",
-      "title": "Salg af fyrværkeri til private skal forbydes, forlanger flere organisationer",
-      "url": "https://nyheder.tv2.dk/samfund/2026-12-14-salg-af-fyrvaerkeri-til-private-skal-forbydes-forlanger-flere-organisationer",
-      "date": "14/12/2026",
-      "type": "Samfund",
-      "firstSeenAt": "2026-12-15T22:42:36.508Z",
-      "titleVi": "Nhiều tổ chức yêu cầu phải cấm bán pháo hoa cho các cá nhân"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/krimi/2026-12-15-52-aarig-mand-straffes-med-et-aars-faengsel-for-tyveri-af-jernbaneklokker",
-      "source": "tv2",
-      "title": "52-årig mand straffes med ét års fængsel for tyveri af jernbaneklokker",
-      "url": "https://nyheder.tv2.dk/krimi/2026-12-15-52-aarig-mand-straffes-med-et-aars-faengsel-for-tyveri-af-jernbaneklokker",
-      "date": "15/12/2026",
-      "type": "Krimi",
-      "firstSeenAt": "2026-12-15T22:42:36.508Z",
-      "titleVi": "Người đàn ông 52 tuổi bị kết án một năm tù vì tội trộm chuông đường sắt"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/udland/2026-12-15-putins-udtalelser-under-topmoede-faar-vestlige-ledere-til-at-reagere-skarpt-med-undtagelse-af-en",
-      "source": "tv2",
-      "title": "Putins udtalelser under topmøde får vestlige ledere til at reagere skarpt – med undtagelse af én",
-      "url": "https://nyheder.tv2.dk/udland/2026-12-15-putins-udtalelser-under-topmoede-faar-vestlige-ledere-til-at-reagere-skarpt-med-undtagelse-af-en",
-      "date": "15/12/2026",
-      "type": "Udland",
-      "firstSeenAt": "2026-12-15T22:42:36.508Z",
-      "titleVi": "Những phát biểu của ông Putin tại hội nghị thượng đỉnh khiến các nhà lãnh đạo phương Tây phản ứng gay gắt – ngoại trừ một người"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/udland/2026-12-15-dommer-afviser-retssag-mod-trump-kritikeren-james-comey",
-      "source": "tv2",
-      "title": "Dommer afviser retssag mod Trump-kritikeren James Comey",
-      "url": "https://nyheder.tv2.dk/udland/2026-12-15-dommer-afviser-retssag-mod-trump-kritikeren-james-comey",
-      "date": "15/12/2026",
-      "type": "Udland",
-      "firstSeenAt": "2026-12-15T22:42:36.508Z",
-      "titleVi": "Thẩm phán bác bỏ vụ kiện chống lại James Comey, người chỉ trích ông Trump"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/udland/2026-12-15-milliardaer-giver-ansatte-millioner-i-testamente",
-      "source": "tv2",
-      "title": "Milliardær giver ansatte millioner i testamente",
-      "url": "https://nyheder.tv2.dk/udland/2026-12-15-milliardaer-giver-ansatte-millioner-i-testamente",
-      "date": "15/12/2026",
-      "type": "Udland",
-      "firstSeenAt": "2026-12-15T22:42:36.508Z",
-      "titleVi": "Tỷ phú để lại hàng triệu đô la cho nhân viên trong di chúc"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/live/tech/2026-09-09-seneste-nyt-om-ai",
-      "source": "tv2",
-      "title": "Premierminister advarer om risiko for farlig AI-hændelse inden for få uger",
-      "url": "https://nyheder.tv2.dk/live/tech/2026-09-09-seneste-nyt-om-ai",
-      "date": "09/09/2026",
-      "type": "Live",
-      "firstSeenAt": "2026-12-15T02:47:15.970Z",
-      "titleVi": "Thủ tướng cảnh báo về nguy cơ xảy ra sự cố AI nguy hiểm trong vòng vài tuần tới"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/live/business/2025-03-12-seneste-nyt-fra-de-finansielle-markeder",
-      "source": "tv2",
-      "title": "Amerikanske aktier lukker i fald efter AI-bekymringer",
-      "url": "https://nyheder.tv2.dk/live/business/2025-03-12-seneste-nyt-fra-de-finansielle-markeder",
-      "date": "12/03/2025",
-      "type": "Live",
-      "firstSeenAt": "2026-12-15T02:47:15.970Z",
-      "titleVi": "Chứng khoán Mỹ đóng cửa trong tình trạng giảm giá do những lo ngại về trí tuệ nhân tạo (AI)"
     },
     {
       "id": "https://www.kungahuset.se/arkiv/nyheter/2026-12-15-kungen-gav-avskedsaudienser-for-ambassadorer",
@@ -1034,13 +1048,14 @@
     {
       "id": "https://www.svenskdam.se/kungligt/just-nu-prinsessan-estelles-julmys-med-ines-2-klar-granen-pa-slottet/11762056",
       "source": "svenskdam",
-      "title": "JUST NU: Prinsessan Estelles julmys med Ines, 2 – klär granen på slottet",
+      "title": "Prinsessan Estelles julmys med Ines, 2 – klär granen på slottet",
       "url": "https://www.svenskdam.se/kungligt/just-nu-prinsessan-estelles-julmys-med-ines-2-klar-granen-pa-slottet/11762056",
       "date": "15/12/2026",
       "publishedAt": "2026-12-15T17:55:53+01:00",
       "type": "Kungligt",
       "firstSeenAt": "2026-12-15T22:42:36.508Z",
-      "titleVi": "NGAY BÂY GIỜ: Công chúa Estelle tận hưởng không khí Giáng sinh cùng Ines, 2 tuổi – trang trí cây thông tại cung điện"
+      "titleVi": "",
+      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
     },
     {
       "id": "https://www.svenskdam.se/kungligt/silvia-med-alla-barnbarnen-kungliga-syskonen-matchar/11763276",
@@ -1052,6 +1067,18 @@
       "type": "Kungligt",
       "firstSeenAt": "2026-12-15T22:42:36.508Z",
       "titleVi": "Những bức ảnh chụp cùng các cháu của Hoàng gia tiết lộ – kiểu tóc mới của Hoàng tử Oscar!"
+    },
+    {
+      "id": "https://www.svenskdam.se/kungligt/hovets-lyckliga-besked-om-prinsessan-madeleine-hela-familjen-fatt-veta/11762092",
+      "source": "svenskdam",
+      "title": "Hovets lyckliga besked om prinsessan Madeleine – precis före jul",
+      "url": "https://www.svenskdam.se/kungligt/hovets-lyckliga-besked-om-prinsessan-madeleine-hela-familjen-fatt-veta/11762092",
+      "date": "16/12/2026",
+      "publishedAt": "2026-12-16T06:00:00+01:00",
+      "type": "Kungligt",
+      "firstSeenAt": "2026-12-16T09:58:19.842Z",
+      "titleVi": "",
+      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
     },
     {
       "id": "https://www.svenskdam.se/kungligt/har-shoppar-drottning-silvia-julklappar-mitt-i-ruschen/11760419",
@@ -1067,68 +1094,26 @@
     {
       "id": "https://www.svenskdam.se/kungligt/just-nu-drottning-silvia-visar-upp-sin-nobelklanning-modeshow-pa-slottet/11762449",
       "source": "svenskdam",
-      "title": "JUST NU: Drottning Silvia visar sin nobelklänning – modeshow på slottet",
+      "title": "Drottning Silvia visar sin nobelklänning – modeshow på slottet",
       "url": "https://www.svenskdam.se/kungligt/just-nu-drottning-silvia-visar-upp-sin-nobelklanning-modeshow-pa-slottet/11762449",
       "date": "15/12/2026",
       "publishedAt": "2026-12-15T16:00:14+01:00",
       "type": "Kungligt",
       "firstSeenAt": "2026-12-15T22:42:36.508Z",
-      "titleVi": "NGAY BÂY GIỜ: Hoàng hậu Silvia giới thiệu chiếc váy dự tiệc Nobel của bà – buổi trình diễn thời trang tại cung điện"
+      "titleVi": "",
+      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
     },
     {
-      "id": "https://www.svenskdam.se/kungligt/drottning-silvia-stoppad-fran-resa-for-farligt/11762287",
+      "id": "https://www.svenskdam.se/noje/bjorn-ulvaeus-oppnar-upp-i-svt-sorgliga-beskedet-outhardligt/11763124",
       "source": "svenskdam",
-      "title": "Drottning Silvia, 82, stoppad från resa – förklaringen: \"För farligt\"",
-      "url": "https://www.svenskdam.se/kungligt/drottning-silvia-stoppad-fran-resa-for-farligt/11762287",
-      "date": "15/12/2026",
-      "publishedAt": "2026-12-15T12:17:11+01:00",
-      "type": "Kungligt",
-      "firstSeenAt": "2026-12-15T22:42:36.508Z",
-      "titleVi": "Hoàng hậu Silvia, 82 tuổi, bị cấm đi du lịch – lý do: \"Quá nguy hiểm\""
-    },
-    {
-      "id": "https://www.svenskdam.se/kungligt/kungen-kallar-in-till-blixtmote-pa-slottet-victoria-informerad/11762752",
-      "source": "svenskdam",
-      "title": "Kungen kallar in till blixtmöte på slottet – Victoria informerad",
-      "url": "https://www.svenskdam.se/kungligt/kungen-kallar-in-till-blixtmote-pa-slottet-victoria-informerad/11762752",
-      "date": "15/12/2026",
-      "publishedAt": "2026-12-15T12:55:40+01:00",
-      "type": "Kungligt",
-      "firstSeenAt": "2026-12-15T22:42:36.508Z",
-      "titleVi": "Nhà vua triệu tập cuộc họp chớp nhoáng tại cung điện – Công chúa Victoria đã được thông báo"
-    },
-    {
-      "id": "https://www.svenskdam.se/kungligt/drottning-silvias-gripande-ord-i-svt/11760730",
-      "source": "svenskdam",
-      "title": "Drottning Silvias tårfyllda ord i SVT: “Barnen som betalar priset”",
-      "url": "https://www.svenskdam.se/kungligt/drottning-silvias-gripande-ord-i-svt/11760730",
-      "date": "14/12/2026",
-      "publishedAt": "2026-12-14T19:15:29+01:00",
-      "type": "Kungligt",
-      "firstSeenAt": "2026-12-15T02:47:15.970Z",
-      "titleVi": "Những lời nói đẫm nước mắt của Hoàng hậu Silvia trên kênh SVT: “Những đứa trẻ phải gánh chịu hậu quả”"
-    },
-    {
-      "id": "https://www.svenskdam.se/noje/kikki-danielsson-staller-in-sorgliga-beskedet-halsoskal/11762145",
-      "source": "svenskdam",
-      "title": "Kikki Danielsson ställer in – sorgliga beskedet: \"Hälsoskäl\"",
-      "url": "https://www.svenskdam.se/noje/kikki-danielsson-staller-in-sorgliga-beskedet-halsoskal/11762145",
-      "date": "15/12/2026",
-      "publishedAt": "2026-12-15T10:36:16+01:00",
+      "title": "Björn Ulvaeus öppnar upp i SVT – sorgliga beskedet: \"Outhärdligt.\"",
+      "url": "https://www.svenskdam.se/noje/bjorn-ulvaeus-oppnar-upp-i-svt-sorgliga-beskedet-outhardligt/11763124",
+      "date": "16/12/2026",
+      "publishedAt": "2026-12-16T00:00:00+01:00",
       "type": "Nöje",
-      "firstSeenAt": "2026-12-15T22:42:36.508Z",
-      "titleVi": "Kikki Danielsson hủy bỏ – tin buồn: \"Lý do sức khỏe\""
-    },
-    {
-      "id": "https://www.svenskdam.se/noje/vader-madde-har-lamnat-tv4-huset-for-nya-uppdrag-glad-och-stolt/11761838",
-      "source": "svenskdam",
-      "title": "Väder-Madde har lämnat TV4-huset för nytt uppdrag: \"Glad och stolt\"",
-      "url": "https://www.svenskdam.se/noje/vader-madde-har-lamnat-tv4-huset-for-nya-uppdrag-glad-och-stolt/11761838",
-      "date": "15/12/2026",
-      "publishedAt": "2026-12-15T12:00:00+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-15T22:42:36.508Z",
-      "titleVi": "Người dẫn chương trình thời tiết Madde đã rời khỏi đài TV4 để nhận nhiệm vụ mới: \"Vui mừng và tự hào\""
+      "firstSeenAt": "2026-12-16T09:58:19.842Z",
+      "titleVi": "",
+      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
     },
     {
       "id": "https://www.svenskdam.se/kungligt/kronprinsessan-victorias-nobeldiadem-ar-inte-vad-det-ser-ut-att-vara/11757285",
@@ -1162,6 +1147,42 @@
       "type": "Creative studio",
       "firstSeenAt": "2026-11-25T19:36:07.034Z",
       "titleVi": "Cập nhật thói quen chăm sóc bản thân cho mùa đông khô hanh"
+    },
+    {
+      "id": "https://www.svenskdam.se/kungligt/kandiskvinnornas-stod-till-prinsessan-madeleine-efter-bilderna/11762608",
+      "source": "svenskdam",
+      "title": "Kändiskvinnornas stöd till prinsessan Madeleine – efter bilderna",
+      "url": "https://www.svenskdam.se/kungligt/kandiskvinnornas-stod-till-prinsessan-madeleine-efter-bilderna/11762608",
+      "date": "16/12/2026",
+      "publishedAt": "2026-12-16T10:00:00+01:00",
+      "type": "Kungligt",
+      "firstSeenAt": "2026-12-16T09:58:19.842Z",
+      "titleVi": "",
+      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
+    },
+    {
+      "id": "https://www.svenskdam.se/noje/bjorn-borg-och-hustruns-gemensamma-beslut-har-lamnat/11763531",
+      "source": "svenskdam",
+      "title": "Björn Borg och hustruns gemensamma beslut – har lämnat",
+      "url": "https://www.svenskdam.se/noje/bjorn-borg-och-hustruns-gemensamma-beslut-har-lamnat/11763531",
+      "date": "16/12/2026",
+      "publishedAt": "2026-12-16T09:00:00+01:00",
+      "type": "Nöje",
+      "firstSeenAt": "2026-12-16T09:58:19.842Z",
+      "titleVi": "",
+      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
+    },
+    {
+      "id": "https://www.svenskdam.se/kungligt/hovet-bekraftar-prins-joachim-lamnar-i-december-redo-att-lamna/11762667",
+      "source": "svenskdam",
+      "title": "Hovet bekräftar: Prins Joachim lämnar i december – redo att lämna",
+      "url": "https://www.svenskdam.se/kungligt/hovet-bekraftar-prins-joachim-lamnar-i-december-redo-att-lamna/11762667",
+      "date": "16/12/2026",
+      "publishedAt": "2026-12-16T08:00:00+01:00",
+      "type": "Kungligt",
+      "firstSeenAt": "2026-12-16T09:58:19.842Z",
+      "titleVi": "",
+      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
     },
     {
       "id": "https://www.svenskdam.se/noje/mark-levengoods-pinsamma-miss-tvingas-be-om-ursakt-somnade/11761552",
@@ -1296,6 +1317,95 @@
       "titleVi": "Maria Forsblom công khai mối quan hệ với đồng nghiệp – Bình luận của TV4"
     },
     {
+      "id": "https://www.svenskdam.se/kungligt/kungen-kallar-in-till-blixtmote-pa-slottet-victoria-informerad/11762752",
+      "source": "svenskdam",
+      "title": "Kungen kallar in till blixtmöte på slottet – Victoria informerad",
+      "url": "https://www.svenskdam.se/kungligt/kungen-kallar-in-till-blixtmote-pa-slottet-victoria-informerad/11762752",
+      "date": "15/12/2026",
+      "publishedAt": "2026-12-15T12:55:40+01:00",
+      "type": "Kungligt",
+      "firstSeenAt": "2026-12-15T22:42:36.508Z",
+      "titleVi": "Nhà vua triệu tập cuộc họp chớp nhoáng tại cung điện – Công chúa Victoria đã được thông báo"
+    },
+    {
+      "id": "https://www.svenskdam.se/kungligt/drottning-silvia-stoppad-fran-resa-for-farligt/11762287",
+      "source": "svenskdam",
+      "title": "Drottning Silvia, 82, stoppad från resa – förklaringen: \"För farligt\"",
+      "url": "https://www.svenskdam.se/kungligt/drottning-silvia-stoppad-fran-resa-for-farligt/11762287",
+      "date": "15/12/2026",
+      "publishedAt": "2026-12-15T12:17:11+01:00",
+      "type": "Kungligt",
+      "firstSeenAt": "2026-12-15T22:42:36.508Z",
+      "titleVi": "Hoàng hậu Silvia, 82 tuổi, bị cấm đi du lịch – lý do: \"Quá nguy hiểm\""
+    },
+    {
+      "id": "https://www.svenskdam.se/noje/charlotte-kallas-lyckliga-familjebesked-med-sambon-fredrik-ser-fram-emot/11759924",
+      "source": "svenskdam",
+      "title": "Charlotte Kallas lyckliga familjebesked med sambon Fredrik: \"Ser fram emot\"",
+      "url": "https://www.svenskdam.se/noje/charlotte-kallas-lyckliga-familjebesked-med-sambon-fredrik-ser-fram-emot/11759924",
+      "date": "15/12/2026",
+      "publishedAt": "2026-12-15T09:00:00+01:00",
+      "type": "Nöje",
+      "firstSeenAt": "2026-12-15T22:42:36.508Z",
+      "titleVi": "Tin vui về gia đình của Charlotte Kalla với bạn trai Fredrik: \"Rất mong chờ\""
+    },
+    {
+      "id": "https://www.svenskdam.se/kungligt/kungens-syssling-flugit-in-fran-tyskland-for-att-vara-vid-hans-sida/11760330",
+      "source": "svenskdam",
+      "title": "Kungens syssling flugit in från Tyskland – brådskande träff med familjen",
+      "url": "https://www.svenskdam.se/kungligt/kungens-syssling-flugit-in-fran-tyskland-for-att-vara-vid-hans-sida/11760330",
+      "date": "14/12/2026",
+      "publishedAt": "2026-12-14T20:00:00+01:00",
+      "type": "Kungligt",
+      "firstSeenAt": "2026-12-16T09:58:19.842Z",
+      "titleVi": "",
+      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
+    },
+    {
+      "id": "https://www.svenskdam.se/noje/pernilla-wahlgren-bekraftar-nya-jobbet-lamnar-tv-rutan/11760545",
+      "source": "svenskdam",
+      "title": "Pernilla Wahlgren bekräftar nya jobbet – lämnar tv-rutan",
+      "url": "https://www.svenskdam.se/noje/pernilla-wahlgren-bekraftar-nya-jobbet-lamnar-tv-rutan/11760545",
+      "date": "14/12/2026",
+      "publishedAt": "2026-12-14T22:00:00+01:00",
+      "type": "Nöje",
+      "firstSeenAt": "2026-12-15T02:47:15.970Z",
+      "titleVi": "Pernilla Wahlgren xác nhận công việc mới – rời khỏi màn ảnh truyền hình"
+    },
+    {
+      "id": "https://www.svenskdam.se/noje/bjorn-och-patricia-borgs-foraldrarlycka-leo-23-bekraftar-jattekul/11759711",
+      "source": "svenskdam",
+      "title": "Björn och Patricia Borgs familjelycka – 23-åriga Leo bekräftar: \"Fantastiskt\"",
+      "url": "https://www.svenskdam.se/noje/bjorn-och-patricia-borgs-foraldrarlycka-leo-23-bekraftar-jattekul/11759711",
+      "date": "14/12/2026",
+      "publishedAt": "2026-12-14T11:00:00+01:00",
+      "type": "Nöje",
+      "firstSeenAt": "2026-12-15T02:47:15.970Z",
+      "titleVi": "Hạnh phúc gia đình của Björn và Patricia Borg – Leo, 23 tuổi, xác nhận: \"Thật tuyệt vời\""
+    },
+    {
+      "id": "https://www.svenskdam.se/noje/vader-madde-har-lamnat-tv4-huset-for-nya-uppdrag-glad-och-stolt/11761838",
+      "source": "svenskdam",
+      "title": "Väder-Madde har lämnat TV4-huset för nytt uppdrag: \"Glad och stolt\"",
+      "url": "https://www.svenskdam.se/noje/vader-madde-har-lamnat-tv4-huset-for-nya-uppdrag-glad-och-stolt/11761838",
+      "date": "15/12/2026",
+      "publishedAt": "2026-12-15T12:00:00+01:00",
+      "type": "Nöje",
+      "firstSeenAt": "2026-12-15T22:42:36.508Z",
+      "titleVi": "Người dẫn chương trình thời tiết Madde đã rời khỏi đài TV4 để nhận nhiệm vụ mới: \"Vui mừng và tự hào\""
+    },
+    {
+      "id": "https://www.svenskdam.se/noje/kikki-danielsson-staller-in-sorgliga-beskedet-halsoskal/11762145",
+      "source": "svenskdam",
+      "title": "Kikki Danielsson ställer in – sorgliga beskedet: \"Hälsoskäl\"",
+      "url": "https://www.svenskdam.se/noje/kikki-danielsson-staller-in-sorgliga-beskedet-halsoskal/11762145",
+      "date": "15/12/2026",
+      "publishedAt": "2026-12-15T10:36:16+01:00",
+      "type": "Nöje",
+      "firstSeenAt": "2026-12-15T22:42:36.508Z",
+      "titleVi": "Kikki Danielsson hủy bỏ – tin buồn: \"Lý do sức khỏe\""
+    },
+    {
       "id": "https://www.svenskdam.se/kungligt/soldatens-missode-framfor-prins-william-har-hander-det-som-inte-far-ske/11760570",
       "source": "svenskdam",
       "title": "Soldatens missöde framför prins William – här händer det som inte får ske!",
@@ -1316,127 +1426,6 @@
       "type": "Nöje",
       "firstSeenAt": "2026-12-15T22:42:36.508Z",
       "titleVi": "Tại đây, Maria Forsblom công khai trêu chọc đồng nghiệp – những bức ảnh điên rồ"
-    },
-    {
-      "id": "https://www.svenskdam.se/noje/charlotte-kallas-lyckliga-familjebesked-med-sambon-fredrik-ser-fram-emot/11759924",
-      "source": "svenskdam",
-      "title": "Charlotte Kallas lyckliga familjebesked med sambon Fredrik: \"Ser fram emot\"",
-      "url": "https://www.svenskdam.se/noje/charlotte-kallas-lyckliga-familjebesked-med-sambon-fredrik-ser-fram-emot/11759924",
-      "date": "15/12/2026",
-      "publishedAt": "2026-12-15T09:00:00+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-15T22:42:36.508Z",
-      "titleVi": "Tin vui về gia đình của Charlotte Kalla với bạn trai Fredrik: \"Rất mong chờ\""
-    },
-    {
-      "id": "https://www.svenskdam.se/kungligt/netflix-inblandade-i-marius-fallet-flera-kontaktade-problematiskt/11760521",
-      "source": "svenskdam",
-      "title": "Netflix inblandade i Marius-fallet – flera kontaktade: “Problematiskt”",
-      "url": "https://www.svenskdam.se/kungligt/netflix-inblandade-i-marius-fallet-flera-kontaktade-problematiskt/11760521",
-      "date": "15/12/2026",
-      "publishedAt": "2026-12-15T08:00:00+01:00",
-      "type": "Kungligt",
-      "firstSeenAt": "2026-12-15T22:42:36.508Z",
-      "titleVi": "Netflix liên quan đến vụ án Marius – nhiều người được liên hệ: “Có vấn đề”"
-    },
-    {
-      "id": "https://www.svenskdam.se/noje/jenny-stromstedt-slutade-jobba-med-steffo-nya-orden-om-relationen/11760635",
-      "source": "svenskdam",
-      "title": "Jenny Strömstedt slutade jobba med Steffo – nya orden om relationen",
-      "url": "https://www.svenskdam.se/noje/jenny-stromstedt-slutade-jobba-med-steffo-nya-orden-om-relationen/11760635",
-      "date": "15/12/2026",
-      "publishedAt": "2026-12-15T07:00:00+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-15T22:42:36.508Z",
-      "titleVi": "Jenny Strömstedt ngừng làm việc với Steffo – những lời mới về mối quan hệ"
-    },
-    {
-      "id": "https://www.svenskdam.se/noje/talmannens-fru-helena-norlen-dod-blev-51-ar-gammal/11760444",
-      "source": "svenskdam",
-      "title": "Talmannens fru Helena Norlén död – blev 51 år gammal",
-      "url": "https://www.svenskdam.se/noje/talmannens-fru-helena-norlen-dod-blev-51-ar-gammal/11760444",
-      "date": "14/12/2026",
-      "publishedAt": "2026-12-14T12:56:08+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-15T02:47:15.970Z",
-      "titleVi": "Bà Helena Norlén, vợ của Chủ tịch Quốc hội, qua đời ở tuổi 51"
-    },
-    {
-      "id": "https://www.svenskdam.se/noje/den-ofrivillige-tomten-anmald-efter-lilla-flickans-ord-ar-ett-barnprogram/11759918",
-      "source": "svenskdam",
-      "title": "Den ofrivillige tomten anmäld – efter lilla flickans ord: \"Är ett barnprogram\"",
-      "url": "https://www.svenskdam.se/noje/den-ofrivillige-tomten-anmald-efter-lilla-flickans-ord-ar-ett-barnprogram/11759918",
-      "date": "14/12/2026",
-      "publishedAt": "2026-12-14T11:30:00+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-15T02:47:15.970Z",
-      "titleVi": "Ông già Noel bất đắc dĩ bị tố cáo – sau lời nói của cô bé: \"Đó là một chương trình dành cho trẻ em\""
-    },
-    {
-      "id": "https://www.svenskdam.se/noje/bjorn-och-patricia-borgs-foraldrarlycka-leo-23-bekraftar-jattekul/11759711",
-      "source": "svenskdam",
-      "title": "Björn och Patricia Borgs familjelycka – 23-åriga Leo bekräftar: \"Fantastiskt\"",
-      "url": "https://www.svenskdam.se/noje/bjorn-och-patricia-borgs-foraldrarlycka-leo-23-bekraftar-jattekul/11759711",
-      "date": "14/12/2026",
-      "publishedAt": "2026-12-14T11:00:00+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-15T02:47:15.970Z",
-      "titleVi": "Hạnh phúc gia đình của Björn và Patricia Borg – Leo, 23 tuổi, xác nhận: \"Thật tuyệt vời\""
-    },
-    {
-      "id": "https://www.svenskdam.se/noje/lars-och-junior-lerin-har-bestamt-sig-gar-skilda-vagar-inte-bara-svartvitt/11758834",
-      "source": "svenskdam",
-      "title": "Lars och Junior Lerin har bestämt sig – går skilda vägar: \"Inte bara svartvitt\"",
-      "url": "https://www.svenskdam.se/noje/lars-och-junior-lerin-har-bestamt-sig-gar-skilda-vagar-inte-bara-svartvitt/11758834",
-      "date": "13/12/2026",
-      "publishedAt": "2026-12-13T08:00:00+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-13T16:27:31.192Z",
-      "titleVi": "Lars và Junior Lerin đã quyết định - đi theo con đường riêng: \"Không chỉ đen trắng\""
-    },
-    {
-      "id": "https://www.svenskdam.se/nobel/sa-mycket-kostade-prinsessan-sofias-klanning-nobelblasan-ar-pa-rea/11760584",
-      "source": "svenskdam",
-      "title": "Så mycket kostade prinsessan Sofias klänning – Nobelblåsan är på rea (!)",
-      "url": "https://www.svenskdam.se/nobel/sa-mycket-kostade-prinsessan-sofias-klanning-nobelblasan-ar-pa-rea/11760584",
-      "date": "15/12/2026",
-      "publishedAt": "2026-12-15T06:00:00+01:00",
-      "type": "Nobel",
-      "firstSeenAt": "2026-12-15T22:42:36.508Z",
-      "titleVi": "Đây là giá của chiếc váy của Công chúa Sofia – Chiếc váy mặc tại lễ trao giải Nobel đang được giảm giá (!)"
-    },
-    {
-      "id": "https://www.svenskdam.se/noje/rasar-efter-bilderna-pa-peter-forsbergs-nya-inget-till-overs/11759987",
-      "source": "svenskdam",
-      "title": "Rasar efter bilderna på Peter Forsbergs nya: ”Inget till övers”",
-      "url": "https://www.svenskdam.se/noje/rasar-efter-bilderna-pa-peter-forsbergs-nya-inget-till-overs/11759987",
-      "date": "15/12/2026",
-      "publishedAt": "2026-12-15T00:00:00+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-15T02:47:15.970Z",
-      "titleVi": "Phẫn nộ sau những bức ảnh về người mới của Peter Forsberg: \"Không còn gì để nói\""
-    },
-    {
-      "id": "https://www.svenskdam.se/noje/pernilla-wahlgren-bekraftar-nya-jobbet-lamnar-tv-rutan/11760545",
-      "source": "svenskdam",
-      "title": "Pernilla Wahlgren bekräftar nya jobbet – lämnar tv-rutan",
-      "url": "https://www.svenskdam.se/noje/pernilla-wahlgren-bekraftar-nya-jobbet-lamnar-tv-rutan/11760545",
-      "date": "14/12/2026",
-      "publishedAt": "2026-12-14T22:00:00+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-15T02:47:15.970Z",
-      "titleVi": "Pernilla Wahlgren xác nhận công việc mới – rời khỏi màn ảnh truyền hình"
-    },
-    {
-      "id": "https://www.svenskdam.se/kungligt/dottrarnas-tydliga-stod-besoker-skandalprinsen-i-hemmet/11761663",
-      "source": "svenskdam",
-      "title": "Döttrarnas tydliga stöd – besöker skandalprinsen i hemmet",
-      "url": "https://www.svenskdam.se/kungligt/dottrarnas-tydliga-stod-besoker-skandalprinsen-i-hemmet/11761663",
-      "date": "14/12/2026",
-      "publishedAt": "2026-12-14T21:42:35+01:00",
-      "type": "Kungligt",
-      "firstSeenAt": "2026-12-15T02:47:15.970Z",
-      "titleVi": "Sự ủng hộ rõ ràng của các cô con gái – đến thăm vị hoàng tử dính bê bối tại nhà riêng"
     },
     {
       "id": "https://www.kongehuset.no/presse/pressemeldinger/endringer-som-folge-av-tronskiftet",
