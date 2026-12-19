@@ -1,6 +1,6 @@
 {
   "monitoringStartedAt": "2026-09-28T00:17:35.319Z",
-  "updatedAt": "2026-12-18T23:23:07.723Z",
+  "updatedAt": "2026-12-19T02:27:56.543Z",
   "sources": {
     "kongehuset": {
       "name": "Kongehuset",
@@ -33,9 +33,9 @@
       "language": "sv",
       "monitoringStartedAt": "2026-10-01T16:20:13.213Z",
       "status": {
-        "state": "error",
-        "message": "fetch failed",
-        "changedAt": "2026-12-18T23:23:07.723Z"
+        "state": "ok",
+        "message": "",
+        "changedAt": "2026-12-19T02:27:56.543Z"
       }
     },
     "svenskdam": {
@@ -1371,17 +1371,6 @@
       "type": "Nöje",
       "firstSeenAt": "2026-12-17T07:36:55.747Z",
       "titleVi": "Người trúng số có ý định rời khỏi đất nước - người ta phát hiện ra anh ta có vài tờ vé số"
-    },
-    {
-      "id": "https://www.svenskdam.se/nobel/tittare-ser-rott-efter-svt-nobelsandning-har-anmalt-programmet/11764030",
-      "source": "svenskdam",
-      "title": "Tittare ser rött efter orden i SVT:s Nobelsändning – har anmält programmet",
-      "url": "https://www.svenskdam.se/nobel/tittare-ser-rott-efter-svt-nobelsandning-har-anmalt-programmet/11764030",
-      "date": "16/12/2026",
-      "publishedAt": "2026-12-16T17:00:00+01:00",
-      "type": "Nobel",
-      "firstSeenAt": "2026-12-16T19:51:32.414Z",
-      "titleVi": "Khán giả nổi giận sau những lời bình luận trong chương trình phát sóng về giải Nobel của SVT – đã khiếu nại chương trình"
     },
     {
       "id": "https://www.svenskdam.se/noje/bjorn-borg-och-hustruns-gemensamma-beslut-har-lamnat/11763531",
