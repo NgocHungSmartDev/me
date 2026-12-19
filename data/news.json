@@ -1,6 +1,6 @@
 {
   "monitoringStartedAt": "2026-09-28T00:17:35.319Z",
-  "updatedAt": "2026-12-19T18:43:15.004Z",
+  "updatedAt": "2026-12-19T21:43:50.389Z",
   "sources": {
     "kongehuset": {
       "name": "Kongehuset",
@@ -522,6 +522,56 @@
       "titleVi": "Giáng sinh năm 2026 của Hoàng gia"
     },
     {
+      "id": "https://nyheder.tv2.dk/live/2024-09-08-seneste-nyt-om-krigen-i-ukraine-70b1d6cc-0720-404e-9878-45546e1999e7",
+      "source": "tv2",
+      "title": "Tidligere ukrainsk forsvarschef stopper som ambassadør",
+      "url": "https://nyheder.tv2.dk/live/2024-09-08-seneste-nyt-om-krigen-i-ukraine-70b1d6cc-0720-404e-9878-45546e1999e7",
+      "date": "08/09/2024",
+      "type": "Live",
+      "firstSeenAt": "2026-09-28T00:30:42.330Z",
+      "titleVi": "Cựu Tổng tư lệnh quân đội Ukraine từ chức đại sứ"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/live/udland/2026-10-26-valg-i-israel",
+      "source": "tv2",
+      "title": "Netanyahu efter voldelig demonstration: - Vi er kun lige begyndt",
+      "url": "https://nyheder.tv2.dk/live/udland/2026-10-26-valg-i-israel",
+      "date": "26/10/2026",
+      "type": "Live",
+      "firstSeenAt": "2026-12-19T21:43:50.389Z",
+      "titleVi": "Ông Netanyahu sau cuộc biểu tình bạo lực: - Chúng ta mới chỉ bắt đầu"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/samfund/2026-12-19-elvira-pitzner-og-mortada-haddad-er-blevet-skilt",
+      "source": "tv2",
+      "title": "Elvira Pitzner og Mortada Haddad er blevet skilt",
+      "url": "https://nyheder.tv2.dk/samfund/2026-12-19-elvira-pitzner-og-mortada-haddad-er-blevet-skilt",
+      "date": "19/12/2026",
+      "type": "Samfund",
+      "firstSeenAt": "2026-12-19T21:43:50.389Z",
+      "titleVi": "Elvira Pitzner và Mortada Haddad đã ly hôn"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/live/kort-nyt",
+      "source": "tv2",
+      "title": "Politi undersøger mistænkeligt forhold i Sønderjylland",
+      "url": "https://nyheder.tv2.dk/live/kort-nyt",
+      "date": "—",
+      "type": "Live",
+      "firstSeenAt": "2026-09-28T00:30:42.330Z",
+      "titleVi": "Cảnh sát đang điều tra một mối quan hệ đáng ngờ ở Nam Jutland"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/udland/2026-12-19-kort-fra-frontlinjen-viser-ukraines-lyspunkt-fra-krigen-i-2026",
+      "source": "tv2",
+      "title": "Kort fra frontlinjen viser Ukraines \"lyspunkt\" fra krigen i 2026",
+      "url": "https://nyheder.tv2.dk/udland/2026-12-19-kort-fra-frontlinjen-viser-ukraines-lyspunkt-fra-krigen-i-2026",
+      "date": "19/12/2026",
+      "type": "Udland",
+      "firstSeenAt": "2026-12-19T21:43:50.389Z",
+      "titleVi": "Bản đồ từ tiền tuyến cho thấy \"điểm sáng\" của Ukraine trong cuộc chiến năm 2026"
+    },
+    {
       "id": "https://nyheder.tv2.dk/live/udland/2026-10-02-landsdaekkende-protester-i-frankrig",
       "source": "tv2",
       "title": "370 anholdt ved demonstrationer i Frankrig",
@@ -532,16 +582,6 @@
       "titleVi": "370 người bị bắt giữ trong các cuộc biểu tình ở Pháp"
     },
     {
-      "id": "https://nyheder.tv2.dk/live/kort-nyt",
-      "source": "tv2",
-      "title": "Flere køretøjer del af ulykke i Aarhus",
-      "url": "https://nyheder.tv2.dk/live/kort-nyt",
-      "date": "—",
-      "type": "Live",
-      "firstSeenAt": "2026-09-28T00:30:42.330Z",
-      "titleVi": "Nhiều phương tiện tham gia vào vụ tai nạn ở Aarhus"
-    },
-    {
       "id": "https://nyheder.tv2.dk/live/udland/2026-12-19-spoerg-iranerne-om-livet-i-det-krigsramte-land",
       "source": "tv2",
       "title": "TV 2 giver danskernes spørgsmål videre til iranerne",
@@ -550,6 +590,36 @@
       "type": "Live",
       "firstSeenAt": "2026-12-19T14:28:46.844Z",
       "titleVi": "Đài truyền hình TV 2 chuyển các câu hỏi của người Đan Mạch cho người Iran"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/live/tech/2026-09-09-seneste-nyt-om-ai",
+      "source": "tv2",
+      "title": "Ledende Google-ingeniør advarer om AI-Tjernobyl",
+      "url": "https://nyheder.tv2.dk/live/tech/2026-09-09-seneste-nyt-om-ai",
+      "date": "09/09/2026",
+      "type": "Live",
+      "firstSeenAt": "2026-12-19T21:43:50.389Z",
+      "titleVi": "Kỹ sư trưởng của Google cảnh báo về thảm họa AI tương tự như Chernobyl"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/samfund/2026-12-19-lavede-1731-tons-risalamande-nu-forsoeger-de-at-slaa-rekorden",
+      "source": "tv2",
+      "title": "Lavede 1731 tons risalamande - nu forsøger de at slå rekorden",
+      "url": "https://nyheder.tv2.dk/samfund/2026-12-19-lavede-1731-tons-risalamande-nu-forsoeger-de-at-slaa-rekorden",
+      "date": "19/12/2026",
+      "type": "Samfund",
+      "firstSeenAt": "2026-12-19T21:43:50.389Z",
+      "titleVi": "Đã làm ra 1.731 tấn bánh pudding gạo - giờ đây họ đang cố gắng phá kỷ lục"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/krimi/2026-12-19-22-aarig-mand-varetaegtsfaengslet-efter-at-have-stukket-59-aarig",
+      "source": "tv2",
+      "title": "22-årig mand varetægtsfængslet efter at have stukket 59-årig",
+      "url": "https://nyheder.tv2.dk/krimi/2026-12-19-22-aarig-mand-varetaegtsfaengslet-efter-at-have-stukket-59-aarig",
+      "date": "19/12/2026",
+      "type": "Krimi",
+      "firstSeenAt": "2026-12-19T21:43:50.389Z",
+      "titleVi": "Người đàn ông 22 tuổi bị tạm giam sau khi đâm người đàn ông 59 tuổi"
     },
     {
       "id": "https://nyheder.tv2.dk/samfund/2026-12-19-basses-ejer-maatte-give-ham-fra-sig-nu-staar-over-50-familier-i-koe",
@@ -630,16 +700,6 @@
       "type": "Udland",
       "firstSeenAt": "2026-12-19T18:43:15.004Z",
       "titleVi": "- Đây thực sự là một kịch bản đáng sợ, một giáo sư nhận định về những tin đồn liên quan đến Cuba"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/live/2024-09-08-seneste-nyt-om-krigen-i-ukraine-70b1d6cc-0720-404e-9878-45546e1999e7",
-      "source": "tv2",
-      "title": "Tidligere ukrainsk forsvarschef stopper som ambassadør",
-      "url": "https://nyheder.tv2.dk/live/2024-09-08-seneste-nyt-om-krigen-i-ukraine-70b1d6cc-0720-404e-9878-45546e1999e7",
-      "date": "08/09/2024",
-      "type": "Live",
-      "firstSeenAt": "2026-09-28T00:30:42.330Z",
-      "titleVi": "Cựu Tổng tư lệnh quân đội Ukraine từ chức đại sứ"
     },
     {
       "id": "https://nyheder.tv2.dk/live/business/2025-08-20-turbulente-tider-i-novo",
@@ -750,66 +810,6 @@
       "type": "Samfund",
       "firstSeenAt": "2026-12-19T14:28:46.844Z",
       "titleVi": "Nhân viên trí tuệ nhân tạo nói rằng cha anh ta đã qua đời – nhưng đó là lời nói dối"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/trafik/2026-12-19-vil-du-undgaa-den-vaerste-juletrafik-skal-du-ikke-koere-paa-disse-tidspunkter",
-      "source": "tv2",
-      "title": "Vil du undgå den værste juletrafik, skal du ikke køre på disse tidspunkter",
-      "url": "https://nyheder.tv2.dk/trafik/2026-12-19-vil-du-undgaa-den-vaerste-juletrafik-skal-du-ikke-koere-paa-disse-tidspunkter",
-      "date": "19/12/2026",
-      "type": "Trafik",
-      "firstSeenAt": "2026-12-19T14:28:46.844Z",
-      "titleVi": "Nếu bạn muốn tránh tình trạng giao thông tồi tệ nhất vào dịp Giáng sinh, đừng lái xe vào những thời điểm này"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/live/politik/2025-08-11-dansk-politik",
-      "source": "tv2",
-      "title": "Transportminister vil overveje forbud mod elløbehjul",
-      "url": "https://nyheder.tv2.dk/live/politik/2025-08-11-dansk-politik",
-      "date": "11/08/2025",
-      "type": "Live",
-      "firstSeenAt": "2026-11-07T15:49:51.486Z",
-      "titleVi": "Bộ trưởng Bộ GTVT sẽ xem xét cấm xe máy điện"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/live/udland/2025-07-18-storbritannien-overvejer-at-fjerne-eksprins-andrew-fra-arvefoelge",
-      "source": "tv2",
-      "title": "Trump nedlægger veto mod at offentliggøre flere Epstein-dokumenter",
-      "url": "https://nyheder.tv2.dk/live/udland/2025-07-18-storbritannien-overvejer-at-fjerne-eksprins-andrew-fra-arvefoelge",
-      "date": "18/07/2025",
-      "type": "Live",
-      "firstSeenAt": "2026-12-17T07:36:55.747Z",
-      "titleVi": "Trump phủ quyết việc công bố thêm tài liệu về Epstein"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/udland/2026-12-17-ruslands-hemmelige-dommedagsradio-afsloeret-af-ai",
-      "source": "tv2",
-      "title": "Ruslands hemmelige \"dommedagsradio\" afsløret af AI",
-      "url": "https://nyheder.tv2.dk/udland/2026-12-17-ruslands-hemmelige-dommedagsradio-afsloeret-af-ai",
-      "date": "17/12/2026",
-      "type": "Udland",
-      "firstSeenAt": "2026-12-19T08:26:19.761Z",
-      "titleVi": "\"Đài phát thanh ngày tận thế\" bí mật của Nga được AI tiết lộ"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/2026-12-18-hun-havde-et-maal-i-livet-men-en-dag-landede-hun-forkert-paa-sine-foedder",
-      "source": "tv2",
-      "title": "Hun havde ét mål i livet – men en dag landede hun forkert på sine fødder",
-      "url": "https://nyheder.tv2.dk/2026-12-18-hun-havde-et-maal-i-livet-men-en-dag-landede-hun-forkert-paa-sine-foedder",
-      "date": "18/12/2026",
-      "type": "Nyheder",
-      "firstSeenAt": "2026-12-19T08:26:19.761Z",
-      "titleVi": "Cô ấy có một mục tiêu trong cuộc đời - nhưng một ngày nọ cô ấy đã đi nhầm chân"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/live/udland/2024-12-07-mand-doemt-for-drab-paa-topchef-i-new-york",
-      "source": "tv2",
-      "title": "Luigi Mangione idømt mere end 35 års fængsel",
-      "url": "https://nyheder.tv2.dk/live/udland/2024-12-07-mand-doemt-for-drab-paa-topchef-i-new-york",
-      "date": "07/12/2024",
-      "type": "Live",
-      "firstSeenAt": "2026-12-18T23:23:07.723Z",
-      "titleVi": "Luigi Mangione bị kết án hơn 35 năm tù"
     },
     {
       "id": "https://www.kungahuset.se/arkiv/nyheter/2026-12-18-drottningen-tog-emot-2026-ars-julgranar-tillsammans-med-sina-barnbarn",
@@ -1065,15 +1065,15 @@
       "titleVi": "Tin sốt dẻo! Công chúa kế vị Victoria sẽ tổ chức sinh nhật lần thứ 50 tại đây"
     },
     {
-      "id": "https://www.svenskdam.se/kungligt/underbara-bilder-sa-kladde-sig-vara-kungar-och-drottningar-nar-de-var-unga/11762678",
+      "id": "https://www.svenskdam.se/kungligt/prinsessan-lamnar-storbritannien-efter-alla-skandaler/11770819",
       "source": "svenskdam",
-      "title": "Underbara bilder: Så klädde sig våra kungar och drottningar – när de var unga!",
-      "url": "https://www.svenskdam.se/kungligt/underbara-bilder-sa-kladde-sig-vara-kungar-och-drottningar-nar-de-var-unga/11762678",
+      "title": "Prinsessan lämnar Storbritannien – efter alla skandaler",
+      "url": "https://www.svenskdam.se/kungligt/prinsessan-lamnar-storbritannien-efter-alla-skandaler/11770819",
       "date": "19/12/2026",
-      "publishedAt": "2026-12-19T07:00:00+01:00",
+      "publishedAt": "2026-12-19T19:00:00+01:00",
       "type": "Kungligt",
-      "firstSeenAt": "2026-12-19T08:26:19.761Z",
-      "titleVi": "Những bức ảnh tuyệt vời: Đây là cách các vị vua và hoàng hậu của chúng ta ăn mặc - khi họ còn trẻ!"
+      "firstSeenAt": "2026-12-19T18:43:15.004Z",
+      "titleVi": "Nữ công tước rời Vương quốc Anh – sau tất cả những vụ bê bối"
     },
     {
       "id": "https://www.svenskdam.se/noje/annie-loof-har-opererats-for-brostcancer/11770423",
@@ -1098,15 +1098,15 @@
       "titleVi": "Tại đây, Babben bất ngờ với tình yêu bí mật: \"Vô giá\""
     },
     {
-      "id": "https://www.svenskdam.se/kungligt/estelle-och-leonore-i-looken-som-blivit-en-snackis-supersynkade/11767976",
+      "id": "https://www.svenskdam.se/kungligt/underbara-bilder-sa-kladde-sig-vara-kungar-och-drottningar-nar-de-var-unga/11762678",
       "source": "svenskdam",
-      "title": "Estelle och Leonore i looken som blivit en snackis: ”Supersynkade”",
-      "url": "https://www.svenskdam.se/kungligt/estelle-och-leonore-i-looken-som-blivit-en-snackis-supersynkade/11767976",
-      "date": "18/12/2026",
-      "publishedAt": "2026-12-18T18:16:44+01:00",
+      "title": "Underbara bilder: Så klädde sig våra kungar och drottningar – när de var unga!",
+      "url": "https://www.svenskdam.se/kungligt/underbara-bilder-sa-kladde-sig-vara-kungar-och-drottningar-nar-de-var-unga/11762678",
+      "date": "19/12/2026",
+      "publishedAt": "2026-12-19T07:00:00+01:00",
       "type": "Kungligt",
-      "firstSeenAt": "2026-12-18T19:47:17.619Z",
-      "titleVi": "Estelle và Leonore trong vẻ ngoài trở thành tâm điểm bàn tán: \"Siêu đồng bộ\""
+      "firstSeenAt": "2026-12-19T08:26:19.761Z",
+      "titleVi": "Những bức ảnh tuyệt vời: Đây là cách các vị vua và hoàng hậu của chúng ta ăn mặc - khi họ còn trẻ!"
     },
     {
       "id": "https://www.svenskdam.se/kungligt/drottning-silvia-bekraftar-kommer-lamna-over-till-madeleine-efter-27-ar/11766109",
@@ -1151,17 +1151,6 @@
       "type": "Kungligt",
       "firstSeenAt": "2026-12-18T15:12:25.961Z",
       "titleVi": "Được mời tham dự bữa tiệc Giáng sinh riêng tư của Hoàng gia - Danh sách đóng gói bí mật được tiết lộ"
-    },
-    {
-      "id": "https://www.svenskdam.se/kungligt/prinsessan-lamnar-storbritannien-efter-alla-skandaler/11770819",
-      "source": "svenskdam",
-      "title": "Prinsessan lämnar Storbritannien – efter alla skandaler",
-      "url": "https://www.svenskdam.se/kungligt/prinsessan-lamnar-storbritannien-efter-alla-skandaler/11770819",
-      "date": "19/12/2026",
-      "publishedAt": "2026-12-19T19:00:00+01:00",
-      "type": "Kungligt",
-      "firstSeenAt": "2026-12-19T18:43:15.004Z",
-      "titleVi": "Nữ công tước rời Vương quốc Anh – sau tất cả những vụ bê bối"
     },
     {
       "id": "https://www.svenskdam.se/noje/frida-karlsson-bekraftar-beslutet-med-pojkvannen-simon/11766874",
@@ -1261,6 +1250,17 @@
       "type": "Kungligt",
       "firstSeenAt": "2026-12-18T19:47:17.619Z",
       "titleVi": "Chuyến đi bí mật của Harry với Meghan được tiết lộ - đã đưa bọn trẻ đi cùng"
+    },
+    {
+      "id": "https://www.svenskdam.se/kungligt/estelle-och-leonore-i-looken-som-blivit-en-snackis-supersynkade/11767976",
+      "source": "svenskdam",
+      "title": "Estelle och Leonore i looken som blivit en snackis: ”Supersynkade”",
+      "url": "https://www.svenskdam.se/kungligt/estelle-och-leonore-i-looken-som-blivit-en-snackis-supersynkade/11767976",
+      "date": "18/12/2026",
+      "publishedAt": "2026-12-18T18:16:44+01:00",
+      "type": "Kungligt",
+      "firstSeenAt": "2026-12-18T19:47:17.619Z",
+      "titleVi": "Estelle và Leonore trong vẻ ngoài trở thành tâm điểm bàn tán: \"Siêu đồng bộ\""
     },
     {
       "id": "https://www.svenskdam.se/noje/sanna-nielsen-lagger-ner-tarfyllda-beskedet-sista-giget/11768267",
