@@ -1,6 +1,6 @@
 {
   "monitoringStartedAt": "2026-09-28T00:17:35.319Z",
-  "updatedAt": "2026-12-20T19:49:09.340Z",
+  "updatedAt": "2026-12-20T23:06:55.651Z",
   "sources": {
     "kongehuset": {
       "name": "Kongehuset",
@@ -524,12 +524,12 @@
     {
       "id": "https://nyheder.tv2.dk/live/kort-nyt",
       "source": "tv2",
-      "title": "Uheld spærrer spor på Sydmotorvejen",
+      "title": "Eurostar melder om \"uautoriseret aktivitet\"",
       "url": "https://nyheder.tv2.dk/live/kort-nyt",
       "date": "—",
       "type": "Live",
       "firstSeenAt": "2026-09-28T00:30:42.330Z",
-      "titleVi": "Tai nạn gây tắc đường trên đường cao tốc phía Nam"
+      "titleVi": "Eurostar báo cáo về \"hoạt động trái phép\""
     },
     {
       "id": "https://nyheder.tv2.dk/live/2024-09-08-seneste-nyt-om-krigen-i-ukraine-70b1d6cc-0720-404e-9878-45546e1999e7",
@@ -542,16 +542,6 @@
       "titleVi": "Ukraine tấn công cây cầu mang tính biểu tượng của Putin trong một \"cuộc tấn công quy mô lớn\""
     },
     {
-      "id": "https://nyheder.tv2.dk/udland/2026-12-20-efterretningsagent-fremviser-vestlig-elektronik-fundet-i-russiske-selvmords-droner",
-      "source": "tv2",
-      "title": "Efterretningsagent fremviser vestlig elektronik fundet i russiske 'selvmords'-droner",
-      "url": "https://nyheder.tv2.dk/udland/2026-12-20-efterretningsagent-fremviser-vestlig-elektronik-fundet-i-russiske-selvmords-droner",
-      "date": "20/12/2026",
-      "type": "Udland",
-      "firstSeenAt": "2026-12-20T19:49:09.340Z",
-      "titleVi": "Cán bộ tình báo trưng bày các thiết bị điện tử của phương Tây được tìm thấy trong các máy bay không người lái \"tự sát\" của Nga"
-    },
-    {
       "id": "https://nyheder.tv2.dk/live/udland/2026-10-26-uro-efter-valg-i-israel",
       "source": "tv2",
       "title": "43 betjente såret under voldsomme protester",
@@ -560,6 +550,56 @@
       "type": "Live",
       "firstSeenAt": "2026-12-20T05:00:12.082Z",
       "titleVi": "43 cảnh sát bị thương trong các cuộc biểu tình bạo lực"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/samfund/2026-12-20-hun-arbejdede-paa-udskaeldt-botilbud-jeg-er-tit-gaaet-graedende-hjem-fra-arbejde",
+      "source": "tv2",
+      "title": "Hun arbejdede på udskældt botilbud: - Jeg er tit gået grædende hjem fra arbejde",
+      "url": "https://nyheder.tv2.dk/samfund/2026-12-20-hun-arbejdede-paa-udskaeldt-botilbud-jeg-er-tit-gaaet-graedende-hjem-fra-arbejde",
+      "date": "20/12/2026",
+      "type": "Samfund",
+      "firstSeenAt": "2026-12-20T23:06:55.651Z",
+      "titleVi": "Cô từng làm việc tại một cơ sở chăm sóc cư trú bị chỉ trích: - Tôi thường xuyên khóc khi đi làm về"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/samfund/2026-12-20-stigning-i-smitsomme-virusser-overvej-mundbind-raader-chefsygeplejerske",
+      "source": "tv2",
+      "title": "Stigning i smitsomme virusser – overvej mundbind, råder chefsygeplejerske",
+      "url": "https://nyheder.tv2.dk/samfund/2026-12-20-stigning-i-smitsomme-virusser-overvej-mundbind-raader-chefsygeplejerske",
+      "date": "20/12/2026",
+      "type": "Samfund",
+      "firstSeenAt": "2026-12-20T23:06:55.651Z",
+      "titleVi": "Số ca nhiễm vi-rút lây nhiễm gia tăng – trưởng khoa điều dưỡng khuyến cáo nên cân nhắc việc đeo khẩu trang"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/samfund/2026-12-20-familie-renoverede-droemmehjem-nu-ved-de-ikke-hvor-de-skal-bo",
+      "source": "tv2",
+      "title": "Familie renoverede drømmehjem – nu ved de ikke, hvor de skal bo",
+      "url": "https://nyheder.tv2.dk/samfund/2026-12-20-familie-renoverede-droemmehjem-nu-ved-de-ikke-hvor-de-skal-bo",
+      "date": "20/12/2026",
+      "type": "Samfund",
+      "firstSeenAt": "2026-12-20T23:06:55.651Z",
+      "titleVi": "Một gia đình đã cải tạo ngôi nhà mơ ước – giờ đây họ không biết phải sống ở đâu"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/live/tech/2026-10-07-cyberangreb-truer-danmark",
+      "source": "tv2",
+      "title": "Cybertrussel risikerer at føre til lukning af netbanker",
+      "url": "https://nyheder.tv2.dk/live/tech/2026-10-07-cyberangreb-truer-danmark",
+      "date": "07/10/2026",
+      "type": "Live",
+      "firstSeenAt": "2026-12-20T23:06:55.651Z",
+      "titleVi": "Mối đe dọa mạng có nguy cơ dẫn đến việc đóng cửa các ngân hàng trực tuyến"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/udland/2026-12-20-amerikansk-elektronik-fundet-i-russiske-selvmords-droner",
+      "source": "tv2",
+      "title": "Amerikansk elektronik fundet i russiske 'selvmords'-droner",
+      "url": "https://nyheder.tv2.dk/udland/2026-12-20-amerikansk-elektronik-fundet-i-russiske-selvmords-droner",
+      "date": "20/12/2026",
+      "type": "Udland",
+      "firstSeenAt": "2026-12-20T23:06:55.651Z",
+      "titleVi": "Thiết bị điện tử của Mỹ được tìm thấy trong máy bay không người lái \"tự sát\" của Nga"
     },
     {
       "id": "https://nyheder.tv2.dk/samfund/2026-12-20-glem-alt-om-nytaarstorsken-ottearmet-krabat-boomer-pludselig",
@@ -770,46 +810,6 @@
       "type": "Live",
       "firstSeenAt": "2026-12-19T14:28:46.844Z",
       "titleVi": "Đài truyền hình TV 2 chuyển các câu hỏi của người Đan Mạch cho người Iran"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/live/tech/2026-09-09-seneste-nyt-om-ai",
-      "source": "tv2",
-      "title": "Ledende Google-ingeniør advarer om AI-Tjernobyl",
-      "url": "https://nyheder.tv2.dk/live/tech/2026-09-09-seneste-nyt-om-ai",
-      "date": "09/09/2026",
-      "type": "Live",
-      "firstSeenAt": "2026-12-19T21:43:50.389Z",
-      "titleVi": "Kỹ sư trưởng của Google cảnh báo về thảm họa AI tương tự như Chernobyl"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/samfund/2026-12-19-lavede-1731-tons-risalamande-nu-forsoeger-de-at-slaa-rekorden",
-      "source": "tv2",
-      "title": "Lavede 1731 tons risalamande - nu forsøger de at slå rekorden",
-      "url": "https://nyheder.tv2.dk/samfund/2026-12-19-lavede-1731-tons-risalamande-nu-forsoeger-de-at-slaa-rekorden",
-      "date": "19/12/2026",
-      "type": "Samfund",
-      "firstSeenAt": "2026-12-19T21:43:50.389Z",
-      "titleVi": "Đã làm ra 1.731 tấn bánh pudding gạo - giờ đây họ đang cố gắng phá kỷ lục"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/krimi/2026-12-19-22-aarig-mand-varetaegtsfaengslet-efter-at-have-stukket-59-aarig",
-      "source": "tv2",
-      "title": "22-årig mand varetægtsfængslet efter at have stukket 59-årig",
-      "url": "https://nyheder.tv2.dk/krimi/2026-12-19-22-aarig-mand-varetaegtsfaengslet-efter-at-have-stukket-59-aarig",
-      "date": "19/12/2026",
-      "type": "Krimi",
-      "firstSeenAt": "2026-12-19T21:43:50.389Z",
-      "titleVi": "Người đàn ông 22 tuổi bị tạm giam sau khi đâm người đàn ông 59 tuổi"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/samfund/2026-12-19-basses-ejer-maatte-give-ham-fra-sig-nu-staar-over-50-familier-i-koe",
-      "source": "tv2",
-      "title": "Basses ejer måtte give ham fra sig - nu står over 50 familier i kø",
-      "url": "https://nyheder.tv2.dk/samfund/2026-12-19-basses-ejer-maatte-give-ham-fra-sig-nu-staar-over-50-familier-i-koe",
-      "date": "19/12/2026",
-      "type": "Samfund",
-      "firstSeenAt": "2026-12-19T18:43:15.004Z",
-      "titleVi": "Chủ nhân của chú chó Basses phải từ bỏ chú - hiện có hơn 50 gia đình đang xếp hàng chờ nhận nuôi chú"
     },
     {
       "id": "https://www.kungahuset.se/arkiv/nyheter/2026-12-18-drottningen-tog-emot-2026-ars-julgranar-tillsammans-med-sina-barnbarn",
@@ -1098,15 +1098,15 @@
       "titleVi": "Tin vui của Công chúa Sofia về gia đình: \"Giai đoạn tiếp theo\""
     },
     {
-      "id": "https://www.svenskdam.se/kungligt/harda-julreglerna-det-far-charlotte-11-och-louis-8-inte-gora/11771242",
+      "id": "https://www.svenskdam.se/kungligt/kate-och-william-visar-upp-arets-julkort-se-rorande-detaljen/11771372",
       "source": "svenskdam",
-      "title": "Hårda julreglerna – det får Charlotte, 11, och Louis, 8, inte göra",
-      "url": "https://www.svenskdam.se/kungligt/harda-julreglerna-det-far-charlotte-11-och-louis-8-inte-gora/11771242",
+      "title": "Kate och William visar upp årets julkort – se rörande detaljen",
+      "url": "https://www.svenskdam.se/kungligt/kate-och-william-visar-upp-arets-julkort-se-rorande-detaljen/11771372",
       "date": "20/12/2026",
-      "publishedAt": "2026-12-20T17:00:00+01:00",
+      "publishedAt": "2026-12-20T21:00:00+01:00",
       "type": "Kungligt",
-      "firstSeenAt": "2026-12-20T19:49:09.340Z",
-      "titleVi": "Những quy tắc Giáng sinh nghiêm ngặt – những điều mà Charlotte, 11 tuổi, và Louis, 8 tuổi, không được phép làm"
+      "firstSeenAt": "2026-12-20T23:06:55.651Z",
+      "titleVi": "Kate và William khoe thiệp Giáng sinh năm nay – hãy xem chi tiết cảm động"
     },
     {
       "id": "https://www.svenskdam.se/kungligt/sonjas-rorande-beslut-for-harald-4-manader-efter-hans-dod/11770872",
@@ -1173,6 +1173,17 @@
       "type": "Nöje",
       "firstSeenAt": "2026-12-20T19:49:09.340Z",
       "titleVi": "Niềm hạnh phúc lớn lao của bà mẹ đơn thân nổi tiếng Thụy Điển, ca sĩ nhạc pop nổi tiếng thế giới, bà mẹ đơn thân, bà mẹ nuôi Carol với con gái nuôi Zoe, 17 tuổi: \"Làm mẹ khiến trái tim tôi ấm áp\""
+    },
+    {
+      "id": "https://www.svenskdam.se/kungligt/harda-julreglerna-det-far-charlotte-11-och-louis-8-inte-gora/11771242",
+      "source": "svenskdam",
+      "title": "Hårda julreglerna – det får Charlotte, 11, och Louis, 8, inte göra",
+      "url": "https://www.svenskdam.se/kungligt/harda-julreglerna-det-far-charlotte-11-och-louis-8-inte-gora/11771242",
+      "date": "20/12/2026",
+      "publishedAt": "2026-12-20T17:00:00+01:00",
+      "type": "Kungligt",
+      "firstSeenAt": "2026-12-20T19:49:09.340Z",
+      "titleVi": "Những quy tắc Giáng sinh nghiêm ngặt – những điều mà Charlotte, 11 tuổi, và Louis, 8 tuổi, không được phép làm"
     },
     {
       "id": "https://www.svenskdam.se/noje/pernilla-mansson-colts-kritik-mot-svts-beslut-trakigt/11771051",
@@ -1340,15 +1351,15 @@
       "titleVi": "Lotta Lundgren xác nhận - quyết định với Erik Haag sau ngần ấy năm"
     },
     {
-      "id": "https://www.svenskdam.se/kungligt/underbara-bilder-sa-kladde-sig-vara-kungar-och-drottningar-nar-de-var-unga/11762678",
+      "id": "https://www.svenskdam.se/kungligt/estelle-och-leonore-i-looken-som-blivit-en-snackis-supersynkade/11767976",
       "source": "svenskdam",
-      "title": "Underbara bilder: Så klädde sig våra kungar och drottningar – när de var unga!",
-      "url": "https://www.svenskdam.se/kungligt/underbara-bilder-sa-kladde-sig-vara-kungar-och-drottningar-nar-de-var-unga/11762678",
-      "date": "19/12/2026",
-      "publishedAt": "2026-12-19T07:00:00+01:00",
+      "title": "Estelle och Leonore i looken som blivit en snackis: ”Supersynkade”",
+      "url": "https://www.svenskdam.se/kungligt/estelle-och-leonore-i-looken-som-blivit-en-snackis-supersynkade/11767976",
+      "date": "18/12/2026",
+      "publishedAt": "2026-12-18T18:16:44+01:00",
       "type": "Kungligt",
-      "firstSeenAt": "2026-12-19T08:26:19.761Z",
-      "titleVi": "Những bức ảnh tuyệt vời: Đây là cách các vị vua và hoàng hậu của chúng ta ăn mặc - khi họ còn trẻ!"
+      "firstSeenAt": "2026-12-18T19:47:17.619Z",
+      "titleVi": "Estelle và Leonore trong vẻ ngoài trở thành tâm điểm bàn tán: \"Siêu đồng bộ\""
     },
     {
       "id": "https://www.svenskdam.se/kungligt/stora-bomben-har-firar-kronprinsessan-victoria-sin-50-arsdag/11770046",
@@ -1384,15 +1395,15 @@
       "titleVi": "Renée Nyberg và David Hellenius đã bán căn nhà của họ – với khoản lợi nhuận 51 triệu SEK"
     },
     {
-      "id": "https://www.svenskdam.se/noje/thomas-wassbergs-pengasmall-legendaren-skakad-av-beskedet/11766780",
+      "id": "https://www.svenskdam.se/kungligt/underbara-bilder-sa-kladde-sig-vara-kungar-och-drottningar-nar-de-var-unga/11762678",
       "source": "svenskdam",
-      "title": "Thomas Wassbergs pengasmäll – legendaren skakad av beskedet",
-      "url": "https://www.svenskdam.se/noje/thomas-wassbergs-pengasmall-legendaren-skakad-av-beskedet/11766780",
-      "date": "17/12/2026",
-      "publishedAt": "2026-12-17T13:00:00+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-20T05:00:12.082Z",
-      "titleVi": "Cú sốc tiền bạc của Thomas Wassberg – huyền thoại bị chấn động bởi tin tức này"
+      "title": "Underbara bilder: Så klädde sig våra kungar och drottningar – när de var unga!",
+      "url": "https://www.svenskdam.se/kungligt/underbara-bilder-sa-kladde-sig-vara-kungar-och-drottningar-nar-de-var-unga/11762678",
+      "date": "19/12/2026",
+      "publishedAt": "2026-12-19T07:00:00+01:00",
+      "type": "Kungligt",
+      "firstSeenAt": "2026-12-19T08:26:19.761Z",
+      "titleVi": "Những bức ảnh tuyệt vời: Đây là cách các vị vua và hoàng hậu của chúng ta ăn mặc - khi họ còn trẻ!"
     },
     {
       "id": "https://www.svenskdam.se/noje/gunde-svan-om-relationen-med-ferry-har-olika-asikter/11768584",
@@ -1426,17 +1437,6 @@
       "type": "Kungligt",
       "firstSeenAt": "2026-12-18T19:47:17.619Z",
       "titleVi": "Chuyến đi bí mật của Harry với Meghan được tiết lộ - đã đưa bọn trẻ đi cùng"
-    },
-    {
-      "id": "https://www.svenskdam.se/kungligt/estelle-och-leonore-i-looken-som-blivit-en-snackis-supersynkade/11767976",
-      "source": "svenskdam",
-      "title": "Estelle och Leonore i looken som blivit en snackis: ”Supersynkade”",
-      "url": "https://www.svenskdam.se/kungligt/estelle-och-leonore-i-looken-som-blivit-en-snackis-supersynkade/11767976",
-      "date": "18/12/2026",
-      "publishedAt": "2026-12-18T18:16:44+01:00",
-      "type": "Kungligt",
-      "firstSeenAt": "2026-12-18T19:47:17.619Z",
-      "titleVi": "Estelle và Leonore trong vẻ ngoài trở thành tâm điểm bàn tán: \"Siêu đồng bộ\""
     },
     {
       "id": "https://www.kongehuset.no/presse/pressemeldinger/de-kongelige-samlinger-2027",
