@@ -1,6 +1,6 @@
 {
   "monitoringStartedAt": "2026-09-28T00:17:35.319Z",
-  "updatedAt": "2026-12-20T00:06:48.174Z",
+  "updatedAt": "2026-12-20T05:00:12.082Z",
   "sources": {
     "kongehuset": {
       "name": "Kongehuset",
@@ -57,9 +57,9 @@
       "language": "no",
       "monitoringStartedAt": "2026-10-01T16:30:06.936Z",
       "status": {
-        "state": "error",
-        "message": "The Norwegian Royal House Atom feed returned no entries",
-        "changedAt": "2026-12-20T00:06:48.174Z"
+        "state": "ok",
+        "message": "",
+        "changedAt": "2026-12-20T05:00:12.082Z"
       }
     }
   },
@@ -522,6 +522,46 @@
       "titleVi": "Giáng sinh năm 2026 của Hoàng gia"
     },
     {
+      "id": "https://nyheder.tv2.dk/udland/2026-12-17-terroristens-dagbog-afsloerede-uhyggelig-plan-der-skulle-faa-blodet-til-at-flyde-i-gaderne",
+      "source": "tv2",
+      "title": "Terroristens dagbog afslørede uhyggelig plan, der skulle få blodet til at flyde i gaderne",
+      "url": "https://nyheder.tv2.dk/udland/2026-12-17-terroristens-dagbog-afsloerede-uhyggelig-plan-der-skulle-faa-blodet-til-at-flyde-i-gaderne",
+      "date": "17/12/2026",
+      "type": "Udland",
+      "firstSeenAt": "2026-12-20T05:00:12.082Z",
+      "titleVi": "Nhật ký của kẻ khủng bố tiết lộ kế hoạch rùng rợn nhằm khiến máu đổ trên đường phố"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/live/kort-nyt",
+      "source": "tv2",
+      "title": "USA angriber båd i Det Caribiske Hav",
+      "url": "https://nyheder.tv2.dk/live/kort-nyt",
+      "date": "—",
+      "type": "Live",
+      "firstSeenAt": "2026-09-28T00:30:42.330Z",
+      "titleVi": "Mỹ tấn công một chiếc thuyền ở biển Caribê"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/live/udland/2026-10-26-uro-efter-valg-i-israel",
+      "source": "tv2",
+      "title": "43 betjente såret under voldsomme protester",
+      "url": "https://nyheder.tv2.dk/live/udland/2026-10-26-uro-efter-valg-i-israel",
+      "date": "26/10/2026",
+      "type": "Live",
+      "firstSeenAt": "2026-12-20T05:00:12.082Z",
+      "titleVi": "43 cảnh sát bị thương trong các cuộc biểu tình bạo lực"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/live/udland/2025-07-18-storbritannien-overvejer-at-fjerne-eksprins-andrew-fra-arvefoelge",
+      "source": "tv2",
+      "title": "Melania Trump angriber republikaner efter Epstein-beskyldninger",
+      "url": "https://nyheder.tv2.dk/live/udland/2025-07-18-storbritannien-overvejer-at-fjerne-eksprins-andrew-fra-arvefoelge",
+      "date": "18/07/2025",
+      "type": "Live",
+      "firstSeenAt": "2026-12-20T05:00:12.082Z",
+      "titleVi": "Melania Trump chỉ trích đảng Cộng hòa sau các cáo buộc liên quan đến Epstein"
+    },
+    {
       "id": "https://nyheder.tv2.dk/udland/2026-12-19-vance-i-skaenderi-med-publikum-hvorfor-faar-du-ikke-din-roev-herop",
       "source": "tv2",
       "title": "Vance i skænderi med publikum: - Hvorfor får du ikke din røv herop?",
@@ -530,16 +570,6 @@
       "type": "Udland",
       "firstSeenAt": "2026-12-20T00:06:48.174Z",
       "titleVi": "Vance cãi nhau với khán giả: - Sao mày không lết cái mông của mày lên đây?"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/live/kort-nyt",
-      "source": "tv2",
-      "title": "Anmeldelse om person med gevær i Haderslev",
-      "url": "https://nyheder.tv2.dk/live/kort-nyt",
-      "date": "—",
-      "type": "Live",
-      "firstSeenAt": "2026-09-28T00:30:42.330Z",
-      "titleVi": "Báo cáo về một người mang súng trường ở Haderslev"
     },
     {
       "id": "https://nyheder.tv2.dk/live/udland/2026-10-02-landsdaekkende-protester-i-frankrig",
@@ -560,26 +590,6 @@
       "type": "Live",
       "firstSeenAt": "2026-09-28T00:30:42.330Z",
       "titleVi": "Cựu Tổng tư lệnh quân đội Ukraine từ chức đại sứ"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/live/udland/2026-10-26-valg-i-israel",
-      "source": "tv2",
-      "title": "Netanyahu efter voldelig demonstration: - Vi er kun lige begyndt",
-      "url": "https://nyheder.tv2.dk/live/udland/2026-10-26-valg-i-israel",
-      "date": "26/10/2026",
-      "type": "Live",
-      "firstSeenAt": "2026-12-19T21:43:50.389Z",
-      "titleVi": "Ông Netanyahu sau cuộc biểu tình bạo lực: - Chúng ta mới chỉ bắt đầu"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/samfund/2026-12-19-elvira-pitzner-og-mortada-haddad-er-blevet-skilt",
-      "source": "tv2",
-      "title": "Elvira Pitzner og Mortada Haddad er blevet skilt",
-      "url": "https://nyheder.tv2.dk/samfund/2026-12-19-elvira-pitzner-og-mortada-haddad-er-blevet-skilt",
-      "date": "19/12/2026",
-      "type": "Samfund",
-      "firstSeenAt": "2026-12-19T21:43:50.389Z",
-      "titleVi": "Elvira Pitzner và Mortada Haddad đã ly hôn"
     },
     {
       "id": "https://nyheder.tv2.dk/udland/2026-12-19-kort-fra-frontlinjen-viser-ukraines-lyspunkt-fra-krigen-i-2026",
@@ -642,14 +652,14 @@
       "titleVi": "Chủ nhân của chú chó Basses phải từ bỏ chú - hiện có hơn 50 gia đình đang xếp hàng chờ nhận nuôi chú"
     },
     {
-      "id": "https://nyheder.tv2.dk/udland/2026-12-19-ikea-vil-aabne-op-mod-300-smaa-butikker-de-kommende-aar",
+      "id": "https://nyheder.tv2.dk/business/2026-12-19-ikea-vil-aabne-op-mod-300-smaa-butikker-de-kommende-aar",
       "source": "tv2",
       "title": "Ikea vil åbne op mod 300 små butikker de kommende år",
-      "url": "https://nyheder.tv2.dk/udland/2026-12-19-ikea-vil-aabne-op-mod-300-smaa-butikker-de-kommende-aar",
+      "url": "https://nyheder.tv2.dk/business/2026-12-19-ikea-vil-aabne-op-mod-300-smaa-butikker-de-kommende-aar",
       "date": "19/12/2026",
-      "type": "Udland",
-      "firstSeenAt": "2026-12-19T18:43:15.004Z",
-      "titleVi": "Ikea sẽ mở khoảng 300 cửa hàng nhỏ trong những năm tới"
+      "type": "Business",
+      "firstSeenAt": "2026-12-20T05:00:12.082Z",
+      "titleVi": "Ikea sẽ mở gần 300 cửa hàng nhỏ trong những năm tới"
     },
     {
       "id": "https://nyheder.tv2.dk/samfund/2026-12-19-falske-billeder-fra-dansk-dyrepark-bekymrer",
@@ -800,16 +810,6 @@
       "type": "Krimi",
       "firstSeenAt": "2026-12-19T14:28:46.844Z",
       "titleVi": "Cô gái trẻ bị tạm giam vì tội giết một phụ nữ 69 tuổi"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/live/udland/2025-03-17-verden-i-forandring",
-      "source": "tv2",
-      "title": "Noget dramatisk vil ske i Cuba inden for to år, siger Trump",
-      "url": "https://nyheder.tv2.dk/live/udland/2025-03-17-verden-i-forandring",
-      "date": "17/03/2025",
-      "type": "Live",
-      "firstSeenAt": "2026-12-19T08:26:19.761Z",
-      "titleVi": "Trump nói điều gì đó kịch tính sẽ xảy ra ở Cuba trong vòng hai năm nữa"
     },
     {
       "id": "https://www.kungahuset.se/arkiv/nyheter/2026-12-18-drottningen-tog-emot-2026-ars-julgranar-tillsammans-med-sina-barnbarn",
@@ -1362,37 +1362,15 @@
       "titleVi": "Những lời chia sẻ mới của Madeleine về con gái Leonore: \"Sẽ rất thú vị\""
     },
     {
-      "id": "https://www.svenskdam.se/noje/peter-forsbergs-53-nya-besked-hittat-lyckan-i-usa-over-atlanten/11767020",
+      "id": "https://www.svenskdam.se/noje/thomas-wassbergs-pengasmall-legendaren-skakad-av-beskedet/11766780",
       "source": "svenskdam",
-      "title": "Peter Forsbergs nya besked – hittat lyckan i USA: \"Världens bästa\"",
-      "url": "https://www.svenskdam.se/noje/peter-forsbergs-53-nya-besked-hittat-lyckan-i-usa-over-atlanten/11767020",
+      "title": "Thomas Wassbergs pengasmäll – legendaren skakad av beskedet",
+      "url": "https://www.svenskdam.se/noje/thomas-wassbergs-pengasmall-legendaren-skakad-av-beskedet/11766780",
       "date": "17/12/2026",
-      "publishedAt": "2026-12-17T16:00:00+01:00",
+      "publishedAt": "2026-12-17T13:00:00+01:00",
       "type": "Nöje",
-      "firstSeenAt": "2026-12-17T19:21:40.031Z",
-      "titleVi": "Thông báo mới của Peter Forsberg – đã tìm thấy hạnh phúc ở Mỹ: \"Tốt nhất thế giới\""
-    },
-    {
-      "id": "https://www.svenskdam.se/noje/pernilla-wahlgren-bekraftar-flytten-utomlands-antligen/11766797",
-      "source": "svenskdam",
-      "title": "Pernilla Wahlgren bekräftar flytten utomlands – gläds för Christina",
-      "url": "https://www.svenskdam.se/noje/pernilla-wahlgren-bekraftar-flytten-utomlands-antligen/11766797",
-      "date": "17/12/2026",
-      "publishedAt": "2026-12-17T18:00:00+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-17T19:21:40.031Z",
-      "titleVi": "Pernilla Wahlgren xác nhận việc chuyển ra nước ngoài – vui mừng cho Christina"
-    },
-    {
-      "id": "https://www.svenskdam.se/kungligt/chris-oneill-dyker-upp-i-svt-succen-men-vill-inte-prata/11766488",
-      "source": "svenskdam",
-      "title": "Chris O'Neill dyker upp i SVT-succén – men vill inte prata",
-      "url": "https://www.svenskdam.se/kungligt/chris-oneill-dyker-upp-i-svt-succen-men-vill-inte-prata/11766488",
-      "date": "17/12/2026",
-      "publishedAt": "2026-12-17T21:00:00+01:00",
-      "type": "Kungligt",
-      "firstSeenAt": "2026-12-17T22:57:56.375Z",
-      "titleVi": "Chris O'Neill xuất hiện trong chương trình thành công của SVT – nhưng không muốn trả lời phỏng vấn"
+      "firstSeenAt": "2026-12-20T05:00:12.082Z",
+      "titleVi": "Cú sốc tiền bạc của Thomas Wassberg – huyền thoại bị chấn động bởi tin tức này"
     },
     {
       "id": "https://www.svenskdam.se/noje/tv4s-hemliga-plan-da-byts-lotta-engberg-ut-i-bingolotto/11764158",
