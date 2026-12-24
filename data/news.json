@@ -1,6 +1,6 @@
 {
   "monitoringStartedAt": "2026-09-28T00:17:35.319Z",
-  "updatedAt": "2026-12-24T07:04:50.496Z",
+  "updatedAt": "2026-12-24T14:51:09.594Z",
   "sources": {
     "kongehuset": {
       "name": "Kongehuset",
@@ -71,6 +71,16 @@
     }
   },
   "articles": [
+    {
+      "id": "https://www.kongehuset.dk/foto-video/glaedelig-jul-fra-marselisborg-slot",
+      "source": "kongehuset",
+      "title": "Glædelig jul fra Marselisborg Slot",
+      "url": "https://www.kongehuset.dk/foto-video/glaedelig-jul-fra-marselisborg-slot",
+      "date": "24. december 2026",
+      "type": "Galleri",
+      "firstSeenAt": "2026-12-24T14:51:09.594Z",
+      "titleVi": "Giáng sinh vui vẻ từ lâu đài Marselisborg"
+    },
     {
       "id": "https://www.kongehuset.dk/foto-video/fjerde-soendag-i-advent",
       "source": "kongehuset",
@@ -512,14 +522,24 @@
       "titleVi": "Buổi tiếp kiến công khai vào ngày 23 tháng 11 năm 2026"
     },
     {
-      "id": "https://www.kongehuset.dk/foto-video/h-k-h-prinsesse-benedikte-aabnede-julebasaren-i-den-svenske-kirke-2026",
-      "source": "kongehuset",
-      "title": "H.K.H. Prinsesse Benedikte åbnede julebasaren i den svenske kirke",
-      "url": "https://www.kongehuset.dk/foto-video/h-k-h-prinsesse-benedikte-aabnede-julebasaren-i-den-svenske-kirke-2026",
-      "date": "20. november 2026",
-      "type": "Galleri",
-      "firstSeenAt": "2026-11-20T16:57:48.458Z",
-      "titleVi": "Công chúa Benedikte khai mạc chợ Giáng sinh tại nhà thờ Thụy Điển"
+      "id": "https://nyheder.tv2.dk/live/kort-nyt",
+      "source": "tv2",
+      "title": "Trafikuheld på Motorring 3 giver kø",
+      "url": "https://nyheder.tv2.dk/live/kort-nyt",
+      "date": "—",
+      "type": "Live",
+      "firstSeenAt": "2026-09-28T00:30:42.330Z",
+      "titleVi": "Tai nạn giao thông trên Motorring 3 khiến người dân xếp hàng dài"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/udland/2026-12-24-ukrainerne-fortsaetter-stille-juleprotest-mod-putin-midt-i-skroebelig-vaabenhvile",
+      "source": "tv2",
+      "title": "Ukrainerne fortsætter stille juleprotest mod Putin midt i skrøbelig våbenhvile",
+      "url": "https://nyheder.tv2.dk/udland/2026-12-24-ukrainerne-fortsaetter-stille-juleprotest-mod-putin-midt-i-skroebelig-vaabenhvile",
+      "date": "24/12/2026",
+      "type": "Udland",
+      "firstSeenAt": "2026-12-24T14:51:09.594Z",
+      "titleVi": "Người Ukraine tiếp tục biểu tình Giáng sinh thầm lặng chống lại Putin trong bối cảnh lệnh ngừng bắn mong manh"
     },
     {
       "id": "https://nyheder.tv2.dk/live/2024-09-08-seneste-nyt-om-krigen-i-ukraine-70b1d6cc-0720-404e-9878-45546e1999e7",
@@ -532,14 +552,14 @@
       "titleVi": "Các cuộc tấn công của Nga nhằm vào trụ sở Hội Chữ thập đỏ ở Kyiv"
     },
     {
-      "id": "https://nyheder.tv2.dk/live/kort-nyt",
+      "id": "https://nyheder.tv2.dk/samfund/2026-12-24-to-saunaer-i-flammer-havnebad-er-lukket-paa-ubestemt-tid",
       "source": "tv2",
-      "title": "Amerikansk ubemandet fartøj ramt i Hormuzstrædet, siger revolutionsgarde",
-      "url": "https://nyheder.tv2.dk/live/kort-nyt",
-      "date": "—",
-      "type": "Live",
-      "firstSeenAt": "2026-09-28T00:30:42.330Z",
-      "titleVi": "Vệ binh Cách mạng cho biết tàu không người lái của Mỹ đã tấn công eo biển Hormuz"
+      "title": "To saunaer i flammer – havnebad er lukket på ubestemt tid",
+      "url": "https://nyheder.tv2.dk/samfund/2026-12-24-to-saunaer-i-flammer-havnebad-er-lukket-paa-ubestemt-tid",
+      "date": "24/12/2026",
+      "type": "Samfund",
+      "firstSeenAt": "2026-12-24T14:51:09.594Z",
+      "titleVi": "Hai phòng tắm hơi bốc cháy - nhà tắm bến cảng đóng cửa vô thời hạn"
     },
     {
       "id": "https://nyheder.tv2.dk/live/udland/2026-12-23-finland-aabner-ild-mod-formodet-drone",
@@ -792,24 +812,15 @@
       "titleVi": "Một cuộc khảo sát mới cho thấy tám trong số mười người Đan Mạch sẽ giúp đỡ người khác trong thời kỳ khủng hoảng"
     },
     {
-      "id": "https://nyheder.tv2.dk/samfund/2026-12-22-midt-i-julehandlen-gik-han-422-kilometer-i-bilka",
-      "source": "tv2",
-      "title": "Midt i julehandlen gik han 42,2 kilometer i Bilka",
-      "url": "https://nyheder.tv2.dk/samfund/2026-12-22-midt-i-julehandlen-gik-han-422-kilometer-i-bilka",
-      "date": "22/12/2026",
-      "type": "Samfund",
-      "firstSeenAt": "2026-12-22T20:58:36.166Z",
-      "titleVi": "Giữa mùa mua sắm Giáng sinh, ông đã đi bộ 42,2 km trong siêu thị Bilka"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/samfund/2026-12-22-107-raadne-lygtepaele-i-dragoer-skal-rives-ned",
-      "source": "tv2",
-      "title": "107 rådne lygtepæle i Dragør skal rives ned",
-      "url": "https://nyheder.tv2.dk/samfund/2026-12-22-107-raadne-lygtepaele-i-dragoer-skal-rives-ned",
-      "date": "22/12/2026",
-      "type": "Samfund",
-      "firstSeenAt": "2026-12-22T20:58:36.166Z",
-      "titleVi": "107 cột đèn đường mục nát ở Dragør sẽ bị dỡ bỏ"
+      "id": "https://www.kungahuset.se/arkiv/nyheter/2026-12-24-kronprinsessfamiljen-besokte-hemtjansten-pa-julafton",
+      "source": "kungahuset",
+      "title": "Kronprinsessfamiljen besökte hemtjänsten på julafton",
+      "url": "https://www.kungahuset.se/arkiv/nyheter/2026-12-24-kronprinsessfamiljen-besokte-hemtjansten-pa-julafton",
+      "date": "24 december 2026",
+      "publishedAt": "2026-12-24T12:52:46+01:00",
+      "type": "Nyheter",
+      "firstSeenAt": "2026-12-24T14:51:09.594Z",
+      "titleVi": "Gia đình Thái tử đến thăm gia đình vào đêm Giáng sinh"
     },
     {
       "id": "https://www.kungahuset.se/arkiv/nyheter/2026-12-23-h.m.-drottningen-fyller-83-ar",
@@ -1021,37 +1032,26 @@
       "titleVi": "Điện hạ Công nương Sofia 42 tuổi"
     },
     {
-      "id": "https://www.kungahuset.se/arkiv/nyheter/2026-12-04-ny-regering-tilltradd-i-konselj",
-      "source": "kungahuset",
-      "title": "Ny regering tillträdd i konselj",
-      "url": "https://www.kungahuset.se/arkiv/nyheter/2026-12-04-ny-regering-tilltradd-i-konselj",
-      "date": "4 december 2026",
-      "publishedAt": "2026-12-04T13:40:29+01:00",
-      "type": "Nyheter",
-      "firstSeenAt": "2026-12-04T16:16:31.820Z",
-      "titleVi": "Chính phủ mới nhậm chức trong Hội đồng Nhà nước"
+      "id": "https://www.svenskdam.se/kungligt/prinsessan-estelle-dyker-upp-pa-jobb-pa-julafton-nya-bilderna-visar/11778640",
+      "source": "svenskdam",
+      "title": "Prinsessan Estelle dyker upp på jobb på julafton – nya bilderna visar!",
+      "url": "https://www.svenskdam.se/kungligt/prinsessan-estelle-dyker-upp-pa-jobb-pa-julafton-nya-bilderna-visar/11778640",
+      "date": "24/12/2026",
+      "publishedAt": "2026-12-24T12:54:23+01:00",
+      "type": "Kungligt",
+      "firstSeenAt": "2026-12-24T14:51:09.594Z",
+      "titleVi": "Công chúa Estelle đi làm vào đêm Giáng sinh - những hình ảnh mới hiển thị!"
     },
     {
-      "id": "https://www.svenskdam.se/kungligt/grattis-drottning-silvia-83-hovet-sa-firas-hon-i-dag/11776368",
+      "id": "https://www.svenskdam.se/kungligt/kungaparets-mysiga-julhalsning-med-lilla-hunden-bonnie/11778537",
       "source": "svenskdam",
-      "title": "Kungens överraskningsfest för drottning Silvia: ”Hemlig in i det sista”",
-      "url": "https://www.svenskdam.se/kungligt/grattis-drottning-silvia-83-hovet-sa-firas-hon-i-dag/11776368",
-      "date": "23/12/2026",
-      "publishedAt": "2026-12-23T06:00:00+01:00",
+      "title": "Kungen och drottning Silvias mysiga julhälsning – med lilla hunden Bonnie!",
+      "url": "https://www.svenskdam.se/kungligt/kungaparets-mysiga-julhalsning-med-lilla-hunden-bonnie/11778537",
+      "date": "24/12/2026",
+      "publishedAt": "2026-12-24T11:00:00+01:00",
       "type": "Kungligt",
-      "firstSeenAt": "2026-12-23T07:18:33.167Z",
-      "titleVi": "Bữa tiệc bất ngờ của nhà vua dành cho hoàng hậu Silvia: \"Bí mật đến cùng\""
-    },
-    {
-      "id": "https://www.svenskdam.se/kungligt/hovets-nya-bild-pa-drottning-silvia-pa-83-arsdagen/11777502",
-      "source": "svenskdam",
-      "title": "Hovets nya bild på drottning Silvia – på 83-årsdagen!",
-      "url": "https://www.svenskdam.se/kungligt/hovets-nya-bild-pa-drottning-silvia-pa-83-arsdagen/11777502",
-      "date": "23/12/2026",
-      "publishedAt": "2026-12-23T09:12:34+01:00",
-      "type": "Kungligt",
-      "firstSeenAt": "2026-12-23T15:04:01.613Z",
-      "titleVi": "Bức ảnh mới của Hoàng hậu Silvia do Hoàng gia công bố – nhân dịp sinh nhật lần thứ 83!"
+      "firstSeenAt": "2026-12-24T14:51:09.594Z",
+      "titleVi": "Lời chúc Giáng sinh ấm cúng của Vua và Hoàng hậu Silvia - cùng chú chó nhỏ Bonnie!"
     },
     {
       "id": "https://www.svenskdam.se/kungligt/prins-oscars-10-urgulliga-present-till-farmor-och-farfar-i-ockelbo/11774926",
@@ -1065,37 +1065,37 @@
       "titleVi": "Món quà Giáng sinh siêu dễ thương của Hoàng tử Oscar, 10 tuổi – dành tặng bà nội và ông nội ở Ockelbo!"
     },
     {
-      "id": "https://www.svenskdam.se/noje/missen-i-bingolotto-daniel-norberg-tvingas-forklara/11778436",
+      "id": "https://www.svenskdam.se/kungligt/det-har-gav-silvia-i-julklapp-till-barnbarnen-ovantade-kopet/11774296",
       "source": "svenskdam",
-      "title": "Missen i Bingolotto – Daniel Norberg tvingas förklara",
-      "url": "https://www.svenskdam.se/noje/missen-i-bingolotto-daniel-norberg-tvingas-forklara/11778436",
+      "title": "Det här gav Silvia i julklapp till barnbarnen – oväntade köpet!",
+      "url": "https://www.svenskdam.se/kungligt/det-har-gav-silvia-i-julklapp-till-barnbarnen-ovantade-kopet/11774296",
       "date": "23/12/2026",
-      "publishedAt": "2026-12-23T20:28:36+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-23T20:41:55.378Z",
-      "titleVi": "Sự cố trong chương trình Bingolotto – Daniel Norberg buộc phải giải thích"
-    },
-    {
-      "id": "https://www.svenskdam.se/noje/kaoset-med-bingolotto-med-bara-timmar-till-sandning/11778399",
-      "source": "svenskdam",
-      "title": "Kaoset med Bingolotto – med bara timmar till sändning",
-      "url": "https://www.svenskdam.se/noje/kaoset-med-bingolotto-med-bara-timmar-till-sandning/11778399",
-      "date": "23/12/2026",
-      "publishedAt": "2026-12-23T17:50:12+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-23T20:41:55.378Z",
-      "titleVi": "Sự hỗn loạn với Bingolotto – chỉ còn vài giờ nữa là đến giờ phát sóng"
-    },
-    {
-      "id": "https://www.svenskdam.se/kungligt/hovets-besked-mette-marit-deltar-under-arliga-julgudstjansten-efter-franvaron/11778035",
-      "source": "svenskdam",
-      "title": "Hovets tvärvändning om Mette-Marit – efter frånvaron",
-      "url": "https://www.svenskdam.se/kungligt/hovets-besked-mette-marit-deltar-under-arliga-julgudstjansten-efter-franvaron/11778035",
-      "date": "23/12/2026",
-      "publishedAt": "2026-12-23T14:03:16+01:00",
+      "publishedAt": "2026-12-23T14:00:00+01:00",
       "type": "Kungligt",
       "firstSeenAt": "2026-12-23T15:04:01.613Z",
-      "titleVi": "Sự thay đổi đột ngột của Hoàng gia Na Uy về Mette-Marit – sau thời gian vắng mặt"
+      "titleVi": "Đây là món quà Giáng sinh mà Hoàng hậu Silvia tặng cho các cháu – một món quà bất ngờ!"
+    },
+    {
+      "id": "https://www.svenskdam.se/kungligt/prinsessan-lilians-liv-blir-dokumentar-en-av-de-mest-kanda-karlekshistorierna/11777725",
+      "source": "svenskdam",
+      "title": "Prinsessan Lilians liv blir dokumentär: \"En av de mest kända kärlekshistorierna\"",
+      "url": "https://www.svenskdam.se/kungligt/prinsessan-lilians-liv-blir-dokumentar-en-av-de-mest-kanda-karlekshistorierna/11777725",
+      "date": "23/12/2026",
+      "publishedAt": "2026-12-23T11:04:24+01:00",
+      "type": "Kungligt",
+      "firstSeenAt": "2026-12-23T15:04:01.613Z",
+      "titleVi": "Cuộc đời của Công nương Lilian sẽ được dựng thành phim tài liệu: \"Một trong những câu chuyện tình yêu nổi tiếng nhất\""
+    },
+    {
+      "id": "https://www.svenskdam.se/kungligt/hovets-nya-besked-om-victorias-50-arsfest-lite-extra/11777123",
+      "source": "svenskdam",
+      "title": "Hovets nya besked om Victorias 50-årsfest: \"Lite extra\"",
+      "url": "https://www.svenskdam.se/kungligt/hovets-nya-besked-om-victorias-50-arsfest-lite-extra/11777123",
+      "date": "22/12/2026",
+      "publishedAt": "2026-12-22T19:33:21+01:00",
+      "type": "Kungligt",
+      "firstSeenAt": "2026-12-22T20:58:36.166Z",
+      "titleVi": "Thông báo mới của Hoàng gia về lễ kỷ niệm sinh nhật lần thứ 50 của Công chúa Victoria: \"Đặc biệt hơn một chút\""
     },
     {
       "id": "https://www.svenskdam.se/kungligt/kung-haakons-nya-ord-om-mette-marits-sjukdom-valdigt-oroliga/11777083",
@@ -1109,15 +1109,15 @@
       "titleVi": "Những lời phát biểu mới của Vua Haakon về căn bệnh của Mette-Marit: \"Rất lo lắng\""
     },
     {
-      "id": "https://www.svenskdam.se/kungligt/det-har-gav-silvia-i-julklapp-till-barnbarnen-ovantade-kopet/11774296",
+      "id": "https://www.svenskdam.se/kungligt/johan-t-lindwall-sa-blir-nasta-ar-for-kungafamiljen/11776961",
       "source": "svenskdam",
-      "title": "Det här gav Silvia i julklapp till barnbarnen – oväntade köpet!",
-      "url": "https://www.svenskdam.se/kungligt/det-har-gav-silvia-i-julklapp-till-barnbarnen-ovantade-kopet/11774296",
-      "date": "23/12/2026",
-      "publishedAt": "2026-12-23T14:00:00+01:00",
+      "title": "Johan T Lindwall om kungliga superåret 2027: ”Bring it on”",
+      "url": "https://www.svenskdam.se/kungligt/johan-t-lindwall-sa-blir-nasta-ar-for-kungafamiljen/11776961",
+      "date": "22/12/2026",
+      "publishedAt": "2026-12-22T18:36:48+01:00",
       "type": "Kungligt",
-      "firstSeenAt": "2026-12-23T15:04:01.613Z",
-      "titleVi": "Đây là món quà Giáng sinh mà Hoàng hậu Silvia tặng cho các cháu – một món quà bất ngờ!"
+      "firstSeenAt": "2026-12-24T14:51:09.594Z",
+      "titleVi": "Johan T Lindwall trong siêu năm hoàng gia 2027: \"Hãy mang nó lên\""
     },
     {
       "id": "https://www.svenskdam.se/kungligt/hovet-bekraftar-sa-blir-kungafamiljens-jul/11772989",
@@ -1175,15 +1175,70 @@
       "titleVi": "Được mời tham dự bữa tiệc Giáng sinh riêng tư của Hoàng gia - Danh sách đóng gói bí mật được tiết lộ"
     },
     {
+      "id": "https://www.svenskdam.se/noje/carina-bergfeldt-skal/11778693",
+      "source": "svenskdam",
+      "title": "Carina Bergfeldts tårdrypande ord som julvärd – berättar om speciella personen",
+      "url": "https://www.svenskdam.se/noje/carina-bergfeldt-skal/11778693",
+      "date": "24/12/2026",
+      "publishedAt": "2026-12-24T15:05:35+01:00",
+      "type": "Nöje",
+      "firstSeenAt": "2026-12-24T14:51:09.594Z",
+      "titleVi": "Lời nói đẫm nước mắt của Carina Bergfeldt khi làm chủ nhà Giáng sinh - kể về con người đặc biệt"
+    },
+    {
+      "id": "https://www.svenskdam.se/noje/tina-nordstrom-om-operationerna-kroppen-ar-lite-tilltufsad/11776292",
+      "source": "svenskdam",
+      "title": "Tina Nordström om operationerna: \"Kroppen är lite tilltufsad\"",
+      "url": "https://www.svenskdam.se/noje/tina-nordstrom-om-operationerna-kroppen-ar-lite-tilltufsad/11776292",
+      "date": "24/12/2026",
+      "publishedAt": "2026-12-24T14:00:00+01:00",
+      "type": "Nöje",
+      "firstSeenAt": "2026-12-24T14:51:09.594Z",
+      "titleVi": "Tina Nordström về các ca phẫu thuật: \"Cơ thể hơi rối\""
+    },
+    {
+      "id": "https://www.svenskdam.se/noje/svts-besked-tusentals-tittare-riskerar-att-missa-kalle-ankas-jul/11776899",
+      "source": "svenskdam",
+      "title": "SVT:s besked: Tusentals tittare riskerar missa Kalle Ankas jul",
+      "url": "https://www.svenskdam.se/noje/svts-besked-tusentals-tittare-riskerar-att-missa-kalle-ankas-jul/11776899",
+      "date": "24/12/2026",
+      "publishedAt": "2026-12-24T12:00:00+01:00",
+      "type": "Nöje",
+      "firstSeenAt": "2026-12-24T14:51:09.594Z",
+      "titleVi": "Thông điệp của SVT: Hàng nghìn khán giả có nguy cơ bỏ lỡ Giáng sinh của Vịt Donald"
+    },
+    {
+      "id": "https://www.svenskdam.se/noje/har-borjar-steffos-tomteluva-leva-sitt-eget-liv-i-direktsandning-kortslutning/11778524",
+      "source": "svenskdam",
+      "title": "Här börjar Steffos tomteluva leva sitt eget liv – i direktsändning: \"Kortslutning!\"",
+      "url": "https://www.svenskdam.se/noje/har-borjar-steffos-tomteluva-leva-sitt-eget-liv-i-direktsandning-kortslutning/11778524",
+      "date": "24/12/2026",
+      "publishedAt": "2026-12-24T09:31:18+01:00",
+      "type": "Nöje",
+      "firstSeenAt": "2026-12-24T14:51:09.594Z",
+      "titleVi": "Tại đây, chiếc mũ ông già Noel của Steffo bắt đầu sống một cuộc sống riêng - trực tiếp: \"Đoản mạch!\""
+    },
+    {
+      "id": "https://www.svenskdam.se/kungligt/drottning-silvias-ord-om-estelles-drama-med-jultomten-sa-besviken/11778386",
+      "source": "svenskdam",
+      "title": "Drottning Silvias ord om Estelles drama med jultomten: \"Så besviken!\"",
+      "url": "https://www.svenskdam.se/kungligt/drottning-silvias-ord-om-estelles-drama-med-jultomten-sa-besviken/11778386",
+      "date": "24/12/2026",
+      "publishedAt": "2026-12-24T09:00:00+01:00",
+      "type": "Kungligt",
+      "firstSeenAt": "2026-12-24T14:51:09.594Z",
+      "titleVi": "Lời của Nữ hoàng Silvia về vở kịch của Estelle với ông già Noel: \"Thất vọng quá!\""
+    },
+    {
       "id": "https://www.svenskdam.se/noje/malin-berghagens-besked-om-arvet-efter-lill-babs-gatt-atta-ar-kamp/11775128",
       "source": "svenskdam",
-      "title": "Malin besked om arvet efter Lill-Babs – efter åtta år: \"Kamp\"",
+      "title": "Malins besked om arvet efter Lill-Babs – efter åtta år: \"Kamp\"",
       "url": "https://www.svenskdam.se/noje/malin-berghagens-besked-om-arvet-efter-lill-babs-gatt-atta-ar-kamp/11775128",
       "date": "24/12/2026",
       "publishedAt": "2026-12-24T08:00:00+01:00",
       "type": "Nöje",
       "firstSeenAt": "2026-12-24T07:04:50.496Z",
-      "titleVi": "Thông báo của Malin về di sản của Lill-Babs - sau 8 năm: \"Chiến đấu\""
+      "titleVi": "Thông điệp của Malin về di sản của Lill-Babs - sau tám năm: \"Chiến đấu\""
     },
     {
       "id": "https://www.svenskdam.se/kungligt/svensk-dam-listar-kungafamiljens-hemliga-semesterparadis/11706672",
@@ -1219,6 +1274,17 @@
       "titleVi": "Tại đây, trong chương trình phát sóng trực tiếp, Lotta nói thẳng với người chơi bingo: \"Đừng nhìn!\""
     },
     {
+      "id": "https://www.svenskdam.se/noje/missen-i-bingolotto-daniel-norberg-tvingas-forklara/11778436",
+      "source": "svenskdam",
+      "title": "Missen i Bingolotto – Daniel Norberg tvingas förklara",
+      "url": "https://www.svenskdam.se/noje/missen-i-bingolotto-daniel-norberg-tvingas-forklara/11778436",
+      "date": "23/12/2026",
+      "publishedAt": "2026-12-23T20:28:36+01:00",
+      "type": "Nöje",
+      "firstSeenAt": "2026-12-23T20:41:55.378Z",
+      "titleVi": "Sự cố trong chương trình Bingolotto – Daniel Norberg buộc phải giải thích"
+    },
+    {
       "id": "https://www.svenskdam.se/kungligt/prins-alexanders-rorande-mote-med-farfar-kungen-har-fangas-det-pa-video/11773920",
       "source": "svenskdam",
       "title": "Prins Alexanders rörande möte med farfar kungen – här fångas det på video!",
@@ -1252,6 +1318,17 @@
       "titleVi": "Thông tin mới về Ingrid-Alexandra – yêu cầu khoản tiền trị giá hàng triệu"
     },
     {
+      "id": "https://www.svenskdam.se/noje/kaoset-med-bingolotto-med-bara-timmar-till-sandning/11778399",
+      "source": "svenskdam",
+      "title": "Kaoset med Bingolotto – med bara timmar till sändning",
+      "url": "https://www.svenskdam.se/noje/kaoset-med-bingolotto-med-bara-timmar-till-sandning/11778399",
+      "date": "23/12/2026",
+      "publishedAt": "2026-12-23T17:50:12+01:00",
+      "type": "Nöje",
+      "firstSeenAt": "2026-12-23T20:41:55.378Z",
+      "titleVi": "Sự hỗn loạn với Bingolotto – chỉ còn vài giờ nữa là đến giờ phát sóng"
+    },
+    {
       "id": "https://www.svenskdam.se/noje/asa-ingrosso-avslojar-ovantade-relationen-till-emilio-idag-vill-inte-leva-ensam/11776974",
       "source": "svenskdam",
       "title": "Åsa Ingrosso avslöjar oväntade relationen till Emilio idag: \"Vill inte leva ensam\"",
@@ -1261,6 +1338,17 @@
       "type": "Nöje",
       "firstSeenAt": "2026-12-23T15:04:01.613Z",
       "titleVi": "Hôm nay, Åsa Ingrosso tiết lộ mối quan hệ bất ngờ với Emilio: \"Tôi không muốn sống một mình\""
+    },
+    {
+      "id": "https://www.svenskdam.se/kungligt/hovets-besked-mette-marit-deltar-under-arliga-julgudstjansten-efter-franvaron/11778035",
+      "source": "svenskdam",
+      "title": "Hovets tvärvändning om Mette-Marit – efter frånvaron",
+      "url": "https://www.svenskdam.se/kungligt/hovets-besked-mette-marit-deltar-under-arliga-julgudstjansten-efter-franvaron/11778035",
+      "date": "23/12/2026",
+      "publishedAt": "2026-12-23T14:03:16+01:00",
+      "type": "Kungligt",
+      "firstSeenAt": "2026-12-23T15:04:01.613Z",
+      "titleVi": "Sự thay đổi đột ngột của Hoàng gia Na Uy về Mette-Marit – sau thời gian vắng mặt"
     },
     {
       "id": "https://www.svenskdam.se/noje/tv4-profilens-gladjebesked-visar-upp-gravidmagen/11777991",
@@ -1285,92 +1373,15 @@
       "titleVi": "Tareq Taylor xác nhận tin vui mới – rất lớn: \"Wow\""
     },
     {
-      "id": "https://www.svenskdam.se/noje/talmannens-forst-ord-efter-hustruns-bortgang-fran-botten-av-vara-hjartan/11777884",
+      "id": "https://www.svenskdam.se/kungligt/prins-carl-philip-klar-for-nya-bekraftar-sjalv-ska-bli-spannande/11777156",
       "source": "svenskdam",
-      "title": "Talmannens först ord efter hustruns bortgång: \"Från botten av våra hjärtan\"",
-      "url": "https://www.svenskdam.se/noje/talmannens-forst-ord-efter-hustruns-bortgang-fran-botten-av-vara-hjartan/11777884",
-      "date": "23/12/2026",
-      "publishedAt": "2026-12-23T12:06:14+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-23T15:04:01.613Z",
-      "titleVi": "Những lời đầu tiên của Chủ tịch Quốc hội sau khi vợ ông qua đời: \"Từ tận đáy lòng chúng tôi\""
-    },
-    {
-      "id": "https://www.svenskdam.se/kungligt/prinsessan-lilians-liv-blir-dokumentar-en-av-de-mest-kanda-karlekshistorierna/11777725",
-      "source": "svenskdam",
-      "title": "Prinsessan Lilians liv blir dokumentär: \"En av de mest kända kärlekshistorierna\"",
-      "url": "https://www.svenskdam.se/kungligt/prinsessan-lilians-liv-blir-dokumentar-en-av-de-mest-kanda-karlekshistorierna/11777725",
-      "date": "23/12/2026",
-      "publishedAt": "2026-12-23T11:04:24+01:00",
-      "type": "Kungligt",
-      "firstSeenAt": "2026-12-23T15:04:01.613Z",
-      "titleVi": "Cuộc đời của Công nương Lilian sẽ được dựng thành phim tài liệu: \"Một trong những câu chuyện tình yêu nổi tiếng nhất\""
-    },
-    {
-      "id": "https://www.svenskdam.se/noje/beskedet-camilla-kvartoft-lamnar-sverige-live/11777428",
-      "source": "svenskdam",
-      "title": "Beskedet: Camilla Kvartoft lämnar Sverige Live",
-      "url": "https://www.svenskdam.se/noje/beskedet-camilla-kvartoft-lamnar-sverige-live/11777428",
-      "date": "23/12/2026",
-      "publishedAt": "2026-12-23T08:51:53+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-23T15:04:01.613Z",
-      "titleVi": "Thông báo: Camilla Kvartoft rời chương trình Sverige Live"
-    },
-    {
-      "id": "https://www.svenskdam.se/noje/darfor-jobbar-inte-steffo-och-sofia-ihop-bekraftar-beslutet-kampar/11774811",
-      "source": "svenskdam",
-      "title": "Därför kommer inte radarparet Steffo och Sofia jobba ihop: \"Kämpar\"",
-      "url": "https://www.svenskdam.se/noje/darfor-jobbar-inte-steffo-och-sofia-ihop-bekraftar-beslutet-kampar/11774811",
-      "date": "23/12/2026",
-      "publishedAt": "2026-12-23T08:00:00+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-23T07:18:33.167Z",
-      "titleVi": "Vì vậy, cặp đôi radar Steffo và Sofia sẽ không hợp tác: \"Fighting\""
-    },
-    {
-      "id": "https://www.svenskdam.se/kungligt/silvias-fodelsedagstraditioner-och-dramatiska-ogonblicket-pa-konserten/11773110",
-      "source": "svenskdam",
-      "title": "Silvias födelsedagstraditioner – och dramatiska ögonblicket på konserten",
-      "url": "https://www.svenskdam.se/kungligt/silvias-fodelsedagstraditioner-och-dramatiska-ogonblicket-pa-konserten/11773110",
-      "date": "23/12/2026",
-      "publishedAt": "2026-12-23T07:00:00+01:00",
-      "type": "Kungligt",
-      "firstSeenAt": "2026-12-23T07:18:33.167Z",
-      "titleVi": "Truyền thống sinh nhật của Silvia - và khoảnh khắc kịch tính tại buổi hòa nhạc"
-    },
-    {
-      "id": "https://www.svenskdam.se/noje/lotta-engberg-bekraftar-doktor-mikael-vagrar-sitta-i-publiken-pa-bingolotto/11778455",
-      "source": "svenskdam",
-      "title": "Lotta Engberg bekräftar: Doktor Mikael vägrar sitta i publiken på Bingolotto",
-      "url": "https://www.svenskdam.se/noje/lotta-engberg-bekraftar-doktor-mikael-vagrar-sitta-i-publiken-pa-bingolotto/11778455",
-      "date": "23/12/2026",
-      "publishedAt": "2026-12-23T00:00:00+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-24T00:54:32.930Z",
-      "titleVi": "Lotta Engberg xác nhận: Bác sĩ Mikael từ chối ngồi trong khán giả của chương trình Bingolotto"
-    },
-    {
-      "id": "https://www.svenskdam.se/kungligt/darfor-kan-madeleine-och-silvia-inte-umgas-mamma-ar-upptagen/11769107",
-      "source": "svenskdam",
-      "title": "Därför kan Madeleine och Silvia inte umgås: ”Mamma är upptagen”",
-      "url": "https://www.svenskdam.se/kungligt/darfor-kan-madeleine-och-silvia-inte-umgas-mamma-ar-upptagen/11769107",
+      "title": "Prins Carl Philip klar för nya – bekräftar själv: \"Ska bli spännande \"",
+      "url": "https://www.svenskdam.se/kungligt/prins-carl-philip-klar-for-nya-bekraftar-sjalv-ska-bli-spannande/11777156",
       "date": "22/12/2026",
-      "publishedAt": "2026-12-22T22:00:00+01:00",
+      "publishedAt": "2026-12-22T20:06:35+01:00",
       "type": "Kungligt",
-      "firstSeenAt": "2026-12-23T01:13:19.562Z",
-      "titleVi": "Đó là lý do Madeleine và Silvia không thể đi chơi: “Mẹ bận”"
-    },
-    {
-      "id": "https://www.svenskdam.se/noje/johan-rabaeus-hoppar-av-uppesittarkvallen-mitt-i-kaoset/11777205",
-      "source": "svenskdam",
-      "title": "Johan Rabaeus hoppar av uppesittarkvällen – mitt i kaoset",
-      "url": "https://www.svenskdam.se/noje/johan-rabaeus-hoppar-av-uppesittarkvallen-mitt-i-kaoset/11777205",
-      "date": "22/12/2026",
-      "publishedAt": "2026-12-22T21:17:19+01:00",
-      "type": "Nöje",
       "firstSeenAt": "2026-12-22T20:58:36.166Z",
-      "titleVi": "Johan Rabaeus rút khỏi chương trình đêm Giáng sinh – giữa lúc hỗn loạn"
+      "titleVi": "Hoàng tử Carl Philip đã sẵn sàng cho vai trò mới – chính ông xác nhận: \"Sẽ rất thú vị\""
     },
     {
       "id": "https://www.svenskdam.se/noje/per-skoglund-slutar-pa-tv4-efter-alla-ar-pa-kanalen/11776262",
@@ -1406,48 +1417,48 @@
       "titleVi": "Thông báo của Leif GW Persson trong chương trình phát sóng trực tiếp của kênh TV4 khiến khán giả rơi nước mắt"
     },
     {
-      "id": "https://www.svenskdam.se/kungligt/kung-charles-ovantade-julklapp-till-skandalprinsen-mitt-i-krisen/11773777",
+      "id": "https://www.svenskdam.se/noje/talmannens-forst-ord-efter-hustruns-bortgang-fran-botten-av-vara-hjartan/11777884",
       "source": "svenskdam",
-      "title": "Kung Charles oväntade julklapp till skandalprinsen – mitt i krisen",
-      "url": "https://www.svenskdam.se/kungligt/kung-charles-ovantade-julklapp-till-skandalprinsen-mitt-i-krisen/11773777",
-      "date": "22/12/2026",
-      "publishedAt": "2026-12-22T21:00:00+01:00",
-      "type": "Kungligt",
-      "firstSeenAt": "2026-12-22T20:58:36.166Z",
-      "titleVi": "Món quà Giáng sinh bất ngờ của Vua Charles dành cho hoàng tử dính bê bối – giữa lúc khủng hoảng"
-    },
-    {
-      "id": "https://www.svenskdam.se/noje/carola-haggkvist-tvingad-till-operation-sonen-amadeus-ord-kommer-vara-tufft/11776283",
-      "source": "svenskdam",
-      "title": "Carola Häggkvist tvingad till operation – sonen Amadeus ord: \"Kommer vara tufft\"",
-      "url": "https://www.svenskdam.se/noje/carola-haggkvist-tvingad-till-operation-sonen-amadeus-ord-kommer-vara-tufft/11776283",
-      "date": "22/12/2026",
-      "publishedAt": "2026-12-22T21:00:00+01:00",
+      "title": "Talmannens först ord efter hustruns bortgång: \"Från botten av våra hjärtan\"",
+      "url": "https://www.svenskdam.se/noje/talmannens-forst-ord-efter-hustruns-bortgang-fran-botten-av-vara-hjartan/11777884",
+      "date": "23/12/2026",
+      "publishedAt": "2026-12-23T12:06:14+01:00",
       "type": "Nöje",
-      "firstSeenAt": "2026-12-22T20:58:36.166Z",
-      "titleVi": "Carola Häggkvist buộc phải phẫu thuật – lời của con trai Amadeus: \"Sẽ rất khó khăn\""
+      "firstSeenAt": "2026-12-23T15:04:01.613Z",
+      "titleVi": "Những lời đầu tiên của Chủ tịch Quốc hội sau khi vợ ông qua đời: \"Từ tận đáy lòng chúng tôi\""
     },
     {
-      "id": "https://www.svenskdam.se/kungligt/prins-carl-philip-klar-for-nya-bekraftar-sjalv-ska-bli-spannande/11777156",
+      "id": "https://www.svenskdam.se/kungligt/hovets-nya-bild-pa-drottning-silvia-pa-83-arsdagen/11777502",
       "source": "svenskdam",
-      "title": "Prins Carl Philip klar för nya – bekräftar själv: \"Ska bli spännande \"",
-      "url": "https://www.svenskdam.se/kungligt/prins-carl-philip-klar-for-nya-bekraftar-sjalv-ska-bli-spannande/11777156",
-      "date": "22/12/2026",
-      "publishedAt": "2026-12-22T20:06:35+01:00",
+      "title": "Hovets nya bild på drottning Silvia – på 83-årsdagen!",
+      "url": "https://www.svenskdam.se/kungligt/hovets-nya-bild-pa-drottning-silvia-pa-83-arsdagen/11777502",
+      "date": "23/12/2026",
+      "publishedAt": "2026-12-23T09:12:34+01:00",
       "type": "Kungligt",
-      "firstSeenAt": "2026-12-22T20:58:36.166Z",
-      "titleVi": "Hoàng tử Carl Philip đã sẵn sàng cho vai trò mới – chính ông xác nhận: \"Sẽ rất thú vị\""
+      "firstSeenAt": "2026-12-23T15:04:01.613Z",
+      "titleVi": "Bức ảnh mới của Hoàng hậu Silvia do Hoàng gia công bố – nhân dịp sinh nhật lần thứ 83!"
     },
     {
-      "id": "https://www.svenskdam.se/kungligt/hovets-nya-besked-om-victorias-50-arsfest-lite-extra/11777123",
+      "id": "https://www.svenskdam.se/noje/beskedet-camilla-kvartoft-lamnar-sverige-live/11777428",
       "source": "svenskdam",
-      "title": "Hovets nya besked om Victorias 50-årsfest: \"Lite extra\"",
-      "url": "https://www.svenskdam.se/kungligt/hovets-nya-besked-om-victorias-50-arsfest-lite-extra/11777123",
-      "date": "22/12/2026",
-      "publishedAt": "2026-12-22T19:33:21+01:00",
-      "type": "Kungligt",
-      "firstSeenAt": "2026-12-22T20:58:36.166Z",
-      "titleVi": "Thông báo mới của Hoàng gia về lễ kỷ niệm sinh nhật lần thứ 50 của Công chúa Victoria: \"Đặc biệt hơn một chút\""
+      "title": "Beskedet: Camilla Kvartoft lämnar Sverige Live",
+      "url": "https://www.svenskdam.se/noje/beskedet-camilla-kvartoft-lamnar-sverige-live/11777428",
+      "date": "23/12/2026",
+      "publishedAt": "2026-12-23T08:51:53+01:00",
+      "type": "Nöje",
+      "firstSeenAt": "2026-12-23T15:04:01.613Z",
+      "titleVi": "Thông báo: Camilla Kvartoft rời chương trình Sverige Live"
+    },
+    {
+      "id": "https://www.svenskdam.se/noje/darfor-jobbar-inte-steffo-och-sofia-ihop-bekraftar-beslutet-kampar/11774811",
+      "source": "svenskdam",
+      "title": "Därför kommer inte radarparet Steffo och Sofia jobba ihop: \"Kämpar\"",
+      "url": "https://www.svenskdam.se/noje/darfor-jobbar-inte-steffo-och-sofia-ihop-bekraftar-beslutet-kampar/11774811",
+      "date": "23/12/2026",
+      "publishedAt": "2026-12-23T08:00:00+01:00",
+      "type": "Nöje",
+      "firstSeenAt": "2026-12-23T07:18:33.167Z",
+      "titleVi": "Vì vậy, cặp đôi radar Steffo và Sofia sẽ không hợp tác: \"Fighting\""
     },
     {
       "id": "https://www.kongehuset.no/nyheter/dronning-sonja-pa-julebesok",
