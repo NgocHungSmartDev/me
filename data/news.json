@@ -1,6 +1,6 @@
 {
   "monitoringStartedAt": "2026-09-28T00:17:35.319Z",
-  "updatedAt": "2026-12-24T14:51:09.594Z",
+  "updatedAt": "2026-12-24T20:28:38.422Z",
   "sources": {
     "kongehuset": {
       "name": "Kongehuset",
@@ -33,9 +33,9 @@
       "language": "sv",
       "monitoringStartedAt": "2026-10-01T16:20:13.213Z",
       "status": {
-        "state": "ok",
-        "message": "",
-        "changedAt": "2026-12-22T15:18:57.201Z"
+        "state": "error",
+        "message": "fetch failed",
+        "changedAt": "2026-12-24T20:28:38.422Z"
       }
     },
     "svenskdam": {
@@ -522,24 +522,54 @@
       "titleVi": "Buổi tiếp kiến công khai vào ngày 23 tháng 11 năm 2026"
     },
     {
+      "id": "https://nyheder.tv2.dk/udland/2026-12-24-vinterstorm-skaber-julekaos-i-usa",
+      "source": "tv2",
+      "title": "Vinterstorm skaber julekaos i USA",
+      "url": "https://nyheder.tv2.dk/udland/2026-12-24-vinterstorm-skaber-julekaos-i-usa",
+      "date": "24/12/2026",
+      "type": "Udland",
+      "firstSeenAt": "2026-12-24T20:28:38.422Z",
+      "titleVi": "Bão mùa đông gây ra tình trạng hỗn loạn vào dịp Giáng sinh ở Hoa Kỳ"
+    },
+    {
       "id": "https://nyheder.tv2.dk/live/kort-nyt",
       "source": "tv2",
-      "title": "Trafikuheld på Motorring 3 giver kø",
+      "title": "Over 1000 husstande ramt af strømafbrydelse",
       "url": "https://nyheder.tv2.dk/live/kort-nyt",
       "date": "—",
       "type": "Live",
       "firstSeenAt": "2026-09-28T00:30:42.330Z",
-      "titleVi": "Tai nạn giao thông trên Motorring 3 khiến người dân xếp hàng dài"
+      "titleVi": "Hơn 1.000 hộ gia đình bị mất điện"
     },
     {
-      "id": "https://nyheder.tv2.dk/udland/2026-12-24-ukrainerne-fortsaetter-stille-juleprotest-mod-putin-midt-i-skroebelig-vaabenhvile",
+      "id": "https://nyheder.tv2.dk/samfund/2026-12-24-23-aarig-kvinde-fra-struer-soegte-jul-i-australien-saadan-er-det-gaaet",
       "source": "tv2",
-      "title": "Ukrainerne fortsætter stille juleprotest mod Putin midt i skrøbelig våbenhvile",
-      "url": "https://nyheder.tv2.dk/udland/2026-12-24-ukrainerne-fortsaetter-stille-juleprotest-mod-putin-midt-i-skroebelig-vaabenhvile",
+      "title": "23-årig kvinde fra Struer søgte jul i Australien – sådan er det gået",
+      "url": "https://nyheder.tv2.dk/samfund/2026-12-24-23-aarig-kvinde-fra-struer-soegte-jul-i-australien-saadan-er-det-gaaet",
       "date": "24/12/2026",
-      "type": "Udland",
-      "firstSeenAt": "2026-12-24T14:51:09.594Z",
-      "titleVi": "Người Ukraine tiếp tục biểu tình Giáng sinh thầm lặng chống lại Putin trong bối cảnh lệnh ngừng bắn mong manh"
+      "type": "Samfund",
+      "firstSeenAt": "2026-12-24T20:28:38.422Z",
+      "titleVi": "Một phụ nữ 23 tuổi đến từ Struer muốn đón Giáng sinh ở Úc – đây là những gì đã xảy ra"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/samfund/2026-12-24-julemor-ser-en-trist-tendens-blandt-familier-hun-hjaelper",
+      "source": "tv2",
+      "title": "'Julemor' ser en trist tendens blandt familier, hun hjælper",
+      "url": "https://nyheder.tv2.dk/samfund/2026-12-24-julemor-ser-en-trist-tendens-blandt-familier-hun-hjaelper",
+      "date": "24/12/2026",
+      "type": "Samfund",
+      "firstSeenAt": "2026-12-24T20:28:38.422Z",
+      "titleVi": "'Bà già Noel' nhận thấy một xu hướng đáng buồn ở những gia đình mà bà giúp đỡ"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/samfund/2026-12-24-maanen-ser-stoerre-ud-i-nat-foerste-gang-siden-1787-paa-en-juleaften",
+      "source": "tv2",
+      "title": "Månen ser større ud i nat – første gang siden 1787 på en juleaften",
+      "url": "https://nyheder.tv2.dk/samfund/2026-12-24-maanen-ser-stoerre-ud-i-nat-foerste-gang-siden-1787-paa-en-juleaften",
+      "date": "24/12/2026",
+      "type": "Samfund",
+      "firstSeenAt": "2026-12-24T20:28:38.422Z",
+      "titleVi": "Mặt trăng trông to hơn vào đêm nay – lần đầu tiên kể từ năm 1787 vào đêm Giáng sinh"
     },
     {
       "id": "https://nyheder.tv2.dk/live/2024-09-08-seneste-nyt-om-krigen-i-ukraine-70b1d6cc-0720-404e-9878-45546e1999e7",
@@ -550,6 +580,36 @@
       "type": "Live",
       "firstSeenAt": "2026-09-28T00:30:42.330Z",
       "titleVi": "Các cuộc tấn công của Nga nhằm vào trụ sở Hội Chữ thập đỏ ở Kyiv"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/samfund/2026-12-24-dronning-margrethe-er-taget-med-familien-til-gudstjeneste-se-billederne",
+      "source": "tv2",
+      "title": "Dronning Margrethe er taget med familien til gudstjeneste – se billederne",
+      "url": "https://nyheder.tv2.dk/samfund/2026-12-24-dronning-margrethe-er-taget-med-familien-til-gudstjeneste-se-billederne",
+      "date": "24/12/2026",
+      "type": "Samfund",
+      "firstSeenAt": "2026-12-24T20:28:38.422Z",
+      "titleVi": "Nữ hoàng Margrethe cùng gia đình đi lễ nhà thờ – xem ảnh"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/samfund/2026-12-24-ekspert-denne-musik-faar-din-julemad-til-at-smage-endnu-bedre",
+      "source": "tv2",
+      "title": "Ekspert: Denne musik får din julemad til at smage endnu bedre",
+      "url": "https://nyheder.tv2.dk/samfund/2026-12-24-ekspert-denne-musik-faar-din-julemad-til-at-smage-endnu-bedre",
+      "date": "24/12/2026",
+      "type": "Samfund",
+      "firstSeenAt": "2026-12-24T20:28:38.422Z",
+      "titleVi": "Chuyên gia: Loại nhạc này khiến bữa ăn Giáng sinh của bạn ngon hơn nữa"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/udland/2026-12-24-ukrainerne-fortsaetter-stille-juleprotest-mod-putin-midt-i-skroebelig-vaabenhvile",
+      "source": "tv2",
+      "title": "Ukrainerne fortsætter stille juleprotest mod Putin midt i skrøbelig våbenhvile",
+      "url": "https://nyheder.tv2.dk/udland/2026-12-24-ukrainerne-fortsaetter-stille-juleprotest-mod-putin-midt-i-skroebelig-vaabenhvile",
+      "date": "24/12/2026",
+      "type": "Udland",
+      "firstSeenAt": "2026-12-24T14:51:09.594Z",
+      "titleVi": "Người Ukraine tiếp tục biểu tình Giáng sinh thầm lặng chống lại Putin trong bối cảnh lệnh ngừng bắn mong manh"
     },
     {
       "id": "https://nyheder.tv2.dk/samfund/2026-12-24-to-saunaer-i-flammer-havnebad-er-lukket-paa-ubestemt-tid",
@@ -750,66 +810,6 @@
       "type": "Business",
       "firstSeenAt": "2026-12-23T07:18:33.167Z",
       "titleVi": "Cơ hội cuối cùng để mua quà Giáng sinh đang đến gần: - Rõ ràng có một số đàn ông có nhiều đá trong bụng hơn mức tốt"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/samfund/2026-12-23-kvinde-indsamlede-200000-kroner-paa-19-timer-men-saa-maatte-hun-stoppe",
-      "source": "tv2",
-      "title": "Kvinde indsamlede 200.000 kroner på 19 timer, men så måtte hun stoppe",
-      "url": "https://nyheder.tv2.dk/samfund/2026-12-23-kvinde-indsamlede-200000-kroner-paa-19-timer-men-saa-maatte-hun-stoppe",
-      "date": "23/12/2026",
-      "type": "Samfund",
-      "firstSeenAt": "2026-12-23T07:18:33.167Z",
-      "titleVi": "Người phụ nữ thu được 200.000 DKK trong 19 giờ nhưng sau đó phải dừng lại"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/tech/2026-12-21-microsoft-advarer-om-hemmeligt-ai-sprog",
-      "source": "tv2",
-      "title": "Microsoft advarer om hemmeligt AI-sprog",
-      "url": "https://nyheder.tv2.dk/tech/2026-12-21-microsoft-advarer-om-hemmeligt-ai-sprog",
-      "date": "21/12/2026",
-      "type": "Tech",
-      "firstSeenAt": "2026-12-23T07:18:33.167Z",
-      "titleVi": "Microsoft cảnh báo về ngôn ngữ AI bí mật"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/samfund/2026-12-23-ikea-sender-brev-til-kunder-efter-data-haendelse",
-      "source": "tv2",
-      "title": "Ikea sender brev til kunder efter data-hændelse",
-      "url": "https://nyheder.tv2.dk/samfund/2026-12-23-ikea-sender-brev-til-kunder-efter-data-haendelse",
-      "date": "23/12/2026",
-      "type": "Samfund",
-      "firstSeenAt": "2026-12-23T07:18:33.167Z",
-      "titleVi": "Ikea gửi thư cho khách hàng sau sự cố dữ liệu"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/udland/2026-12-23-nekrolog-manden-uden-navn-er-doed",
-      "source": "tv2",
-      "title": "Nekrolog: Manden uden navn er død",
-      "url": "https://nyheder.tv2.dk/udland/2026-12-23-nekrolog-manden-uden-navn-er-doed",
-      "date": "23/12/2026",
-      "type": "Udland",
-      "firstSeenAt": "2026-12-23T07:18:33.167Z",
-      "titleVi": "Cáo phó: Người đàn ông không tên đã chết"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/live/udland/2026-01-08-krig-i-mellemoesten",
-      "source": "tv2",
-      "title": "Eisenkot på amerikansk lynvisit",
-      "url": "https://nyheder.tv2.dk/live/udland/2026-01-08-krig-i-mellemoesten",
-      "date": "08/01/2026",
-      "type": "Live",
-      "firstSeenAt": "2026-12-21T18:39:56.450Z",
-      "titleVi": "Eisenkot trong chuyến thăm Mỹ nhanh chóng"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/samfund/2026-12-22-otte-ud-af-ti-danskere-vil-hjaelpe-andre-under-en-krise-viser-ny-undersoegelse",
-      "source": "tv2",
-      "title": "Otte ud af ti danskere vil hjælpe andre under en krise viser ny undersøgelse",
-      "url": "https://nyheder.tv2.dk/samfund/2026-12-22-otte-ud-af-ti-danskere-vil-hjaelpe-andre-under-en-krise-viser-ny-undersoegelse",
-      "date": "22/12/2026",
-      "type": "Samfund",
-      "firstSeenAt": "2026-12-23T01:13:19.562Z",
-      "titleVi": "Một cuộc khảo sát mới cho thấy tám trong số mười người Đan Mạch sẽ giúp đỡ người khác trong thời kỳ khủng hoảng"
     },
     {
       "id": "https://www.kungahuset.se/arkiv/nyheter/2026-12-24-kronprinsessfamiljen-besokte-hemtjansten-pa-julafton",
@@ -1175,6 +1175,61 @@
       "titleVi": "Được mời tham dự bữa tiệc Giáng sinh riêng tư của Hoàng gia - Danh sách đóng gói bí mật được tiết lộ"
     },
     {
+      "id": "https://www.svenskdam.se/noje/vem-ar-katarina-ewerlof-har-ar-allt-du-vill-veta-om-skadespelaren/11778115",
+      "source": "svenskdam",
+      "title": "Vem är Katarina Ewerlöf? Här är allt du vill veta om skådespelaren",
+      "url": "https://www.svenskdam.se/noje/vem-ar-katarina-ewerlof-har-ar-allt-du-vill-veta-om-skadespelaren/11778115",
+      "date": "24/12/2026",
+      "publishedAt": "2026-12-24T21:00:00+01:00",
+      "type": "Nöje",
+      "firstSeenAt": "2026-12-24T20:28:38.422Z",
+      "titleVi": "Katarina Ewerlöf là ai? Dưới đây là tất cả những gì bạn muốn biết về nữ diễn viên này"
+    },
+    {
+      "id": "https://www.svenskdam.se/kungligt/har-dyker-kronprinsessan-victoria-upp-i-svt-overraskar-pa-julafton/11778739",
+      "source": "svenskdam",
+      "title": "Här dyker kronprinsessan Victoria upp i SVT – överraskar på julafton!",
+      "url": "https://www.svenskdam.se/kungligt/har-dyker-kronprinsessan-victoria-upp-i-svt-overraskar-pa-julafton/11778739",
+      "date": "24/12/2026",
+      "publishedAt": "2026-12-24T19:50:00+01:00",
+      "type": "Kungligt",
+      "firstSeenAt": "2026-12-24T20:28:38.422Z",
+      "titleVi": "Tại đây, Công chúa Thụy Điển Victoria xuất hiện trên kênh SVT – gây bất ngờ vào đêm Giáng sinh!"
+    },
+    {
+      "id": "https://www.svenskdam.se/noje/allt-du-behover-veta-om-allan-svensson-familjen-karriaren-och-livet-bakom-rampljuset/11776093",
+      "source": "svenskdam",
+      "title": "Allt om Allan Svensson – familjen, karriären och livet bakom rampljuset",
+      "url": "https://www.svenskdam.se/noje/allt-du-behover-veta-om-allan-svensson-familjen-karriaren-och-livet-bakom-rampljuset/11776093",
+      "date": "24/12/2026",
+      "publishedAt": "2026-12-24T18:15:00+01:00",
+      "type": "Nöje",
+      "firstSeenAt": "2026-12-24T20:28:38.422Z",
+      "titleVi": "Tất cả về Allan Svensson – gia đình, sự nghiệp và cuộc sống ngoài ánh đèn sân khấu"
+    },
+    {
+      "id": "https://www.svenskdam.se/kungligt/silvias-ord-om-kungen-stoppades-av-svt-fick-inte-vara-med/11774237",
+      "source": "svenskdam",
+      "title": "Silvias ord om kungen stoppades av SVT – fick inte vara med",
+      "url": "https://www.svenskdam.se/kungligt/silvias-ord-om-kungen-stoppades-av-svt-fick-inte-vara-med/11774237",
+      "date": "24/12/2026",
+      "publishedAt": "2026-12-24T18:00:00+01:00",
+      "type": "Kungligt",
+      "firstSeenAt": "2026-12-24T20:28:38.422Z",
+      "titleVi": "Những lời của Hoàng hậu Silvia về Nhà vua đã bị SVT ngăn cản – không được phép lên sóng"
+    },
+    {
+      "id": "https://www.svenskdam.se/kungligt/silvias-tyska-tradition-pa-julafton-bjuder-hela-familjen/11778596",
+      "source": "svenskdam",
+      "title": "Silvias tyska tradition på julafton – bjuder hela familjen!",
+      "url": "https://www.svenskdam.se/kungligt/silvias-tyska-tradition-pa-julafton-bjuder-hela-familjen/11778596",
+      "date": "24/12/2026",
+      "publishedAt": "2026-12-24T16:00:00+01:00",
+      "type": "Kungligt",
+      "firstSeenAt": "2026-12-24T20:28:38.422Z",
+      "titleVi": "Phong tục Đức của Hoàng hậu Silvia vào đêm Giáng sinh – mời cả gia đình!"
+    },
+    {
       "id": "https://www.svenskdam.se/noje/carina-bergfeldt-skal/11778693",
       "source": "svenskdam",
       "title": "Carina Bergfeldts tårdrypande ord som julvärd – berättar om speciella personen",
@@ -1318,61 +1373,6 @@
       "titleVi": "Thông tin mới về Ingrid-Alexandra – yêu cầu khoản tiền trị giá hàng triệu"
     },
     {
-      "id": "https://www.svenskdam.se/noje/kaoset-med-bingolotto-med-bara-timmar-till-sandning/11778399",
-      "source": "svenskdam",
-      "title": "Kaoset med Bingolotto – med bara timmar till sändning",
-      "url": "https://www.svenskdam.se/noje/kaoset-med-bingolotto-med-bara-timmar-till-sandning/11778399",
-      "date": "23/12/2026",
-      "publishedAt": "2026-12-23T17:50:12+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-23T20:41:55.378Z",
-      "titleVi": "Sự hỗn loạn với Bingolotto – chỉ còn vài giờ nữa là đến giờ phát sóng"
-    },
-    {
-      "id": "https://www.svenskdam.se/noje/asa-ingrosso-avslojar-ovantade-relationen-till-emilio-idag-vill-inte-leva-ensam/11776974",
-      "source": "svenskdam",
-      "title": "Åsa Ingrosso avslöjar oväntade relationen till Emilio idag: \"Vill inte leva ensam\"",
-      "url": "https://www.svenskdam.se/noje/asa-ingrosso-avslojar-ovantade-relationen-till-emilio-idag-vill-inte-leva-ensam/11776974",
-      "date": "23/12/2026",
-      "publishedAt": "2026-12-23T15:00:00+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-23T15:04:01.613Z",
-      "titleVi": "Hôm nay, Åsa Ingrosso tiết lộ mối quan hệ bất ngờ với Emilio: \"Tôi không muốn sống một mình\""
-    },
-    {
-      "id": "https://www.svenskdam.se/kungligt/hovets-besked-mette-marit-deltar-under-arliga-julgudstjansten-efter-franvaron/11778035",
-      "source": "svenskdam",
-      "title": "Hovets tvärvändning om Mette-Marit – efter frånvaron",
-      "url": "https://www.svenskdam.se/kungligt/hovets-besked-mette-marit-deltar-under-arliga-julgudstjansten-efter-franvaron/11778035",
-      "date": "23/12/2026",
-      "publishedAt": "2026-12-23T14:03:16+01:00",
-      "type": "Kungligt",
-      "firstSeenAt": "2026-12-23T15:04:01.613Z",
-      "titleVi": "Sự thay đổi đột ngột của Hoàng gia Na Uy về Mette-Marit – sau thời gian vắng mặt"
-    },
-    {
-      "id": "https://www.svenskdam.se/noje/tv4-profilens-gladjebesked-visar-upp-gravidmagen/11777991",
-      "source": "svenskdam",
-      "title": "TV4-profilens glädjebesked – visar upp gravidmagen!",
-      "url": "https://www.svenskdam.se/noje/tv4-profilens-gladjebesked-visar-upp-gravidmagen/11777991",
-      "date": "23/12/2026",
-      "publishedAt": "2026-12-23T13:19:25+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-23T15:04:01.613Z",
-      "titleVi": "Tin vui từ nhân vật nổi tiếng của kênh TV4 – khoe bụng bầu!"
-    },
-    {
-      "id": "https://www.svenskdam.se/noje/tareq-taylor-bekraftar-nya-stora-gladjen-wow/11775854",
-      "source": "svenskdam",
-      "title": "Tareq Taylor bekräftar nya – stora glädjen: \"Wow\"",
-      "url": "https://www.svenskdam.se/noje/tareq-taylor-bekraftar-nya-stora-gladjen-wow/11775854",
-      "date": "23/12/2026",
-      "publishedAt": "2026-12-23T13:00:00+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-23T15:04:01.613Z",
-      "titleVi": "Tareq Taylor xác nhận tin vui mới – rất lớn: \"Wow\""
-    },
-    {
       "id": "https://www.svenskdam.se/kungligt/prins-carl-philip-klar-for-nya-bekraftar-sjalv-ska-bli-spannande/11777156",
       "source": "svenskdam",
       "title": "Prins Carl Philip klar för nya – bekräftar själv: \"Ska bli spännande \"",
@@ -1417,48 +1417,48 @@
       "titleVi": "Thông báo của Leif GW Persson trong chương trình phát sóng trực tiếp của kênh TV4 khiến khán giả rơi nước mắt"
     },
     {
-      "id": "https://www.svenskdam.se/noje/talmannens-forst-ord-efter-hustruns-bortgang-fran-botten-av-vara-hjartan/11777884",
+      "id": "https://www.svenskdam.se/noje/kaoset-med-bingolotto-med-bara-timmar-till-sandning/11778399",
       "source": "svenskdam",
-      "title": "Talmannens först ord efter hustruns bortgång: \"Från botten av våra hjärtan\"",
-      "url": "https://www.svenskdam.se/noje/talmannens-forst-ord-efter-hustruns-bortgang-fran-botten-av-vara-hjartan/11777884",
+      "title": "Kaoset med Bingolotto – med bara timmar till sändning",
+      "url": "https://www.svenskdam.se/noje/kaoset-med-bingolotto-med-bara-timmar-till-sandning/11778399",
       "date": "23/12/2026",
-      "publishedAt": "2026-12-23T12:06:14+01:00",
+      "publishedAt": "2026-12-23T17:50:12+01:00",
       "type": "Nöje",
-      "firstSeenAt": "2026-12-23T15:04:01.613Z",
-      "titleVi": "Những lời đầu tiên của Chủ tịch Quốc hội sau khi vợ ông qua đời: \"Từ tận đáy lòng chúng tôi\""
+      "firstSeenAt": "2026-12-23T20:41:55.378Z",
+      "titleVi": "Sự hỗn loạn với Bingolotto – chỉ còn vài giờ nữa là đến giờ phát sóng"
     },
     {
-      "id": "https://www.svenskdam.se/kungligt/hovets-nya-bild-pa-drottning-silvia-pa-83-arsdagen/11777502",
+      "id": "https://www.svenskdam.se/noje/asa-ingrosso-avslojar-ovantade-relationen-till-emilio-idag-vill-inte-leva-ensam/11776974",
       "source": "svenskdam",
-      "title": "Hovets nya bild på drottning Silvia – på 83-årsdagen!",
-      "url": "https://www.svenskdam.se/kungligt/hovets-nya-bild-pa-drottning-silvia-pa-83-arsdagen/11777502",
+      "title": "Åsa Ingrosso avslöjar oväntade relationen till Emilio idag: \"Vill inte leva ensam\"",
+      "url": "https://www.svenskdam.se/noje/asa-ingrosso-avslojar-ovantade-relationen-till-emilio-idag-vill-inte-leva-ensam/11776974",
       "date": "23/12/2026",
-      "publishedAt": "2026-12-23T09:12:34+01:00",
+      "publishedAt": "2026-12-23T15:00:00+01:00",
+      "type": "Nöje",
+      "firstSeenAt": "2026-12-23T15:04:01.613Z",
+      "titleVi": "Hôm nay, Åsa Ingrosso tiết lộ mối quan hệ bất ngờ với Emilio: \"Tôi không muốn sống một mình\""
+    },
+    {
+      "id": "https://www.svenskdam.se/kungligt/hovets-besked-mette-marit-deltar-under-arliga-julgudstjansten-efter-franvaron/11778035",
+      "source": "svenskdam",
+      "title": "Hovets tvärvändning om Mette-Marit – efter frånvaron",
+      "url": "https://www.svenskdam.se/kungligt/hovets-besked-mette-marit-deltar-under-arliga-julgudstjansten-efter-franvaron/11778035",
+      "date": "23/12/2026",
+      "publishedAt": "2026-12-23T14:03:16+01:00",
       "type": "Kungligt",
       "firstSeenAt": "2026-12-23T15:04:01.613Z",
-      "titleVi": "Bức ảnh mới của Hoàng hậu Silvia do Hoàng gia công bố – nhân dịp sinh nhật lần thứ 83!"
+      "titleVi": "Sự thay đổi đột ngột của Hoàng gia Na Uy về Mette-Marit – sau thời gian vắng mặt"
     },
     {
-      "id": "https://www.svenskdam.se/noje/beskedet-camilla-kvartoft-lamnar-sverige-live/11777428",
+      "id": "https://www.svenskdam.se/noje/tv4-profilens-gladjebesked-visar-upp-gravidmagen/11777991",
       "source": "svenskdam",
-      "title": "Beskedet: Camilla Kvartoft lämnar Sverige Live",
-      "url": "https://www.svenskdam.se/noje/beskedet-camilla-kvartoft-lamnar-sverige-live/11777428",
+      "title": "TV4-profilens glädjebesked – visar upp gravidmagen!",
+      "url": "https://www.svenskdam.se/noje/tv4-profilens-gladjebesked-visar-upp-gravidmagen/11777991",
       "date": "23/12/2026",
-      "publishedAt": "2026-12-23T08:51:53+01:00",
+      "publishedAt": "2026-12-23T13:19:25+01:00",
       "type": "Nöje",
       "firstSeenAt": "2026-12-23T15:04:01.613Z",
-      "titleVi": "Thông báo: Camilla Kvartoft rời chương trình Sverige Live"
-    },
-    {
-      "id": "https://www.svenskdam.se/noje/darfor-jobbar-inte-steffo-och-sofia-ihop-bekraftar-beslutet-kampar/11774811",
-      "source": "svenskdam",
-      "title": "Därför kommer inte radarparet Steffo och Sofia jobba ihop: \"Kämpar\"",
-      "url": "https://www.svenskdam.se/noje/darfor-jobbar-inte-steffo-och-sofia-ihop-bekraftar-beslutet-kampar/11774811",
-      "date": "23/12/2026",
-      "publishedAt": "2026-12-23T08:00:00+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-23T07:18:33.167Z",
-      "titleVi": "Vì vậy, cặp đôi radar Steffo và Sofia sẽ không hợp tác: \"Fighting\""
+      "titleVi": "Tin vui từ nhân vật nổi tiếng của kênh TV4 – khoe bụng bầu!"
     },
     {
       "id": "https://www.kongehuset.no/nyheter/dronning-sonja-pa-julebesok",
