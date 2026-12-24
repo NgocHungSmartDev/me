@@ -1,6 +1,6 @@
 {
   "monitoringStartedAt": "2026-09-28T00:17:35.319Z",
-  "updatedAt": "2026-12-24T00:54:32.930Z",
+  "updatedAt": "2026-12-24T07:04:50.496Z",
   "sources": {
     "kongehuset": {
       "name": "Kongehuset",
@@ -57,9 +57,9 @@
       "language": "no",
       "monitoringStartedAt": "2026-10-01T16:30:06.936Z",
       "status": {
-        "state": "error",
-        "message": "The Norwegian Royal House Atom feed returned no entries",
-        "changedAt": "2026-12-23T20:41:55.378Z"
+        "state": "ok",
+        "message": "",
+        "changedAt": "2026-12-24T07:04:50.496Z"
       }
     }
   },
@@ -532,34 +532,14 @@
       "titleVi": "Các cuộc tấn công của Nga nhằm vào trụ sở Hội Chữ thập đỏ ở Kyiv"
     },
     {
-      "id": "https://nyheder.tv2.dk/samfund/2026-12-23-nu-er-den-paa-knap-90-trillliarder-to-unge-danskere-slaar-vild-lego-rekord-to-gange",
-      "source": "tv2",
-      "title": "Nu er den på knap 90 trillliarder: To unge danskere slår vild Lego-rekord to gange",
-      "url": "https://nyheder.tv2.dk/samfund/2026-12-23-nu-er-den-paa-knap-90-trillliarder-to-unge-danskere-slaar-vild-lego-rekord-to-gange",
-      "date": "23/12/2026",
-      "type": "Samfund",
-      "firstSeenAt": "2026-12-24T00:54:32.930Z",
-      "titleVi": "Hiện tại, con số này là gần 90 nghìn tỷ: Hai thanh niên Đan Mạch hai lần phá vỡ kỷ lục Lego đáng kinh ngạc"
-    },
-    {
       "id": "https://nyheder.tv2.dk/live/kort-nyt",
       "source": "tv2",
-      "title": "Rio de Janeiro udløser højeste hedevarsel nogensinde",
+      "title": "Amerikansk ubemandet fartøj ramt i Hormuzstrædet, siger revolutionsgarde",
       "url": "https://nyheder.tv2.dk/live/kort-nyt",
       "date": "—",
       "type": "Live",
       "firstSeenAt": "2026-09-28T00:30:42.330Z",
-      "titleVi": "Rio de Janeiro ban hành cảnh báo nắng nóng cao nhất từ trước đến nay"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/live/udland/2025-03-17-verden-i-forandring",
-      "source": "tv2",
-      "title": "Amerikansk dommer blokerer Trumps forsøg på at udvise somaliere",
-      "url": "https://nyheder.tv2.dk/live/udland/2025-03-17-verden-i-forandring",
-      "date": "17/03/2025",
-      "type": "Live",
-      "firstSeenAt": "2026-12-23T15:04:01.613Z",
-      "titleVi": "Thẩm phán Mỹ chặn nỗ lực trục xuất người Somalia của ông Trump"
+      "titleVi": "Vệ binh Cách mạng cho biết tàu không người lái của Mỹ đã tấn công eo biển Hormuz"
     },
     {
       "id": "https://nyheder.tv2.dk/live/udland/2026-12-23-finland-aabner-ild-mod-formodet-drone",
@@ -570,6 +550,76 @@
       "type": "Live",
       "firstSeenAt": "2026-12-23T15:04:01.613Z",
       "titleVi": "Phần Lan nổ súng vào một vật thể được cho là máy bay không người lái"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/samfund/2026-12-24-aktivist-bryder-regler-igen-og-igen-tror-ikke-paa-dyrlaeger",
+      "source": "tv2",
+      "title": "Aktivist bryder regler igen og igen – tror ikke på dyrlæger",
+      "url": "https://nyheder.tv2.dk/samfund/2026-12-24-aktivist-bryder-regler-igen-og-igen-tror-ikke-paa-dyrlaeger",
+      "date": "24/12/2026",
+      "type": "Samfund",
+      "firstSeenAt": "2026-12-24T07:04:50.496Z",
+      "titleVi": "Nhà hoạt động phá vỡ các quy tắc hết lần này đến lần khác - không tin vào bác sĩ thú y"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/samfund/2026-12-24-dyrlaege-advarer-mod-fodringer-rigeligt-med-foede",
+      "source": "tv2",
+      "title": "Dyrlæge advarer mod fodringer: - Rigeligt med føde",
+      "url": "https://nyheder.tv2.dk/samfund/2026-12-24-dyrlaege-advarer-mod-fodringer-rigeligt-med-foede",
+      "date": "24/12/2026",
+      "type": "Samfund",
+      "firstSeenAt": "2026-12-24T07:04:50.496Z",
+      "titleVi": "Bác sĩ thú y cảnh báo không nên cho ăn: - Thức ăn nhiều"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/samfund/2026-12-16-julemenuen-varierer-fra-egn-til-egn-tv-2-har-kortlagt-forskellene-og-lighederne",
+      "source": "tv2",
+      "title": "Julemenuen varierer fra egn til egn – TV 2 har kortlagt forskellene og lighederne",
+      "url": "https://nyheder.tv2.dk/samfund/2026-12-16-julemenuen-varierer-fra-egn-til-egn-tv-2-har-kortlagt-forskellene-og-lighederne",
+      "date": "16/12/2026",
+      "type": "Samfund",
+      "firstSeenAt": "2026-12-24T07:04:50.496Z",
+      "titleVi": "Thực đơn Giáng sinh thay đổi theo từng vùng - TV 2 đã vạch ra những điểm giống và khác nhau"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/samfund/2026-12-24-mor-jagter-samlekort-helt-op-til-jul-det-oedelaegger-julen",
+      "source": "tv2",
+      "title": "Mor jagter samlekort helt op til jul: - Det ødelægger julen",
+      "url": "https://nyheder.tv2.dk/samfund/2026-12-24-mor-jagter-samlekort-helt-op-til-jul-det-oedelaegger-julen",
+      "date": "24/12/2026",
+      "type": "Samfund",
+      "firstSeenAt": "2026-12-24T07:04:50.496Z",
+      "titleVi": "Mẹ đuổi đánh bài ngay tận Giáng sinh: - Làm hỏng lễ Giáng sinh"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/live/tech/2026-09-09-seneste-nyt-om-ai",
+      "source": "tv2",
+      "title": "Anthropics egne AI-modeller er \"i stand til at sabotere virksomhedens interne kontrol\", viser rapport",
+      "url": "https://nyheder.tv2.dk/live/tech/2026-09-09-seneste-nyt-om-ai",
+      "date": "09/09/2026",
+      "type": "Live",
+      "firstSeenAt": "2026-12-23T07:18:33.167Z",
+      "titleVi": "Báo cáo cho thấy các mô hình AI của chính Anthropic “có khả năng phá hoại hệ thống kiểm soát nội bộ của công ty”"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/samfund/2026-12-23-nu-er-den-paa-knap-90-trillliarder-to-unge-danskere-slaar-vild-lego-rekord-to-gange",
+      "source": "tv2",
+      "title": "Nu er den på knap 90 trillliarder: To unge danskere slår vild Lego-rekord to gange",
+      "url": "https://nyheder.tv2.dk/samfund/2026-12-23-nu-er-den-paa-knap-90-trillliarder-to-unge-danskere-slaar-vild-lego-rekord-to-gange",
+      "date": "23/12/2026",
+      "type": "Samfund",
+      "firstSeenAt": "2026-12-24T00:54:32.930Z",
+      "titleVi": "Hiện tại, con số này là gần 90 nghìn tỷ: Hai thanh niên Đan Mạch hai lần phá vỡ kỷ lục Lego đáng kinh ngạc"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/live/udland/2025-03-17-verden-i-forandring",
+      "source": "tv2",
+      "title": "Amerikansk dommer blokerer Trumps forsøg på at udvise somaliere",
+      "url": "https://nyheder.tv2.dk/live/udland/2025-03-17-verden-i-forandring",
+      "date": "17/03/2025",
+      "type": "Live",
+      "firstSeenAt": "2026-12-23T15:04:01.613Z",
+      "titleVi": "Thẩm phán Mỹ chặn nỗ lực trục xuất người Somalia của ông Trump"
     },
     {
       "id": "https://nyheder.tv2.dk/live/udland/2026-12-23-clint-eastwood-er-doed",
@@ -660,16 +710,6 @@
       "type": "Live",
       "firstSeenAt": "2026-12-20T10:43:32.955Z",
       "titleVi": "Cư dân viện dưỡng lão không được phép đón khách vào đêm Giáng sinh sau khi xảy ra ổ dịch"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/live/tech/2026-09-09-seneste-nyt-om-ai",
-      "source": "tv2",
-      "title": "Anthropics egne AI-modeller er \"i stand til at sabotere virksomhedens interne kontrol\", viser rapport",
-      "url": "https://nyheder.tv2.dk/live/tech/2026-09-09-seneste-nyt-om-ai",
-      "date": "09/09/2026",
-      "type": "Live",
-      "firstSeenAt": "2026-12-23T07:18:33.167Z",
-      "titleVi": "Báo cáo cho thấy các mô hình AI của chính Anthropic “có khả năng phá hoại hệ thống kiểm soát nội bộ của công ty”"
     },
     {
       "id": "https://nyheder.tv2.dk/2026-12-23-de-tyrkise-taxaer-har-indtaget-koebenhavn-og-truer-nu-andre-paa-livet",
@@ -770,46 +810,6 @@
       "type": "Samfund",
       "firstSeenAt": "2026-12-22T20:58:36.166Z",
       "titleVi": "107 cột đèn đường mục nát ở Dragør sẽ bị dỡ bỏ"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/udland/2026-12-22-flere-end-50-tiltalt-efter-beirut-eksplosion-tidligere-premierminister-er-blandt",
-      "source": "tv2",
-      "title": "Flere end 50 tiltalt efter Beirut-eksplosion – tidligere premierminister er blandt",
-      "url": "https://nyheder.tv2.dk/udland/2026-12-22-flere-end-50-tiltalt-efter-beirut-eksplosion-tidligere-premierminister-er-blandt",
-      "date": "22/12/2026",
-      "type": "Udland",
-      "firstSeenAt": "2026-12-22T20:58:36.166Z",
-      "titleVi": "Hơn 50 người bị buộc tội sau vụ nổ ở Beirut – trong đó có cựu Thủ tướng"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/udland/2026-12-22-trump-afsloerer-planer-med-koeb-af-roede-kors-hovedkvarter",
-      "source": "tv2",
-      "title": "Trump afslører planer med køb af Røde Kors' hovedkvarter",
-      "url": "https://nyheder.tv2.dk/udland/2026-12-22-trump-afsloerer-planer-med-koeb-af-roede-kors-hovedkvarter",
-      "date": "22/12/2026",
-      "type": "Udland",
-      "firstSeenAt": "2026-12-22T20:58:36.166Z",
-      "titleVi": "Trump tiết lộ kế hoạch mua trụ sở Hội Chữ thập đỏ"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/samfund/2026-12-22-eksplosion-i-serbien-kan-faa-konsekvenser-for-hele-europa",
-      "source": "tv2",
-      "title": "Eksplosion i Serbien kan få konsekvenser for hele Europa",
-      "url": "https://nyheder.tv2.dk/samfund/2026-12-22-eksplosion-i-serbien-kan-faa-konsekvenser-for-hele-europa",
-      "date": "22/12/2026",
-      "type": "Samfund",
-      "firstSeenAt": "2026-12-22T20:58:36.166Z",
-      "titleVi": "Vụ nổ ở Serbia có thể gây hậu quả cho toàn châu Âu"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/business/2026-12-15-her-er-bilanmeldernes-dom-over-de-20-stoerste-bilmaerker",
-      "source": "tv2",
-      "title": "Her er bilanmeldernes dom over de 20 største bilmærker",
-      "url": "https://nyheder.tv2.dk/business/2026-12-15-her-er-bilanmeldernes-dom-over-de-20-stoerste-bilmaerker",
-      "date": "15/12/2026",
-      "type": "Business",
-      "firstSeenAt": "2026-12-23T07:18:33.167Z",
-      "titleVi": "Dưới đây là nhận định của giới phê bình ô tô về 20 thương hiệu ô tô lớn nhất"
     },
     {
       "id": "https://www.kungahuset.se/arkiv/nyheter/2026-12-23-h.m.-drottningen-fyller-83-ar",
@@ -1175,6 +1175,28 @@
       "titleVi": "Được mời tham dự bữa tiệc Giáng sinh riêng tư của Hoàng gia - Danh sách đóng gói bí mật được tiết lộ"
     },
     {
+      "id": "https://www.svenskdam.se/noje/malin-berghagens-besked-om-arvet-efter-lill-babs-gatt-atta-ar-kamp/11775128",
+      "source": "svenskdam",
+      "title": "Malin besked om arvet efter Lill-Babs – efter åtta år: \"Kamp\"",
+      "url": "https://www.svenskdam.se/noje/malin-berghagens-besked-om-arvet-efter-lill-babs-gatt-atta-ar-kamp/11775128",
+      "date": "24/12/2026",
+      "publishedAt": "2026-12-24T08:00:00+01:00",
+      "type": "Nöje",
+      "firstSeenAt": "2026-12-24T07:04:50.496Z",
+      "titleVi": "Thông báo của Malin về di sản của Lill-Babs - sau 8 năm: \"Chiến đấu\""
+    },
+    {
+      "id": "https://www.svenskdam.se/kungligt/svensk-dam-listar-kungafamiljens-hemliga-semesterparadis/11706672",
+      "source": "svenskdam",
+      "title": "Svensk Dam listar: Kungafamiljens hemliga semesterparadis",
+      "url": "https://www.svenskdam.se/kungligt/svensk-dam-listar-kungafamiljens-hemliga-semesterparadis/11706672",
+      "date": "24/12/2026",
+      "publishedAt": "2026-12-24T07:00:00+01:00",
+      "type": "Kungligt",
+      "firstSeenAt": "2026-12-24T07:04:50.496Z",
+      "titleVi": "Danh sách Dam Thụy Điển: Thiên đường nghỉ dưỡng bí mật của gia đình hoàng gia"
+    },
+    {
       "id": "https://www.svenskdam.se/noje/avslojar-edward-bloms-galna-julmatslista-overraskande-valet/11778485",
       "source": "svenskdam",
       "title": "Avslöjar: Edward Bloms galna julmatslista – överraskande valet",
@@ -1351,6 +1373,39 @@
       "titleVi": "Johan Rabaeus rút khỏi chương trình đêm Giáng sinh – giữa lúc hỗn loạn"
     },
     {
+      "id": "https://www.svenskdam.se/noje/per-skoglund-slutar-pa-tv4-efter-alla-ar-pa-kanalen/11776262",
+      "source": "svenskdam",
+      "title": "Per Skoglund slutar på TV4 – efter alla år på kanalen",
+      "url": "https://www.svenskdam.se/noje/per-skoglund-slutar-pa-tv4-efter-alla-ar-pa-kanalen/11776262",
+      "date": "22/12/2026",
+      "publishedAt": "2026-12-22T14:15:03+01:00",
+      "type": "Nöje",
+      "firstSeenAt": "2026-12-22T15:18:57.201Z",
+      "titleVi": "Per Skoglund rời TV4 – sau nhiều năm làm việc tại kênh truyền hình này"
+    },
+    {
+      "id": "https://www.svenskdam.se/kungligt/prinsessan-sofias-lycka-med-carl-philip-glada-overraskningen-fore-jul/11774993",
+      "source": "svenskdam",
+      "title": "Prinsessan Sofias nyhet med Carl Philip – glada överraskningen före jul",
+      "url": "https://www.svenskdam.se/kungligt/prinsessan-sofias-lycka-med-carl-philip-glada-overraskningen-fore-jul/11774993",
+      "date": "22/12/2026",
+      "publishedAt": "2026-12-22T16:00:00+01:00",
+      "type": "Kungligt",
+      "firstSeenAt": "2026-12-24T07:04:50.496Z",
+      "titleVi": "Tin vui của Công chúa Sofia với Carl Philip - niềm vui bất ngờ trước Giáng sinh"
+    },
+    {
+      "id": "https://www.svenskdam.se/noje/leif-gw-perssons-besked-i-sandning-ror-tv4-tittarna-till-tarar/11772130",
+      "source": "svenskdam",
+      "title": "Leif GW Perssons besked i TV4:s direktsändning rör tittarna till tårar",
+      "url": "https://www.svenskdam.se/noje/leif-gw-perssons-besked-i-sandning-ror-tv4-tittarna-till-tarar/11772130",
+      "date": "21/12/2026",
+      "publishedAt": "2026-12-21T17:00:00+01:00",
+      "type": "Nöje",
+      "firstSeenAt": "2026-12-21T18:39:56.450Z",
+      "titleVi": "Thông báo của Leif GW Persson trong chương trình phát sóng trực tiếp của kênh TV4 khiến khán giả rơi nước mắt"
+    },
+    {
       "id": "https://www.svenskdam.se/kungligt/kung-charles-ovantade-julklapp-till-skandalprinsen-mitt-i-krisen/11773777",
       "source": "svenskdam",
       "title": "Kung Charles oväntade julklapp till skandalprinsen – mitt i krisen",
@@ -1373,50 +1428,6 @@
       "titleVi": "Carola Häggkvist buộc phải phẫu thuật – lời của con trai Amadeus: \"Sẽ rất khó khăn\""
     },
     {
-      "id": "https://www.svenskdam.se/noje/per-skoglund-slutar-pa-tv4-efter-alla-ar-pa-kanalen/11776262",
-      "source": "svenskdam",
-      "title": "Per Skoglund slutar på TV4 – efter alla år på kanalen",
-      "url": "https://www.svenskdam.se/noje/per-skoglund-slutar-pa-tv4-efter-alla-ar-pa-kanalen/11776262",
-      "date": "22/12/2026",
-      "publishedAt": "2026-12-22T14:15:03+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-22T15:18:57.201Z",
-      "titleVi": "Per Skoglund rời TV4 – sau nhiều năm làm việc tại kênh truyền hình này"
-    },
-    {
-      "id": "https://www.svenskdam.se/noje/anja-parsons-barnlycka-med-filippa-radin-antligen/11773154",
-      "source": "svenskdam",
-      "title": "Anja Pärsons barnlycka med Filippa Rådin: \"Äntligen\"",
-      "url": "https://www.svenskdam.se/noje/anja-parsons-barnlycka-med-filippa-radin-antligen/11773154",
-      "date": "22/12/2026",
-      "publishedAt": "2026-12-22T07:00:00+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-22T07:33:24.759Z",
-      "titleVi": "Hạnh phúc thời thơ ấu của Anja Pärson với Filippa Rådin: \"Cuối cùng\""
-    },
-    {
-      "id": "https://www.svenskdam.se/noje/har-lamnar-soraya-nyhetsmorgon-mitt-i-sandningen/11772017",
-      "source": "svenskdam",
-      "title": "Här lämnar Soraya Nyhetsmorgon – mitt i sändningen",
-      "url": "https://www.svenskdam.se/noje/har-lamnar-soraya-nyhetsmorgon-mitt-i-sandningen/11772017",
-      "date": "21/12/2026",
-      "publishedAt": "2026-12-21T11:04:36+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-21T18:39:56.450Z",
-      "titleVi": "Tại đây, Soraya rời khỏi chương trình Nyhetsmorgon – ngay giữa buổi phát sóng"
-    },
-    {
-      "id": "https://www.svenskdam.se/noje/leif-gw-perssons-besked-i-sandning-ror-tv4-tittarna-till-tarar/11772130",
-      "source": "svenskdam",
-      "title": "Leif GW Perssons besked i TV4:s direktsändning rör tittarna till tårar",
-      "url": "https://www.svenskdam.se/noje/leif-gw-perssons-besked-i-sandning-ror-tv4-tittarna-till-tarar/11772130",
-      "date": "21/12/2026",
-      "publishedAt": "2026-12-21T17:00:00+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-21T18:39:56.450Z",
-      "titleVi": "Thông báo của Leif GW Persson trong chương trình phát sóng trực tiếp của kênh TV4 khiến khán giả rơi nước mắt"
-    },
-    {
       "id": "https://www.svenskdam.se/kungligt/prins-carl-philip-klar-for-nya-bekraftar-sjalv-ska-bli-spannande/11777156",
       "source": "svenskdam",
       "title": "Prins Carl Philip klar för nya – bekräftar själv: \"Ska bli spännande \"",
@@ -1437,28 +1448,6 @@
       "type": "Kungligt",
       "firstSeenAt": "2026-12-22T20:58:36.166Z",
       "titleVi": "Thông báo mới của Hoàng gia về lễ kỷ niệm sinh nhật lần thứ 50 của Công chúa Victoria: \"Đặc biệt hơn một chút\""
-    },
-    {
-      "id": "https://www.svenskdam.se/noje/pernilla-wahlgrens-ilska-efter-tidningens-miss/11775352",
-      "source": "svenskdam",
-      "title": "Pernilla Wahlgrens ilska – efter tidningens miss",
-      "url": "https://www.svenskdam.se/noje/pernilla-wahlgrens-ilska-efter-tidningens-miss/11775352",
-      "date": "22/12/2026",
-      "publishedAt": "2026-12-22T19:00:00+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-22T20:58:36.166Z",
-      "titleVi": "Sự tức giận của Pernilla Wahlgren – sau sai sót của tờ báo"
-    },
-    {
-      "id": "https://www.svenskdam.se/kungligt/johan-t-lindwall-sa-blir-nasta-ar-for-kungafamiljen/11776961",
-      "source": "svenskdam",
-      "title": "Johan T Lindwall om kungliga superåret 2027: ”Bring it on”",
-      "url": "https://www.svenskdam.se/kungligt/johan-t-lindwall-sa-blir-nasta-ar-for-kungafamiljen/11776961",
-      "date": "22/12/2026",
-      "publishedAt": "2026-12-22T18:36:48+01:00",
-      "type": "Kungligt",
-      "firstSeenAt": "2026-12-22T20:58:36.166Z",
-      "titleVi": "Johan T Lindwall nói về năm siêu hoàng gia 2027: \"Hãy đến nào\""
     },
     {
       "id": "https://www.kongehuset.no/nyheter/dronning-sonja-pa-julebesok",
