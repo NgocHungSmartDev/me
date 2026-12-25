@@ -1,6 +1,6 @@
 {
   "monitoringStartedAt": "2026-09-28T00:17:35.319Z",
-  "updatedAt": "2026-12-25T00:36:52.161Z",
+  "updatedAt": "2026-12-25T07:00:17.445Z",
   "sources": {
     "kongehuset": {
       "name": "Kongehuset",
@@ -522,6 +522,46 @@
       "titleVi": "Buổi tiếp kiến công khai vào ngày 23 tháng 11 năm 2026"
     },
     {
+      "id": "https://nyheder.tv2.dk/live/2024-09-08-seneste-nyt-om-krigen-i-ukraine-70b1d6cc-0720-404e-9878-45546e1999e7",
+      "source": "tv2",
+      "title": "Ukrainsk leder melder om hundredvis af angreb under julefred",
+      "url": "https://nyheder.tv2.dk/live/2024-09-08-seneste-nyt-om-krigen-i-ukraine-70b1d6cc-0720-404e-9878-45546e1999e7",
+      "date": "08/09/2024",
+      "type": "Live",
+      "firstSeenAt": "2026-09-28T00:30:42.330Z",
+      "titleVi": "Lãnh đạo Ukraine báo cáo hàng trăm vụ tấn công trong thời gian ngừng bắn dịp Giáng sinh"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/live/udland/2026-12-25-trump-overvejer-militaeraktion-i-cuba",
+      "source": "tv2",
+      "title": "Trump overvejer militæraktion i Cuba",
+      "url": "https://nyheder.tv2.dk/live/udland/2026-12-25-trump-overvejer-militaeraktion-i-cuba",
+      "date": "25/12/2026",
+      "type": "Live",
+      "firstSeenAt": "2026-12-25T07:00:17.445Z",
+      "titleVi": "Ông Trump đang cân nhắc hành động quân sự ở Cuba"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/live/kort-nyt",
+      "source": "tv2",
+      "title": "Restaurant indfører aldersgrænse for børnefamilier",
+      "url": "https://nyheder.tv2.dk/live/kort-nyt",
+      "date": "—",
+      "type": "Live",
+      "firstSeenAt": "2026-09-28T00:30:42.330Z",
+      "titleVi": "Nhà hàng áp dụng quy định về độ tuổi đối với các gia đình có con nhỏ"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/udland/2026-12-25-trump-med-kryptisk-melding-om-militaeraktion-i-cuba",
+      "source": "tv2",
+      "title": "Trump med kryptisk melding om militæraktion i Cuba",
+      "url": "https://nyheder.tv2.dk/udland/2026-12-25-trump-med-kryptisk-melding-om-militaeraktion-i-cuba",
+      "date": "25/12/2026",
+      "type": "Udland",
+      "firstSeenAt": "2026-12-25T07:00:17.445Z",
+      "titleVi": "Ông Trump đưa ra thông điệp khó hiểu về hành động quân sự ở Cuba"
+    },
+    {
       "id": "https://nyheder.tv2.dk/live/2025-01-06-kampen-om-groenlands-fremtid",
       "source": "tv2",
       "title": "Grønlands ledere havde plan klar i tilfælde af amerikansk bortførelse",
@@ -540,16 +580,6 @@
       "type": "Live",
       "firstSeenAt": "2026-12-23T15:04:01.613Z",
       "titleVi": "Bà Rosenkrantz-Theil giải thích lý do từ chức: - Tôi đơn giản là không muốn làm nữa"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/live/kort-nyt",
-      "source": "tv2",
-      "title": "- Vi må se, hvad der sker, siger Trump om Cuba",
-      "url": "https://nyheder.tv2.dk/live/kort-nyt",
-      "date": "—",
-      "type": "Live",
-      "firstSeenAt": "2026-09-28T00:30:42.330Z",
-      "titleVi": "- Chúng ta phải xem điều gì sẽ xảy ra, ông Trump nói về Cuba"
     },
     {
       "id": "https://nyheder.tv2.dk/live/udland/2026-01-08-krig-i-mellemoesten",
@@ -610,16 +640,6 @@
       "type": "Samfund",
       "firstSeenAt": "2026-12-24T20:28:38.422Z",
       "titleVi": "Mặt trăng trông to hơn vào đêm nay – lần đầu tiên kể từ năm 1787 vào đêm Giáng sinh"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/live/2024-09-08-seneste-nyt-om-krigen-i-ukraine-70b1d6cc-0720-404e-9878-45546e1999e7",
-      "source": "tv2",
-      "title": "Russiske angreb rammer Røde Kors' hovedkontor i Kyiv",
-      "url": "https://nyheder.tv2.dk/live/2024-09-08-seneste-nyt-om-krigen-i-ukraine-70b1d6cc-0720-404e-9878-45546e1999e7",
-      "date": "08/09/2024",
-      "type": "Live",
-      "firstSeenAt": "2026-09-28T00:30:42.330Z",
-      "titleVi": "Các cuộc tấn công của Nga nhằm vào trụ sở Hội Chữ thập đỏ ở Kyiv"
     },
     {
       "id": "https://nyheder.tv2.dk/samfund/2026-12-24-dronning-margrethe-er-taget-med-familien-til-gudstjeneste-se-billederne",
@@ -790,26 +810,6 @@
       "type": "Business",
       "firstSeenAt": "2026-12-23T20:41:55.378Z",
       "titleVi": "Nhà kinh tế học kinh ngạc trước sự giàu có của Đan Mạch: - Thật là điên rồ"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/tech/2026-12-22-ny-ai-model-kan-aflure-din-pinkode-og-mundaflaese-dine-samtaler",
-      "source": "tv2",
-      "title": "Ny AI-model kan aflure din pinkode og mundaflæse dine samtaler",
-      "url": "https://nyheder.tv2.dk/tech/2026-12-22-ny-ai-model-kan-aflure-din-pinkode-og-mundaflaese-dine-samtaler",
-      "date": "22/12/2026",
-      "type": "Tech",
-      "firstSeenAt": "2026-12-23T20:41:55.378Z",
-      "titleVi": "Mô hình trí tuệ nhân tạo mới có thể đánh cắp mã PIN của bạn và đọc được lời nói trong các cuộc trò chuyện của bạn"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/live/udland/2026-10-02-landsdaekkende-protester-i-frankrig",
-      "source": "tv2",
-      "title": "Frankrig rykker præsidentvalg for at undgå demonstrationer",
-      "url": "https://nyheder.tv2.dk/live/udland/2026-10-02-landsdaekkende-protester-i-frankrig",
-      "date": "02/10/2026",
-      "type": "Live",
-      "firstSeenAt": "2026-12-23T20:41:55.378Z",
-      "titleVi": "Pháp dời ngày bầu cử tổng thống để tránh các cuộc biểu tình"
     },
     {
       "id": "https://www.kungahuset.se/arkiv/nyheter/2026-12-24-kronprinsessan-laste-julevangeliet-i-svt",
@@ -1175,6 +1175,17 @@
       "titleVi": "Được mời tham dự bữa tiệc Giáng sinh riêng tư của Hoàng gia - Danh sách đóng gói bí mật được tiết lộ"
     },
     {
+      "id": "https://www.svenskdam.se/noje/alskade-profilen-har-sagt-upp-sig-fran-tv4-efter-11-ar-far-stod-av-kollegan/11774833",
+      "source": "svenskdam",
+      "title": "Älskade profilen har sagt upp sig från TV4 – får stöd av kollegan",
+      "url": "https://www.svenskdam.se/noje/alskade-profilen-har-sagt-upp-sig-fran-tv4-efter-11-ar-far-stod-av-kollegan/11774833",
+      "date": "25/12/2026",
+      "publishedAt": "2026-12-25T07:00:00+01:00",
+      "type": "Nöje",
+      "firstSeenAt": "2026-12-25T07:00:17.445Z",
+      "titleVi": "Nhân vật được yêu mến đã từ chức khỏi kênh TV4 – được đồng nghiệp ủng hộ"
+    },
+    {
       "id": "https://www.svenskdam.se/noje/svt-kollegans-krav-pa-go-kvall-stjarnan-bad-om-ursakt-manga-ganger/11773197",
       "source": "svenskdam",
       "title": "SVT-kollegans krav på Go 'kväll-stjärnan: ”Bad om ursäkt många gånger”",
@@ -1362,17 +1373,6 @@
       "titleVi": "Sự cố trong chương trình Bingolotto – Daniel Norberg buộc phải giải thích"
     },
     {
-      "id": "https://www.svenskdam.se/kungligt/prins-alexanders-rorande-mote-med-farfar-kungen-har-fangas-det-pa-video/11773920",
-      "source": "svenskdam",
-      "title": "Prins Alexanders rörande möte med farfar kungen – här fångas det på video!",
-      "url": "https://www.svenskdam.se/kungligt/prins-alexanders-rorande-mote-med-farfar-kungen-har-fangas-det-pa-video/11773920",
-      "date": "23/12/2026",
-      "publishedAt": "2026-12-23T20:00:00+01:00",
-      "type": "Kungligt",
-      "firstSeenAt": "2026-12-23T20:41:55.378Z",
-      "titleVi": "Cuộc gặp gỡ cảm động của Hoàng tử Alexander với ông nội là nhà vua – được ghi lại trong video này!"
-    },
-    {
       "id": "https://www.svenskdam.se/kungligt/hovets-besked-mette-marit-deltar-under-arliga-julgudstjansten-efter-franvaron/11778035",
       "source": "svenskdam",
       "title": "Hovets tvärvändning om Mette-Marit – efter frånvaron",
@@ -1384,37 +1384,26 @@
       "titleVi": "Sự thay đổi đột ngột của Hoàng gia Na Uy về Mette-Marit – sau thời gian vắng mặt"
     },
     {
-      "id": "https://www.svenskdam.se/noje/per-skoglund-slutar-pa-tv4-efter-alla-ar-pa-kanalen/11776262",
+      "id": "https://www.svenskdam.se/kungligt/hovets-nya-bild-pa-drottning-silvia-pa-83-arsdagen/11777502",
       "source": "svenskdam",
-      "title": "Per Skoglund slutar på TV4 – efter alla år på kanalen",
-      "url": "https://www.svenskdam.se/noje/per-skoglund-slutar-pa-tv4-efter-alla-ar-pa-kanalen/11776262",
-      "date": "22/12/2026",
-      "publishedAt": "2026-12-22T14:15:03+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-22T15:18:57.201Z",
-      "titleVi": "Per Skoglund rời TV4 – sau nhiều năm làm việc tại kênh truyền hình này"
-    },
-    {
-      "id": "https://www.svenskdam.se/kungligt/prinsessan-sofias-lycka-med-carl-philip-glada-overraskningen-fore-jul/11774993",
-      "source": "svenskdam",
-      "title": "Prinsessan Sofias nyhet med Carl Philip – glada överraskningen före jul",
-      "url": "https://www.svenskdam.se/kungligt/prinsessan-sofias-lycka-med-carl-philip-glada-overraskningen-fore-jul/11774993",
-      "date": "22/12/2026",
-      "publishedAt": "2026-12-22T16:00:00+01:00",
+      "title": "Hovets nya bild på drottning Silvia – på 83-årsdagen!",
+      "url": "https://www.svenskdam.se/kungligt/hovets-nya-bild-pa-drottning-silvia-pa-83-arsdagen/11777502",
+      "date": "23/12/2026",
+      "publishedAt": "2026-12-23T09:12:34+01:00",
       "type": "Kungligt",
-      "firstSeenAt": "2026-12-24T07:04:50.496Z",
-      "titleVi": "Tin vui của Công chúa Sofia với Carl Philip - niềm vui bất ngờ trước Giáng sinh"
+      "firstSeenAt": "2026-12-25T07:00:17.445Z",
+      "titleVi": "Bức ảnh mới của Hoàng hậu Silvia do Hoàng gia công bố – nhân dịp sinh nhật lần thứ 83!"
     },
     {
-      "id": "https://www.svenskdam.se/noje/leif-gw-perssons-besked-i-sandning-ror-tv4-tittarna-till-tarar/11772130",
+      "id": "https://www.svenskdam.se/kungligt/prins-alexanders-rorande-mote-med-farfar-kungen-har-fangas-det-pa-video/11773920",
       "source": "svenskdam",
-      "title": "Leif GW Perssons besked i TV4:s direktsändning rör tittarna till tårar",
-      "url": "https://www.svenskdam.se/noje/leif-gw-perssons-besked-i-sandning-ror-tv4-tittarna-till-tarar/11772130",
-      "date": "21/12/2026",
-      "publishedAt": "2026-12-21T17:00:00+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-21T18:39:56.450Z",
-      "titleVi": "Thông báo của Leif GW Persson trong chương trình phát sóng trực tiếp của kênh TV4 khiến khán giả rơi nước mắt"
+      "title": "Prins Alexanders rörande möte med farfar kungen – här fångas det på video!",
+      "url": "https://www.svenskdam.se/kungligt/prins-alexanders-rorande-mote-med-farfar-kungen-har-fangas-det-pa-video/11773920",
+      "date": "23/12/2026",
+      "publishedAt": "2026-12-23T20:00:00+01:00",
+      "type": "Kungligt",
+      "firstSeenAt": "2026-12-23T20:41:55.378Z",
+      "titleVi": "Cuộc gặp gỡ cảm động của Hoàng tử Alexander với ông nội là nhà vua – được ghi lại trong video này!"
     },
     {
       "id": "https://www.svenskdam.se/noje/lotta-engberg-nara-att-fria-till-mikael-sandstrom-kopa-en-forlovningsring/11778041",
@@ -1448,17 +1437,6 @@
       "type": "Nöje",
       "firstSeenAt": "2026-12-23T20:41:55.378Z",
       "titleVi": "Sự hỗn loạn với Bingolotto – chỉ còn vài giờ nữa là đến giờ phát sóng"
-    },
-    {
-      "id": "https://www.svenskdam.se/noje/asa-ingrosso-avslojar-ovantade-relationen-till-emilio-idag-vill-inte-leva-ensam/11776974",
-      "source": "svenskdam",
-      "title": "Åsa Ingrosso avslöjar oväntade relationen till Emilio idag: \"Vill inte leva ensam\"",
-      "url": "https://www.svenskdam.se/noje/asa-ingrosso-avslojar-ovantade-relationen-till-emilio-idag-vill-inte-leva-ensam/11776974",
-      "date": "23/12/2026",
-      "publishedAt": "2026-12-23T15:00:00+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-23T15:04:01.613Z",
-      "titleVi": "Hôm nay, Åsa Ingrosso tiết lộ mối quan hệ bất ngờ với Emilio: \"Tôi không muốn sống một mình\""
     },
     {
       "id": "https://www.kongehuset.no/nyheter/dronning-sonja-pa-julebesok",
