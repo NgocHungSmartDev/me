@@ -1,6 +1,6 @@
 {
   "monitoringStartedAt": "2026-09-28T00:17:35.319Z",
-  "updatedAt": "2026-12-27T23:54:45.230Z",
+  "updatedAt": "2026-12-28T05:01:05.417Z",
   "sources": {
     "kongehuset": {
       "name": "Kongehuset",
@@ -57,9 +57,9 @@
       "language": "no",
       "monitoringStartedAt": "2026-10-01T16:30:06.936Z",
       "status": {
-        "state": "error",
-        "message": "The Norwegian Royal House Atom feed returned no entries",
-        "changedAt": "2026-12-27T08:18:42.497Z"
+        "state": "ok",
+        "message": "",
+        "changedAt": "2026-12-28T05:01:05.417Z"
       }
     }
   },
@@ -524,12 +524,12 @@
     {
       "id": "https://nyheder.tv2.dk/live/kort-nyt",
       "source": "tv2",
-      "title": "Kraftig storm truer USA og Canada",
+      "title": "Eisenkot nedsætter arbejdsgruppe mod vold",
       "url": "https://nyheder.tv2.dk/live/kort-nyt",
       "date": "—",
       "type": "Live",
       "firstSeenAt": "2026-09-28T00:30:42.330Z",
-      "titleVi": "Cơn bão mạnh đe dọa Hoa Kỳ và Canada"
+      "titleVi": "Ông Eisenkot thành lập nhóm công tác chống bạo lực"
     },
     {
       "id": "https://nyheder.tv2.dk/live/business/2025-03-12-seneste-nyt-fra-de-finansielle-markeder",
@@ -540,6 +540,36 @@
       "type": "Live",
       "firstSeenAt": "2026-12-27T23:54:45.230Z",
       "titleVi": "Ông Trump thay đổi quan điểm – sẽ không ký dự luật về vi mạch"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/samfund/2026-12-10-deres-far-braendte-ihjel-paa-plejehjem-nu-kommer-doetre-med-opraab",
+      "source": "tv2",
+      "title": "Deres far brændte ihjel på plejehjem – nu kommer døtre med opråb",
+      "url": "https://nyheder.tv2.dk/samfund/2026-12-10-deres-far-braendte-ihjel-paa-plejehjem-nu-kommer-doetre-med-opraab",
+      "date": "10/12/2026",
+      "type": "Samfund",
+      "firstSeenAt": "2026-12-28T05:01:05.417Z",
+      "titleVi": "Cha của họ bị chết cháy trong viện dưỡng lão – giờ đây các con gái lên tiếng kêu gọi"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/live/2024-09-08-seneste-nyt-om-krigen-i-ukraine-70b1d6cc-0720-404e-9878-45546e1999e7",
+      "source": "tv2",
+      "title": "Rusland har krænket norsk luftrum to gange i år",
+      "url": "https://nyheder.tv2.dk/live/2024-09-08-seneste-nyt-om-krigen-i-ukraine-70b1d6cc-0720-404e-9878-45546e1999e7",
+      "date": "08/09/2024",
+      "type": "Live",
+      "firstSeenAt": "2026-09-28T00:30:42.330Z",
+      "titleVi": "Nga đã xâm phạm không phận Na Uy hai lần trong năm nay"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/live/udland/2026-12-25-trump-overvejer-militaeraktion-i-cuba",
+      "source": "tv2",
+      "title": "Demokrater og republikanere advarer mod angreb på Cuba",
+      "url": "https://nyheder.tv2.dk/live/udland/2026-12-25-trump-overvejer-militaeraktion-i-cuba",
+      "date": "25/12/2026",
+      "type": "Live",
+      "firstSeenAt": "2026-12-25T07:00:17.445Z",
+      "titleVi": "Đảng Dân chủ và Đảng Cộng hòa cảnh báo về các cuộc tấn công nhằm vào Cuba"
     },
     {
       "id": "https://nyheder.tv2.dk/samfund/2026-12-27-politiinspektoer-chokeret-over-videoer-med-kanonslag",
@@ -560,16 +590,6 @@
       "type": "Udland",
       "firstSeenAt": "2026-12-27T23:54:45.230Z",
       "titleVi": "Ai đã thắng cược? Elon Musk tranh cãi với blogger công nghệ lớn nhất thế giới"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/live/udland/2026-12-25-trump-overvejer-militaeraktion-i-cuba",
-      "source": "tv2",
-      "title": "Caribiske lande tilbyder at mægle mellem USA og Cuba",
-      "url": "https://nyheder.tv2.dk/live/udland/2026-12-25-trump-overvejer-militaeraktion-i-cuba",
-      "date": "25/12/2026",
-      "type": "Live",
-      "firstSeenAt": "2026-12-25T07:00:17.445Z",
-      "titleVi": "Các nước Caribe đề nghị làm trung gian hòa giải giữa Mỹ và Cuba"
     },
     {
       "id": "https://nyheder.tv2.dk/live/tech/2026-09-09-seneste-nyt-om-ai",
@@ -630,16 +650,6 @@
       "type": "Udland",
       "firstSeenAt": "2026-12-27T20:03:17.529Z",
       "titleVi": "- Một phụ nữ Lebanon nói: Các cuộc biểu tình đã đưa chúng ta quay ngược lại 40 năm trước"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/live/2024-09-08-seneste-nyt-om-krigen-i-ukraine-70b1d6cc-0720-404e-9878-45546e1999e7",
-      "source": "tv2",
-      "title": "En person meldes dræbt i russisk droneangreb på Kyiv",
-      "url": "https://nyheder.tv2.dk/live/2024-09-08-seneste-nyt-om-krigen-i-ukraine-70b1d6cc-0720-404e-9878-45546e1999e7",
-      "date": "08/09/2024",
-      "type": "Live",
-      "firstSeenAt": "2026-09-28T00:30:42.330Z",
-      "titleVi": "Một người được cho là đã thiệt mạng trong cuộc tấn công bằng máy bay không người lái của Nga vào Kiev"
     },
     {
       "id": "https://nyheder.tv2.dk/live/samfund/2026-12-27-tog-evakueret-i-oestjylland-efter-stor-politiaktion",
@@ -800,16 +810,6 @@
       "type": "Samfund",
       "firstSeenAt": "2026-12-26T22:15:41.090Z",
       "titleVi": "Những diễn biến đáng chú ý trong các siêu thị"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/samfund/2026-12-26-ny-vild-lego-rekord",
-      "source": "tv2",
-      "title": "Ny vild Lego-rekord",
-      "url": "https://nyheder.tv2.dk/samfund/2026-12-26-ny-vild-lego-rekord",
-      "date": "26/12/2026",
-      "type": "Samfund",
-      "firstSeenAt": "2026-12-26T22:15:41.090Z",
-      "titleVi": "Kỷ lục Lego mới đầy ấn tượng"
     },
     {
       "id": "https://www.kungahuset.se/arkiv/nyheter/2026-12-25-h.m.-konungens-jultal-2026",
@@ -1371,17 +1371,6 @@
       "type": "Nöje",
       "firstSeenAt": "2026-12-25T14:46:57.587Z",
       "titleVi": "Bí mật của Anders Berglund với Victoria - nhà vua không biết gì!"
-    },
-    {
-      "id": "https://www.svenskdam.se/kungligt/silvias-tyska-tradition-pa-julafton-bjuder-hela-familjen/11778596",
-      "source": "svenskdam",
-      "title": "Silvias tyska tradition på julafton – bjuder hela familjen!",
-      "url": "https://www.svenskdam.se/kungligt/silvias-tyska-tradition-pa-julafton-bjuder-hela-familjen/11778596",
-      "date": "24/12/2026",
-      "publishedAt": "2026-12-24T16:00:00+01:00",
-      "type": "Kungligt",
-      "firstSeenAt": "2026-12-24T20:28:38.422Z",
-      "titleVi": "Phong tục Đức của Hoàng hậu Silvia vào đêm Giáng sinh – mời cả gia đình!"
     },
     {
       "id": "https://www.svenskdam.se/kungligt/bluffen-i-kungens-jultal-nu-har-det-avslojats/11778674",
