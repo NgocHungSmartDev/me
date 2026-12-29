@@ -1,6 +1,6 @@
 {
   "monitoringStartedAt": "2026-09-28T00:17:35.319Z",
-  "updatedAt": "2026-12-29T06:08:40.510Z",
+  "updatedAt": "2026-12-29T15:00:20.144Z",
   "sources": {
     "kongehuset": {
       "name": "Kongehuset",
@@ -33,9 +33,9 @@
       "language": "sv",
       "monitoringStartedAt": "2026-10-01T16:20:13.213Z",
       "status": {
-        "state": "ok",
-        "message": "",
-        "changedAt": "2026-12-27T23:54:45.230Z"
+        "state": "error",
+        "message": "fetch failed",
+        "changedAt": "2026-12-29T15:00:20.144Z"
       }
     },
     "svenskdam": {
@@ -57,20 +57,40 @@
       "language": "no",
       "monitoringStartedAt": "2026-10-01T16:30:06.936Z",
       "status": {
-        "state": "ok",
-        "message": "",
-        "changedAt": "2026-12-29T06:08:40.510Z"
+        "state": "error",
+        "message": "HTTP 401 Unauthorized",
+        "changedAt": "2026-12-29T15:00:20.144Z"
       }
     }
   },
   "translation": {
     "status": {
-      "state": "error",
-      "message": "9 tiêu đề chưa dịch được. Lỗi gần nhất: Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests",
-      "changedAt": "2026-12-29T06:08:40.510Z"
+      "state": "ok",
+      "message": "",
+      "changedAt": "2026-12-29T15:00:20.144Z"
     }
   },
   "articles": [
+    {
+      "id": "https://www.kongehuset.dk/nyheder/den-kongelige-livgarde-nytaarsaften-2026",
+      "source": "kongehuset",
+      "title": "Den Kongelige Livgarde nytårsaften",
+      "url": "https://www.kongehuset.dk/nyheder/den-kongelige-livgarde-nytaarsaften-2026",
+      "date": "29. december 2026",
+      "type": "Nyhed",
+      "firstSeenAt": "2026-12-29T15:00:20.144Z",
+      "titleVi": "Đêm giao thừa của Royal Life Guard"
+    },
+    {
+      "id": "https://www.kongehuset.dk/nyheder/gratulationsliste-i-forbindelse-med-nytaaret-2027",
+      "source": "kongehuset",
+      "title": "Gratulationsliste i forbindelse med nytåret",
+      "url": "https://www.kongehuset.dk/nyheder/gratulationsliste-i-forbindelse-med-nytaaret-2027",
+      "date": "29. december 2026",
+      "type": "Nyhed",
+      "firstSeenAt": "2026-12-29T15:00:20.144Z",
+      "titleVi": "Danh sách những lời chúc mừng liên quan đến năm mới"
+    },
     {
       "id": "https://www.kongehuset.dk/foto-video/glaedelig-jul-fra-marselisborg-slot",
       "source": "kongehuset",
@@ -502,37 +522,6 @@
       "titleVi": "H.M. Nữ hoàng thăm Colombia"
     },
     {
-      "id": "https://www.kongehuset.dk/foto-video/h-m-kongen-besoegte-de-udsendte-danske-styrker-i-letland",
-      "source": "kongehuset",
-      "title": "H.M. Kongen besøgte de udsendte danske styrker i Letland",
-      "url": "https://www.kongehuset.dk/foto-video/h-m-kongen-besoegte-de-udsendte-danske-styrker-i-letland",
-      "date": "24. november 2026",
-      "type": "Galleri",
-      "firstSeenAt": "2026-11-25T00:48:00.358Z",
-      "titleVi": "Hoàng thượng Quốc vương đã đến thăm các lực lượng Đan Mạch được triển khai tại Latvia"
-    },
-    {
-      "id": "https://www.kongehuset.dk/foto-video/offentlig-audiens-den-23-november-2026",
-      "source": "kongehuset",
-      "title": "Offentlig audiens den 23. november 2026",
-      "url": "https://www.kongehuset.dk/foto-video/offentlig-audiens-den-23-november-2026",
-      "date": "23. november 2026",
-      "type": "Galleri",
-      "firstSeenAt": "2026-11-23T21:25:23.879Z",
-      "titleVi": "Buổi tiếp kiến công khai vào ngày 23 tháng 11 năm 2026"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/live/kort-nyt",
-      "source": "tv2",
-      "title": "Over 2000 kunder ramt af strømnedbrud",
-      "url": "https://nyheder.tv2.dk/live/kort-nyt",
-      "date": "—",
-      "type": "Live",
-      "firstSeenAt": "2026-09-28T00:30:42.330Z",
-      "titleVi": "",
-      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
-    },
-    {
       "id": "https://nyheder.tv2.dk/live/2024-09-08-seneste-nyt-om-krigen-i-ukraine-70b1d6cc-0720-404e-9878-45546e1999e7",
       "source": "tv2",
       "title": "Advarer om angreb før våbenhvile",
@@ -540,19 +529,157 @@
       "date": "08/09/2024",
       "type": "Live",
       "firstSeenAt": "2026-09-28T00:30:42.330Z",
-      "titleVi": "",
-      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
+      "titleVi": "Cảnh báo tấn công trước khi ngừng bắn"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/udland/2026-12-29-tesla-skal-undersoege-doerhaandtag-paa-37-millioner-biler",
+      "source": "tv2",
+      "title": "Tesla skal undersøge dørhåndtag på 3,7 millioner biler",
+      "url": "https://nyheder.tv2.dk/udland/2026-12-29-tesla-skal-undersoege-doerhaandtag-paa-37-millioner-biler",
+      "date": "29/12/2026",
+      "type": "Udland",
+      "firstSeenAt": "2026-12-29T15:00:20.144Z",
+      "titleVi": "Tesla phải kiểm tra tay nắm cửa trên 3,7 triệu ô tô"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/live/kort-nyt",
+      "source": "tv2",
+      "title": "34 døde efter skyderi i kirke i Mozambique",
+      "url": "https://nyheder.tv2.dk/live/kort-nyt",
+      "date": "—",
+      "type": "Live",
+      "firstSeenAt": "2026-09-28T00:30:42.330Z",
+      "titleVi": "34 người chết sau vụ xả súng ở nhà thờ ở Mozambique"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/live/samfund/2026-12-29-nytaar-2026",
+      "source": "tv2",
+      "title": "17-årig fængslet for at affyrebomberør mod politiet",
+      "url": "https://nyheder.tv2.dk/live/samfund/2026-12-29-nytaar-2026",
+      "date": "29/12/2026",
+      "type": "Live",
+      "firstSeenAt": "2026-12-29T15:00:20.144Z",
+      "titleVi": "Thiếu niên 17 tuổi đi tù vì ném bom ống vào cảnh sát"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/live/udland/2026-12-29-spoerg-om-cuba",
+      "source": "tv2",
+      "title": "Spørg Rasmus Tantholdt om Cuba",
+      "url": "https://nyheder.tv2.dk/live/udland/2026-12-29-spoerg-om-cuba",
+      "date": "29/12/2026",
+      "type": "Live",
+      "firstSeenAt": "2026-12-29T15:00:20.144Z",
+      "titleVi": "Hỏi Rasmus Tantholdt về Cuba"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/udland/2026-12-29-32-minutter-efter-trumps-ordre-angreb-f35-jagerfly-havana",
+      "source": "tv2",
+      "title": "32 minutter efter Trumps ordre angreb F35-jagerfly Havana",
+      "url": "https://nyheder.tv2.dk/udland/2026-12-29-32-minutter-efter-trumps-ordre-angreb-f35-jagerfly-havana",
+      "date": "29/12/2026",
+      "type": "Udland",
+      "firstSeenAt": "2026-12-29T15:00:20.144Z",
+      "titleVi": "32 phút sau lệnh Trump, chiến đấu cơ F35 tấn công Havana"
     },
     {
       "id": "https://nyheder.tv2.dk/live/udland/2026-12-25-usa-angriber-cuba",
       "source": "tv2",
-      "title": "Cubas præsident sender advarsel til USA",
+      "title": "- Der er ikke meget, som Cuba kan gøre, siger ekspert",
       "url": "https://nyheder.tv2.dk/live/udland/2026-12-25-usa-angriber-cuba",
       "date": "25/12/2026",
       "type": "Live",
       "firstSeenAt": "2026-12-28T14:17:25.040Z",
-      "titleVi": "",
-      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
+      "titleVi": "- Cuba không thể làm được gì nhiều, chuyên gia nói"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/samfund/2026-12-28-efter-faa-minutter-var-der-bid-saa-nemt-er-det-at-faa-fingre-i-ulovlige-kanonslag",
+      "source": "tv2",
+      "title": "Efter få minutter var der bid – så nemt er det at få fingre i ulovlige kanonslag",
+      "url": "https://nyheder.tv2.dk/samfund/2026-12-28-efter-faa-minutter-var-der-bid-saa-nemt-er-det-at-faa-fingre-i-ulovlige-kanonslag",
+      "date": "28/12/2026",
+      "type": "Samfund",
+      "firstSeenAt": "2026-12-29T15:00:20.144Z",
+      "titleVi": "Sau vài phút, đã có vết cắn - đó là cách dễ dàng để bạn có được những phát súng đại bác bất hợp pháp"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/samfund/2026-12-29-tv-vaert-delte-sin-loen-og-blev-blaest-bagover-af-reaktionerne",
+      "source": "tv2",
+      "title": "Tv-vært delte sin løn og blev blæst bagover af reaktionerne",
+      "url": "https://nyheder.tv2.dk/samfund/2026-12-29-tv-vaert-delte-sin-loen-og-blev-blaest-bagover-af-reaktionerne",
+      "date": "29/12/2026",
+      "type": "Samfund",
+      "firstSeenAt": "2026-12-29T15:00:20.144Z",
+      "titleVi": "Người dẫn chương trình truyền hình chia sẻ mức lương của mình và choáng váng trước phản ứng"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/live/tech/2026-09-09-seneste-nyt-om-ai",
+      "source": "tv2",
+      "title": "Microsoft-chef tvivler på kunstig intelligens",
+      "url": "https://nyheder.tv2.dk/live/tech/2026-09-09-seneste-nyt-om-ai",
+      "date": "09/09/2026",
+      "type": "Live",
+      "firstSeenAt": "2026-12-29T15:00:20.144Z",
+      "titleVi": "Ông chủ Microsoft nghi ngờ trí tuệ nhân tạo"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/samfund/2026-12-29-mystisk-kryds-foran-borgers-doer-vaekker-bekymring",
+      "source": "tv2",
+      "title": "Mystisk kryds foran borgers dør vækker bekymring",
+      "url": "https://nyheder.tv2.dk/samfund/2026-12-29-mystisk-kryds-foran-borgers-doer-vaekker-bekymring",
+      "date": "29/12/2026",
+      "type": "Samfund",
+      "firstSeenAt": "2026-12-29T15:00:20.144Z",
+      "titleVi": "Cây thánh giá bí ẩn trước cửa nhà dân gây lo ngại"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/live/tech/2026-10-07-cyberangreb-i-danmark",
+      "source": "tv2",
+      "title": "Den globale it-sikkerhed under hårdt pres",
+      "url": "https://nyheder.tv2.dk/live/tech/2026-10-07-cyberangreb-i-danmark",
+      "date": "07/10/2026",
+      "type": "Live",
+      "firstSeenAt": "2026-12-28T14:17:25.040Z",
+      "titleVi": "An ninh CNTT toàn cầu dưới áp lực nặng nề"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/business/2026-12-29-skattestyrelsen-indgaar-forlig-16-milliarder-kommer-retur",
+      "source": "tv2",
+      "title": "Skattestyrelsen indgår forlig – 1,6 milliarder kommer retur",
+      "url": "https://nyheder.tv2.dk/business/2026-12-29-skattestyrelsen-indgaar-forlig-16-milliarder-kommer-retur",
+      "date": "29/12/2026",
+      "type": "Business",
+      "firstSeenAt": "2026-12-29T15:00:20.144Z",
+      "titleVi": "Cơ quan Thuế vào quyết toán – hoàn lại 1,6 tỷ đồng"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/trafik/2026-12-29-flere-uheld-paa-motorvej-politi-advarer-bilister",
+      "source": "tv2",
+      "title": "Flere uheld på motorvej – politi advarer bilister",
+      "url": "https://nyheder.tv2.dk/trafik/2026-12-29-flere-uheld-paa-motorvej-politi-advarer-bilister",
+      "date": "29/12/2026",
+      "type": "Trafik",
+      "firstSeenAt": "2026-12-29T15:00:20.144Z",
+      "titleVi": "Thêm tai nạn trên đường cao tốc - cảnh sát cảnh báo người lái xe ô tô"
+    },
+    {
+      "id": "https://livsstil.tv2.dk/live/2025-12-01-danskernes-sundhed",
+      "source": "tv2",
+      "title": "Nyt studie viser farlig AI-tendens om sundhedsråd",
+      "url": "https://livsstil.tv2.dk/live/2025-12-01-danskernes-sundhed",
+      "date": "01/12/2025",
+      "type": "Live",
+      "firstSeenAt": "2026-12-29T15:00:20.144Z",
+      "titleVi": "Nghiên cứu mới cho thấy xu hướng AI nguy hiểm trong tư vấn sức khỏe"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/penge/2026-12-21-stor-ekstraregning-paa-vej-til-boligejere",
+      "source": "tv2",
+      "title": "Stor ekstraregning på vej til boligejere",
+      "url": "https://nyheder.tv2.dk/penge/2026-12-21-stor-ekstraregning-paa-vej-til-boligejere",
+      "date": "21/12/2026",
+      "type": "Penge",
+      "firstSeenAt": "2026-12-29T15:00:20.144Z",
+      "titleVi": "Hóa đơn bổ sung lớn đang đến tay chủ nhà"
     },
     {
       "id": "https://nyheder.tv2.dk/krimi/2026-12-29-unge-skoed-fyrvaerkeri-efter-politi-der-blev-affyret-bomberoer-ud-i-alle-verdenshjoerner",
@@ -562,8 +689,7 @@
       "date": "29/12/2026",
       "type": "Krimi",
       "firstSeenAt": "2026-12-29T06:08:40.510Z",
-      "titleVi": "",
-      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
+      "titleVi": "Thanh niên bắn pháo hoa vào cảnh sát: - Bom ống được bắn khắp nơi trên thế giới"
     },
     {
       "id": "https://nyheder.tv2.dk/live/politik/2025-08-11-dansk-politik",
@@ -573,8 +699,7 @@
       "date": "11/08/2025",
       "type": "Live",
       "firstSeenAt": "2026-12-23T15:04:01.613Z",
-      "titleVi": "",
-      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
+      "titleVi": "Những người theo chủ nghĩa tự do muốn thay đổi hệ thống thuế – Troels Lund cáo buộc Tax về “bạo lực có hệ thống”"
     },
     {
       "id": "https://nyheder.tv2.dk/udland/2026-12-10-en-mystisk-brand-paa-et-autovaerksted-viser-hvordan-rusland-foerer-skyggekrig-mod-europa",
@@ -584,8 +709,7 @@
       "date": "10/12/2026",
       "type": "Udland",
       "firstSeenAt": "2026-12-29T06:08:40.510Z",
-      "titleVi": "",
-      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
+      "titleVi": "Vụ cháy bí ẩn tại tiệm sửa xe cho thấy Nga đang tiến hành cuộc chiến bóng tối chống lại châu Âu"
     },
     {
       "id": "https://nyheder.tv2.dk/krimi/2026-12-29-mand-floejet-paa-hospitalet-efter-overfald-i-park",
@@ -595,8 +719,7 @@
       "date": "29/12/2026",
       "type": "Krimi",
       "firstSeenAt": "2026-12-29T06:08:40.510Z",
-      "titleVi": "",
-      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
+      "titleVi": "Người đàn ông phải nhập viện sau vụ hành hung trong công viên"
     },
     {
       "id": "https://nyheder.tv2.dk/samfund/2026-12-28-47-aarig-er-doedeligt-syg-med-kraeft-medicinen-findes-men-er-ikke-godkendt-i-danmark",
@@ -606,8 +729,7 @@
       "date": "28/12/2026",
       "type": "Samfund",
       "firstSeenAt": "2026-12-29T06:08:40.510Z",
-      "titleVi": "",
-      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
+      "titleVi": "Người đàn ông 47 tuổi mắc bệnh ung thư giai đoạn cuối – có loại thuốc này nhưng không được chấp thuận ở Đan Mạch"
     },
     {
       "id": "https://nyheder.tv2.dk/udland/2026-12-28-dansk-ekspert-har-gransket-trumps-dronebilleder-det-ligner-almindelig-teknologi",
@@ -688,136 +810,6 @@
       "type": "Samfund",
       "firstSeenAt": "2026-12-28T23:54:33.624Z",
       "titleVi": "Tập đoàn du lịch bị tấn công mạng – 30.000 lượt đặt phòng bị rò rỉ"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/live/tech/2026-10-07-cyberangreb-i-danmark",
-      "source": "tv2",
-      "title": "Matas advarer kunder om sikkerhedsbrud",
-      "url": "https://nyheder.tv2.dk/live/tech/2026-10-07-cyberangreb-i-danmark",
-      "date": "07/10/2026",
-      "type": "Live",
-      "firstSeenAt": "2026-12-28T14:17:25.040Z",
-      "titleVi": "Matas cảnh báo khách hàng về vi phạm an ninh"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/live/samfund/2026-12-27-tog-evakueret-i-oestjylland-efter-stor-politiaktion",
-      "source": "tv2",
-      "title": "25-årig mand anholdt efter politiaktion på tog i Østjylland",
-      "url": "https://nyheder.tv2.dk/live/samfund/2026-12-27-tog-evakueret-i-oestjylland-efter-stor-politiaktion",
-      "date": "27/12/2026",
-      "type": "Live",
-      "firstSeenAt": "2026-12-27T20:03:17.529Z",
-      "titleVi": "Người đàn ông 25 tuổi bị bắt sau hành động của cảnh sát trên tàu ở East Jutland"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/2026-12-10-det-synes-jeg-er-voldsomt-at-opleve-siger-tantholdt-om-aaret-der-gik",
-      "source": "tv2",
-      "title": "- Det, synes jeg, er voldsomt at opleve, siger Tantholdt om året, der gik",
-      "url": "https://nyheder.tv2.dk/2026-12-10-det-synes-jeg-er-voldsomt-at-opleve-siger-tantholdt-om-aaret-der-gik",
-      "date": "10/12/2026",
-      "type": "Nyheder",
-      "firstSeenAt": "2026-12-28T14:17:25.040Z",
-      "titleVi": "- Tôi nghĩ rằng đó là một trải nghiệm rất khó khăn, ông Tantholdt nói về năm vừa qua"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/samfund/2026-12-28-danske-soldater-med-hoejreekstremistisk-flag-skal-undersoeges",
-      "source": "tv2",
-      "title": "Danske soldater med højreekstremistisk flag skal undersøges",
-      "url": "https://nyheder.tv2.dk/samfund/2026-12-28-danske-soldater-med-hoejreekstremistisk-flag-skal-undersoeges",
-      "date": "28/12/2026",
-      "type": "Samfund",
-      "firstSeenAt": "2026-12-28T14:17:25.040Z",
-      "titleVi": "Các binh sĩ Đan Mạch mang cờ cực hữu phải được điều tra"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/business/2026-12-01-nordea-maersk-novo-lukker-ned-for-hjemmearbejde-men-staerke-kraefter-traekker-i-den-modsatte-retning",
-      "source": "tv2",
-      "title": "Nordea, Mærsk, Novo lukker ned for hjemmearbejde – men stærke kræfter trækker i den modsatte retning",
-      "url": "https://nyheder.tv2.dk/business/2026-12-01-nordea-maersk-novo-lukker-ned-for-hjemmearbejde-men-staerke-kraefter-traekker-i-den-modsatte-retning",
-      "date": "01/12/2026",
-      "type": "Business",
-      "firstSeenAt": "2026-12-28T14:17:25.040Z",
-      "titleVi": "Nordea, Mærsk, Novo ngừng cho phép làm việc tại nhà – nhưng có những lực lượng mạnh mẽ đang kéo theo hướng ngược lại"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/udland/2026-12-28-etageejendom-styrtet-sammen-i-tyskland-mindst-en-person-doed",
-      "source": "tv2",
-      "title": "Etageejendom styrtet sammen i Tyskland – mindst én person død",
-      "url": "https://nyheder.tv2.dk/udland/2026-12-28-etageejendom-styrtet-sammen-i-tyskland-mindst-en-person-doed",
-      "date": "28/12/2026",
-      "type": "Udland",
-      "firstSeenAt": "2026-12-28T14:17:25.040Z",
-      "titleVi": "Tòa nhà chung cư sập ở Đức – ít nhất một người thiệt mạng"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/live/trafik/2026-12-26-syv-personer-kvaestet-efter-paakoersel-af-hus",
-      "source": "tv2",
-      "title": "17-årig nægter sig skyldig i vanvidskørsel",
-      "url": "https://nyheder.tv2.dk/live/trafik/2026-12-26-syv-personer-kvaestet-efter-paakoersel-af-hus",
-      "date": "26/12/2026",
-      "type": "Live",
-      "firstSeenAt": "2026-12-26T06:27:35.523Z",
-      "titleVi": "Thiếu niên 17 tuổi không nhận tội lái xe liều lĩnh"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/udland/2026-12-27-hoejlydte-stemmer-advarede-trump-mod-at-invadere-cuba",
-      "source": "tv2",
-      "title": "Højlydte stemmer advarede Trump mod at invadere Cuba",
-      "url": "https://nyheder.tv2.dk/udland/2026-12-27-hoejlydte-stemmer-advarede-trump-mod-at-invadere-cuba",
-      "date": "27/12/2026",
-      "type": "Udland",
-      "firstSeenAt": "2026-12-28T14:17:25.040Z",
-      "titleVi": "Nhiều tiếng nói mạnh mẽ cảnh báo ông Trump không nên xâm lược Cuba"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/samfund/2026-12-28-kvinde-fundet-doed-efter-at-hun-faldt-over-bord-fra-faerge",
-      "source": "tv2",
-      "title": "Kvinde fundet død efter, hun faldt over bord fra færge",
-      "url": "https://nyheder.tv2.dk/samfund/2026-12-28-kvinde-fundet-doed-efter-at-hun-faldt-over-bord-fra-faerge",
-      "date": "28/12/2026",
-      "type": "Samfund",
-      "firstSeenAt": "2026-12-28T14:17:25.040Z",
-      "titleVi": "Một phụ nữ được phát hiện đã tử vong sau khi rơi khỏi phà"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/krimi/2026-12-28-politiet-fandt-500-ulovlige-kanonslag-i-mands-bil",
-      "source": "tv2",
-      "title": "Politiet fandt 500 ulovlige kanonslag i mands bil",
-      "url": "https://nyheder.tv2.dk/krimi/2026-12-28-politiet-fandt-500-ulovlige-kanonslag-i-mands-bil",
-      "date": "28/12/2026",
-      "type": "Krimi",
-      "firstSeenAt": "2026-12-28T14:17:25.040Z",
-      "titleVi": "Cảnh sát phát hiện 500 pháo nổ trái phép trong xe của một người đàn ông"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/live/trafik/2026-10-13-togkaos-i-danmark",
-      "source": "tv2",
-      "title": "DSB udbetaler rekordstort beløb i rejsetidsgaranti",
-      "url": "https://nyheder.tv2.dk/live/trafik/2026-10-13-togkaos-i-danmark",
-      "date": "13/10/2026",
-      "type": "Live",
-      "firstSeenAt": "2026-12-28T14:17:25.040Z",
-      "titleVi": "DSB chi trả số tiền kỷ lục theo chính sách bảo đảm thời gian di chuyển"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/udland/2026-12-28-kemiprofessor-faar-storsejr-ved-serbisk-valg",
-      "source": "tv2",
-      "title": "Kemiprofessor får storsejr ved serbisk valg",
-      "url": "https://nyheder.tv2.dk/udland/2026-12-28-kemiprofessor-faar-storsejr-ved-serbisk-valg",
-      "date": "28/12/2026",
-      "type": "Udland",
-      "firstSeenAt": "2026-12-28T14:17:25.040Z",
-      "titleVi": "Giáo sư hóa học giành chiến thắng lớn trong cuộc bầu cử ở Serbia"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/live/business/2025-03-12-seneste-nyt-fra-de-finansielle-markeder",
-      "source": "tv2",
-      "title": "Trump i kovending – vil ikke underskrive lov om mikrochips",
-      "url": "https://nyheder.tv2.dk/live/business/2025-03-12-seneste-nyt-fra-de-finansielle-markeder",
-      "date": "12/03/2025",
-      "type": "Live",
-      "firstSeenAt": "2026-12-27T23:54:45.230Z",
-      "titleVi": "Ông Trump thay đổi quan điểm – sẽ không ký dự luật về vi mạch"
     },
     {
       "id": "https://www.kungahuset.se/arkiv/nyheter/2026-12-25-h.m.-konungens-jultal-2026",
@@ -1040,15 +1032,15 @@
       "titleVi": "Cặp đôi Hoàng gia tham dự lễ kỷ niệm của Quỹ Stena"
     },
     {
-      "id": "https://www.svenskdam.se/kungligt/silvias-omma-ord-om-victoria-i-nya-svt-programmet-hon/11780767",
+      "id": "https://www.svenskdam.se/kungligt/mette-marits-dyra-nota-efter-installda-besoket/11781279",
       "source": "svenskdam",
-      "title": "Silvias ömma ord om Victoria i nya SVT-programmet: \"Hon...\"",
-      "url": "https://www.svenskdam.se/kungligt/silvias-omma-ord-om-victoria-i-nya-svt-programmet-hon/11780767",
-      "date": "28/12/2026",
-      "publishedAt": "2026-12-28T21:00:00+01:00",
+      "title": "Mette-Marits dyra nota – efter inställda besöket",
+      "url": "https://www.svenskdam.se/kungligt/mette-marits-dyra-nota-efter-installda-besoket/11781279",
+      "date": "29/12/2026",
+      "publishedAt": "2026-12-29T15:00:00+01:00",
       "type": "Kungligt",
-      "firstSeenAt": "2026-12-28T23:54:33.624Z",
-      "titleVi": "Những lời trìu mến của Hoàng hậu Silvia về Công nương Victoria trong chương trình mới của SVT: \"Cô ấy...\""
+      "firstSeenAt": "2026-12-29T15:00:20.144Z",
+      "titleVi": "Hóa đơn đắt đỏ của Mette-Marit – sau khi hủy chuyến tham quan"
     },
     {
       "id": "https://www.svenskdam.se/kungligt/bakom-kulisserna-hos-victoria-och-daniel-unika-inblicken/11779759",
@@ -1062,59 +1054,70 @@
       "titleVi": "Hậu trường cuộc sống của Victoria và Daniel – cái nhìn độc đáo"
     },
     {
-      "id": "https://www.svenskdam.se/kungligt/drottningen-sjuk-lyser-med-sin-franvaro-pa-nya-bilderna/11779568",
+      "id": "https://www.svenskdam.se/kungligt/silvias-omma-ord-om-victoria-i-nya-svt-programmet-hon/11780767",
       "source": "svenskdam",
-      "title": "Drottningen sjuk – lyser med sin frånvaro på nya bilderna",
-      "url": "https://www.svenskdam.se/kungligt/drottningen-sjuk-lyser-med-sin-franvaro-pa-nya-bilderna/11779568",
-      "date": "27/12/2026",
-      "publishedAt": "2026-12-27T15:18:36+01:00",
+      "title": "Silvias ömma ord om Victoria i nya SVT-programmet: \"Hon...\"",
+      "url": "https://www.svenskdam.se/kungligt/silvias-omma-ord-om-victoria-i-nya-svt-programmet-hon/11780767",
+      "date": "28/12/2026",
+      "publishedAt": "2026-12-28T21:00:00+01:00",
       "type": "Kungligt",
-      "firstSeenAt": "2026-12-27T15:31:42.775Z",
-      "titleVi": "Nữ hoàng lâm bệnh – vắng mặt trong những bức ảnh mới"
+      "firstSeenAt": "2026-12-28T23:54:33.624Z",
+      "titleVi": "Những lời trìu mến của Hoàng hậu Silvia về Công nương Victoria trong chương trình mới của SVT: \"Cô ấy...\""
+    },
+    {
+      "id": "https://www.svenskdam.se/noje/david-lagercrantz-nya-ord-om-familjekrisen-ett-helvete/11780801",
+      "source": "svenskdam",
+      "title": "David Lagercrantz nya ord om familjekrisen: ”Ett helvete”",
+      "url": "https://www.svenskdam.se/noje/david-lagercrantz-nya-ord-om-familjekrisen-ett-helvete/11780801",
+      "date": "29/12/2026",
+      "publishedAt": "2026-12-29T07:00:00+01:00",
+      "type": "Nöje",
+      "firstSeenAt": "2026-12-29T06:08:40.510Z",
+      "titleVi": "Lời mới của David Lagercrantz về cuộc khủng hoảng gia đình: \"Địa ngục\""
     },
     {
       "id": "https://www.svenskdam.se/noje/pernilla-wahlgrens-lyxiga-resa-med-familjen-dromresa/11780259",
       "source": "svenskdam",
-      "title": "Pernilla Wahlgrens miljonresa med familjen – galna prislappen!",
+      "title": "Pernilla Wahlgrens miljonresa med familjen – galna prislappen",
       "url": "https://www.svenskdam.se/noje/pernilla-wahlgrens-lyxiga-resa-med-familjen-dromresa/11780259",
       "date": "28/12/2026",
       "publishedAt": "2026-12-28T17:00:00+01:00",
       "type": "Nöje",
       "firstSeenAt": "2026-12-28T23:54:33.624Z",
-      "titleVi": "Chuyến đi triệu đô của Pernilla Wahlgren cùng gia đình – mức giá điên rồ!"
+      "titleVi": "Chuyến đi triệu phú của Pernilla Wahlgren cùng gia đình - mức giá điên rồ"
     },
     {
-      "id": "https://www.svenskdam.se/noje/kristian-luuks-forsta-ord-efter-allvarliga-sjukdomen/11780298",
+      "id": "https://www.svenskdam.se/kungligt/norska-folkets-dom-mot-kungafamiljen-efter-tuffa-aret/11780365",
       "source": "svenskdam",
-      "title": "Kristian Luuks första ord – efter allvarliga skadan",
-      "url": "https://www.svenskdam.se/noje/kristian-luuks-forsta-ord-efter-allvarliga-sjukdomen/11780298",
+      "title": "Norska folkets dom mot kungafamiljen – efter tuffa året",
+      "url": "https://www.svenskdam.se/kungligt/norska-folkets-dom-mot-kungafamiljen-efter-tuffa-aret/11780365",
       "date": "28/12/2026",
-      "publishedAt": "2026-12-28T13:14:56+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-28T14:17:25.040Z",
-      "titleVi": "Những lời đầu tiên của Kristian Luuk – sau chấn thương nghiêm trọng"
+      "publishedAt": "2026-12-28T19:00:00+01:00",
+      "type": "Kungligt",
+      "firstSeenAt": "2026-12-28T23:54:33.624Z",
+      "titleVi": "Phán quyết của người dân Na Uy đối với hoàng gia – sau một năm khó khăn"
     },
     {
-      "id": "https://www.svenskdam.se/kungligt/victorias-beslut-for-barnen-vacker-reaktioner-sprids-snabbt/11779440",
+      "id": "https://www.svenskdam.se/kungligt/kritik-mot-kung-haakon-efter-ny-intervju-obesvarade-fragor/11780550",
       "source": "svenskdam",
-      "title": "Victorias beslut för barnen väcker reaktioner – sprids snabbt",
-      "url": "https://www.svenskdam.se/kungligt/victorias-beslut-for-barnen-vacker-reaktioner-sprids-snabbt/11779440",
-      "date": "27/12/2026",
-      "publishedAt": "2026-12-27T12:02:07+01:00",
+      "title": "Kritik mot kung Haakon efter ny intervju: \"Obesvarade frågor\"",
+      "url": "https://www.svenskdam.se/kungligt/kritik-mot-kung-haakon-efter-ny-intervju-obesvarade-fragor/11780550",
+      "date": "29/12/2026",
+      "publishedAt": "2026-12-29T12:00:00+01:00",
       "type": "Kungligt",
-      "firstSeenAt": "2026-12-27T15:31:42.775Z",
-      "titleVi": "Quyết định của Victoria dành cho các con gây ra nhiều phản ứng – lan truyền nhanh chóng"
+      "firstSeenAt": "2026-12-29T15:00:20.144Z",
+      "titleVi": "Chỉ trích vua Haakon sau cuộc phỏng vấn mới: \"Những câu hỏi chưa được giải đáp\""
     },
     {
-      "id": "https://www.svenskdam.se/kungligt/historien-bakom-silvias-tradition-med-barnbarnen-maktigt/11779605",
+      "id": "https://www.svenskdam.se/kungligt/oroliga-bilderna-pa-kungen-far-alla-att-undra-samma-sak/11780820",
       "source": "svenskdam",
-      "title": "Historien bakom Silvias tradition med barnbarnen: \"Mäktigt\"",
-      "url": "https://www.svenskdam.se/kungligt/historien-bakom-silvias-tradition-med-barnbarnen-maktigt/11779605",
-      "date": "28/12/2026",
-      "publishedAt": "2026-12-28T11:00:00+01:00",
+      "title": "Oroliga bilderna på kungen – får alla att undra samma sak",
+      "url": "https://www.svenskdam.se/kungligt/oroliga-bilderna-pa-kungen-far-alla-att-undra-samma-sak/11780820",
+      "date": "29/12/2026",
+      "publishedAt": "2026-12-29T08:00:00+01:00",
       "type": "Kungligt",
-      "firstSeenAt": "2026-12-28T14:17:25.040Z",
-      "titleVi": "Câu chuyện đằng sau truyền thống của Hoàng hậu Silvia với các cháu: \"Thật tuyệt vời\""
+      "firstSeenAt": "2026-12-29T15:00:20.144Z",
+      "titleVi": "Những hình ảnh đáng lo ngại của nhà vua – khiến ai cũng thắc mắc giống nhau"
     },
     {
       "id": "https://www.svenskdam.se/kungligt/johan-t-lindwall-sa-blir-nasta-ar-for-kungafamiljen/11776961",
@@ -1128,26 +1131,26 @@
       "titleVi": "Johan T Lindwall trong siêu năm hoàng gia 2027: \"Hãy mang nó lên\""
     },
     {
-      "id": "https://www.svenskdam.se/kungligt/nu-kan-du-bli-granne-med-eva-oneill-for-770-miljoner-kronor/11775217",
+      "id": "https://www.svenskdam.se/kungligt/victorias-hund-rio-far-alla-att-smalta-gor-succe-pa-internet/11779113",
       "source": "svenskdam",
-      "title": "Nu kan du bli granne med Eva O'Neill – för 770 miljoner kronor",
-      "url": "https://www.svenskdam.se/kungligt/nu-kan-du-bli-granne-med-eva-oneill-for-770-miljoner-kronor/11775217",
-      "date": "25/12/2026",
-      "publishedAt": "2026-12-25T16:00:00+01:00",
+      "title": "Victorias hund Rio får alla att smälta – gör succé på internet",
+      "url": "https://www.svenskdam.se/kungligt/victorias-hund-rio-far-alla-att-smalta-gor-succe-pa-internet/11779113",
+      "date": "26/12/2026",
+      "publishedAt": "2026-12-26T16:00:00+01:00",
       "type": "Kungligt",
-      "firstSeenAt": "2026-12-25T20:25:40.143Z",
-      "titleVi": "Bây giờ bạn có thể trở thành hàng xóm với Eva O'Neill - với giá 770 triệu SEK"
+      "firstSeenAt": "2026-12-26T18:25:22.498Z",
+      "titleVi": "Chú chó Rio của Victoria khiến ai cũng phải xiêu lòng – gây sốt trên mạng Internet"
     },
     {
-      "id": "https://www.svenskdam.se/kungligt/prinsessan-sofia-och-carl-philip-visar-upp-barnlyckan-precis-fore-jul/11775545",
+      "id": "https://www.svenskdam.se/kungligt/historien-bakom-silvias-tradition-med-barnbarnen-maktigt/11779605",
       "source": "svenskdam",
-      "title": "Sofia och Carl Philip visar upp barnlyckan – precis före firandet!",
-      "url": "https://www.svenskdam.se/kungligt/prinsessan-sofia-och-carl-philip-visar-upp-barnlyckan-precis-fore-jul/11775545",
-      "date": "23/12/2026",
-      "publishedAt": "2026-12-23T10:00:00+01:00",
+      "title": "Historien bakom Silvias tradition med barnbarnen: \"Mäktigt\"",
+      "url": "https://www.svenskdam.se/kungligt/historien-bakom-silvias-tradition-med-barnbarnen-maktigt/11779605",
+      "date": "28/12/2026",
+      "publishedAt": "2026-12-28T11:00:00+01:00",
       "type": "Kungligt",
-      "firstSeenAt": "2026-12-23T15:04:01.613Z",
-      "titleVi": "Sofia và Carl Philip khoe niềm hạnh phúc khi có con – ngay trước lễ mừng!"
+      "firstSeenAt": "2026-12-28T14:17:25.040Z",
+      "titleVi": "Câu chuyện đằng sau truyền thống của Hoàng hậu Silvia với các cháu: \"Thật tuyệt vời\""
     },
     {
       "id": "https://www.svenskdam.se/kungligt/leah-behns-sorgsna-ord-om-pappa-ari-sju-ar-efter-tragedin-alskar-dig/11779184",
@@ -1183,16 +1186,48 @@
       "titleVi": "Được mời tham dự bữa tiệc Giáng sinh riêng tư của Hoàng gia - Danh sách đóng gói bí mật được tiết lộ"
     },
     {
-      "id": "https://www.svenskdam.se/noje/david-lagercrantz-nya-ord-om-familjekrisen-ett-helvete/11780801",
+      "id": "https://www.svenskdam.se/noje/pernilla-wahlgrens-arliga-ord-om-svardottern-sa-ligger-det-till/11781082",
       "source": "svenskdam",
-      "title": "David Lagercrantz nya ord om familjekrisen: ”Ett helvete”",
-      "url": "https://www.svenskdam.se/noje/david-lagercrantz-nya-ord-om-familjekrisen-ett-helvete/11780801",
+      "title": "Pernilla Wahlgrens ärliga ord om svärdottern – så ligger det till",
+      "url": "https://www.svenskdam.se/noje/pernilla-wahlgrens-arliga-ord-om-svardottern-sa-ligger-det-till/11781082",
       "date": "29/12/2026",
-      "publishedAt": "2026-12-29T07:00:00+01:00",
+      "publishedAt": "2026-12-29T14:00:00+01:00",
       "type": "Nöje",
-      "firstSeenAt": "2026-12-29T06:08:40.510Z",
-      "titleVi": "",
-      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
+      "firstSeenAt": "2026-12-29T15:00:20.144Z",
+      "titleVi": "Những lời chân thật của Pernilla Wahlgren về con dâu - sự thật là thế"
+    },
+    {
+      "id": "https://www.svenskdam.se/noje/carina-bergfeldts-gladjebesked-efter-kritiken/11780878",
+      "source": "svenskdam",
+      "title": "Carina Bergfeldts glädjebesked – efter kritiken",
+      "url": "https://www.svenskdam.se/noje/carina-bergfeldts-gladjebesked-efter-kritiken/11780878",
+      "date": "29/12/2026",
+      "publishedAt": "2026-12-29T11:00:00+01:00",
+      "type": "Nöje",
+      "firstSeenAt": "2026-12-29T15:00:20.144Z",
+      "titleVi": "Thông điệp vui mừng của Carina Bergfeldt - sau những chỉ trích"
+    },
+    {
+      "id": "https://www.svenskdam.se/kungligt/prinsessan-isabella-skapar-rubriker-pa-hemmaplan-galet/11780601",
+      "source": "svenskdam",
+      "title": "Prinsessan Isabella skapar rubriker på hemmaplan: \"Galet\"",
+      "url": "https://www.svenskdam.se/kungligt/prinsessan-isabella-skapar-rubriker-pa-hemmaplan-galet/11780601",
+      "date": "29/12/2026",
+      "publishedAt": "2026-12-29T10:00:00+01:00",
+      "type": "Kungligt",
+      "firstSeenAt": "2026-12-29T15:00:20.144Z",
+      "titleVi": "Công chúa Isabella gây chú ý tại nhà: \"Điên rồ\""
+    },
+    {
+      "id": "https://www.svenskdam.se/noje/tv4-profilens-ord-om-braket-i-lets-dance-skitforbannad/11780778",
+      "source": "svenskdam",
+      "title": "TV4-profilens ord om bråket i Let's Dance: \"Skitförbannad\"",
+      "url": "https://www.svenskdam.se/noje/tv4-profilens-ord-om-braket-i-lets-dance-skitforbannad/11780778",
+      "date": "29/12/2026",
+      "publishedAt": "2026-12-29T09:00:00+01:00",
+      "type": "Nöje",
+      "firstSeenAt": "2026-12-29T15:00:20.144Z",
+      "titleVi": "Lời profile TV4 về hàng ghế trong Let's Dance: \"Chết tiệt\""
     },
     {
       "id": "https://www.svenskdam.se/noje/lena-olin-oppnar-upp-om-dodsfallet-i-familjen-sar/11780484",
@@ -1206,17 +1241,6 @@
       "titleVi": "Lena Olin trải lòng về cái chết trong gia đình: \"Vết thương\""
     },
     {
-      "id": "https://www.svenskdam.se/kungligt/norska-folkets-dom-mot-kungafamiljen-efter-tuffa-aret/11780365",
-      "source": "svenskdam",
-      "title": "Norska folkets dom mot kungafamiljen – efter tuffa året",
-      "url": "https://www.svenskdam.se/kungligt/norska-folkets-dom-mot-kungafamiljen-efter-tuffa-aret/11780365",
-      "date": "28/12/2026",
-      "publishedAt": "2026-12-28T19:00:00+01:00",
-      "type": "Kungligt",
-      "firstSeenAt": "2026-12-28T23:54:33.624Z",
-      "titleVi": "Phán quyết của người dân Na Uy đối với hoàng gia – sau một năm khó khăn"
-    },
-    {
       "id": "https://www.svenskdam.se/noje/carolina-gynnings-arliga-ord-om-livet-med-kungavannens-son/11780212",
       "source": "svenskdam",
       "title": "Carolina Gynnings ärliga ord om livet med kungavännens son",
@@ -1226,6 +1250,17 @@
       "type": "Nöje",
       "firstSeenAt": "2026-12-28T14:17:25.040Z",
       "titleVi": "Những lời chân thành của Carolina Gynning về cuộc sống với con trai của người bạn của nhà vua"
+    },
+    {
+      "id": "https://www.svenskdam.se/noje/kristian-luuks-forsta-ord-efter-allvarliga-sjukdomen/11780298",
+      "source": "svenskdam",
+      "title": "Kristian Luuks första ord – efter allvarliga skadan",
+      "url": "https://www.svenskdam.se/noje/kristian-luuks-forsta-ord-efter-allvarliga-sjukdomen/11780298",
+      "date": "28/12/2026",
+      "publishedAt": "2026-12-28T13:14:56+01:00",
+      "type": "Nöje",
+      "firstSeenAt": "2026-12-28T14:17:25.040Z",
+      "titleVi": "Những lời đầu tiên của Kristian Luuk – sau chấn thương nghiêm trọng"
     },
     {
       "id": "https://www.svenskdam.se/kungligt/kungafamiljens-barnlycka-nya-bilderna-visar/11779791",
@@ -1316,6 +1351,17 @@
       "titleVi": "Carolina Klüft khoe tình tứ – người theo dõi cổ vũ: “Đáng yêu”"
     },
     {
+      "id": "https://www.svenskdam.se/kungligt/drottningen-sjuk-lyser-med-sin-franvaro-pa-nya-bilderna/11779568",
+      "source": "svenskdam",
+      "title": "Drottningen sjuk – lyser med sin frånvaro på nya bilderna",
+      "url": "https://www.svenskdam.se/kungligt/drottningen-sjuk-lyser-med-sin-franvaro-pa-nya-bilderna/11779568",
+      "date": "27/12/2026",
+      "publishedAt": "2026-12-27T15:18:36+01:00",
+      "type": "Kungligt",
+      "firstSeenAt": "2026-12-27T15:31:42.775Z",
+      "titleVi": "Nữ hoàng lâm bệnh – vắng mặt trong những bức ảnh mới"
+    },
+    {
       "id": "https://www.svenskdam.se/noje/carolas-barnbarnslycka-orden-om-amadeus-en-san-fin-pappa/11779481",
       "source": "svenskdam",
       "title": "Carolas barnbarnslycka – orden om Amadeus: \"En sån fin pappa\"",
@@ -1325,6 +1371,28 @@
       "type": "Nöje",
       "firstSeenAt": "2026-12-27T15:31:42.775Z",
       "titleVi": "Niềm hạnh phúc của bà nội Carol – những lời nói về Amadeus: \"Một người cha thật tuyệt vời\""
+    },
+    {
+      "id": "https://www.svenskdam.se/kungligt/victorias-beslut-for-barnen-vacker-reaktioner-sprids-snabbt/11779440",
+      "source": "svenskdam",
+      "title": "Victorias beslut för barnen väcker reaktioner – sprids snabbt",
+      "url": "https://www.svenskdam.se/kungligt/victorias-beslut-for-barnen-vacker-reaktioner-sprids-snabbt/11779440",
+      "date": "27/12/2026",
+      "publishedAt": "2026-12-27T12:02:07+01:00",
+      "type": "Kungligt",
+      "firstSeenAt": "2026-12-27T15:31:42.775Z",
+      "titleVi": "Quyết định của Victoria dành cho các con gây ra nhiều phản ứng – lan truyền nhanh chóng"
+    },
+    {
+      "id": "https://www.svenskdam.se/noje/carolina-gynning-erkanner-krisen-med-viktor-kollaps/11779137",
+      "source": "svenskdam",
+      "title": "Carolina Gynning erkänner krisen med Viktor: \"Kollaps\"",
+      "url": "https://www.svenskdam.se/noje/carolina-gynning-erkanner-krisen-med-viktor-kollaps/11779137",
+      "date": "26/12/2026",
+      "publishedAt": "2026-12-26T18:00:00+01:00",
+      "type": "Nöje",
+      "firstSeenAt": "2026-12-26T18:25:22.498Z",
+      "titleVi": "Carolina Gynning thừa nhận cuộc khủng hoảng với Viktor: \"Sụp đổ\""
     },
     {
       "id": "https://www.svenskdam.se/noje/shebly-niavaranis-avslojar-dilemmat-pa-julen-far-alltid-skit-for-det/11779371",
@@ -1369,61 +1437,6 @@
       "type": "Nöje",
       "firstSeenAt": "2026-12-26T22:15:41.090Z",
       "titleVi": "Giáng sinh ác mộng của ngôi sao phản bội – bị mắc kẹt tại sân bay: \"Cực kỳ tức giận\""
-    },
-    {
-      "id": "https://www.svenskdam.se/noje/asa-ingrossos-rop-pa-hjalp-hunden-forsvunnen-forkrossad/11779249",
-      "source": "svenskdam",
-      "title": "Åsa Ingrossos rop på hjälp – hunden försvunnen: \"Förkrossad\"",
-      "url": "https://www.svenskdam.se/noje/asa-ingrossos-rop-pa-hjalp-hunden-forsvunnen-forkrossad/11779249",
-      "date": "26/12/2026",
-      "publishedAt": "2026-12-26T18:39:59+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-26T18:25:22.498Z",
-      "titleVi": "Åsa Ingrosso kêu cứu – chú chó mất tích: \"Thất vọng\""
-    },
-    {
-      "id": "https://www.svenskdam.se/noje/carolina-gynning-erkanner-krisen-med-viktor-kollaps/11779137",
-      "source": "svenskdam",
-      "title": "Carolina Gynning erkänner krisen med Viktor: \"Kollaps\"",
-      "url": "https://www.svenskdam.se/noje/carolina-gynning-erkanner-krisen-med-viktor-kollaps/11779137",
-      "date": "26/12/2026",
-      "publishedAt": "2026-12-26T18:00:00+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-26T18:25:22.498Z",
-      "titleVi": "Carolina Gynning thừa nhận cuộc khủng hoảng với Viktor: \"Sụp đổ\""
-    },
-    {
-      "id": "https://www.svenskdam.se/kungligt/victorias-hund-rio-far-alla-att-smalta-gor-succe-pa-internet/11779113",
-      "source": "svenskdam",
-      "title": "Victorias hund Rio får alla att smälta – gör succé på internet",
-      "url": "https://www.svenskdam.se/kungligt/victorias-hund-rio-far-alla-att-smalta-gor-succe-pa-internet/11779113",
-      "date": "26/12/2026",
-      "publishedAt": "2026-12-26T16:00:00+01:00",
-      "type": "Kungligt",
-      "firstSeenAt": "2026-12-26T18:25:22.498Z",
-      "titleVi": "Chú chó Rio của Victoria khiến ai cũng phải xiêu lòng – gây sốt trên mạng Internet"
-    },
-    {
-      "id": "https://www.svenskdam.se/kungligt/prins-daniels-anstallda-talar-ut-om-laget-i-dag-lyckas-vi-inte/11779080",
-      "source": "svenskdam",
-      "title": "Prins Daniels anställda talar ut om läget: \"I dag lyckas vi inte\"",
-      "url": "https://www.svenskdam.se/kungligt/prins-daniels-anstallda-talar-ut-om-laget-i-dag-lyckas-vi-inte/11779080",
-      "date": "26/12/2026",
-      "publishedAt": "2026-12-26T14:00:00+01:00",
-      "type": "Kungligt",
-      "firstSeenAt": "2026-12-26T13:37:39.161Z",
-      "titleVi": "Nhân viên của Hoàng tử Daniel lên tiếng về tình hình: \"Hôm nay chúng tôi không thành công\""
-    },
-    {
-      "id": "https://www.svenskdam.se/kungligt/prinsessan-estelles-rorande-beslut-visar-sitt-stod-oppet/11778972",
-      "source": "svenskdam",
-      "title": "Prinsessan Estelles rörande beslut – visar sitt stöd öppet",
-      "url": "https://www.svenskdam.se/kungligt/prinsessan-estelles-rorande-beslut-visar-sitt-stod-oppet/11778972",
-      "date": "26/12/2026",
-      "publishedAt": "2026-12-26T12:00:00+01:00",
-      "type": "Kungligt",
-      "firstSeenAt": "2026-12-26T13:37:39.161Z",
-      "titleVi": "Quyết định cảm động của Công chúa Estelle – công khai thể hiện sự ủng hộ của mình"
     },
     {
       "id": "https://www.kongehuset.no/nyheter/dronning-sonja-pa-julebesok",
