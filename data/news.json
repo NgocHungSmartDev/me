@@ -1,6 +1,6 @@
 {
   "monitoringStartedAt": "2026-09-28T00:17:35.319Z",
-  "updatedAt": "2026-12-29T21:49:54.910Z",
+  "updatedAt": "2026-12-30T02:28:14.467Z",
   "sources": {
     "kongehuset": {
       "name": "Kongehuset",
@@ -33,9 +33,9 @@
       "language": "sv",
       "monitoringStartedAt": "2026-10-01T16:20:13.213Z",
       "status": {
-        "state": "ok",
-        "message": "",
-        "changedAt": "2026-12-29T21:49:54.910Z"
+        "state": "error",
+        "message": "fetch failed",
+        "changedAt": "2026-12-30T02:28:14.467Z"
       }
     },
     "svenskdam": {
@@ -522,14 +522,14 @@
       "titleVi": "H.M. Nữ hoàng thăm Colombia"
     },
     {
-      "id": "https://nyheder.tv2.dk/live/kort-nyt",
+      "id": "https://nyheder.tv2.dk/live/udland/2026-12-25-usa-angriber-cuba",
       "source": "tv2",
-      "title": "Bjærgningsaktion i gang efter uheld med lastbil på motorvej",
-      "url": "https://nyheder.tv2.dk/live/kort-nyt",
-      "date": "—",
+      "title": "- Der er ikke meget, som Cuba kan gøre, siger ekspert",
+      "url": "https://nyheder.tv2.dk/live/udland/2026-12-25-usa-angriber-cuba",
+      "date": "25/12/2026",
       "type": "Live",
-      "firstSeenAt": "2026-09-28T00:30:42.330Z",
-      "titleVi": "Công tác cứu hộ sau va chạm với xe tải trên đường cao tốc"
+      "firstSeenAt": "2026-12-28T14:17:25.040Z",
+      "titleVi": "- Cuba không thể làm được gì nhiều, chuyên gia nói"
     },
     {
       "id": "https://nyheder.tv2.dk/live/2024-09-08-seneste-nyt-om-krigen-i-ukraine-70b1d6cc-0720-404e-9878-45546e1999e7",
@@ -542,14 +542,14 @@
       "titleVi": "Cảnh báo tấn công trước khi ngừng bắn"
     },
     {
-      "id": "https://nyheder.tv2.dk/live/udland/2026-12-25-usa-angriber-cuba",
+      "id": "https://nyheder.tv2.dk/live/kort-nyt",
       "source": "tv2",
-      "title": "- Der er ikke meget, som Cuba kan gøre, siger ekspert",
-      "url": "https://nyheder.tv2.dk/live/udland/2026-12-25-usa-angriber-cuba",
-      "date": "25/12/2026",
+      "title": "To F-16 kollideret på landingsbane i USA",
+      "url": "https://nyheder.tv2.dk/live/kort-nyt",
+      "date": "—",
       "type": "Live",
-      "firstSeenAt": "2026-12-28T14:17:25.040Z",
-      "titleVi": "- Cuba không thể làm được gì nhiều, chuyên gia nói"
+      "firstSeenAt": "2026-09-28T00:30:42.330Z",
+      "titleVi": "Hai chiếc F-16 va chạm trên đường băng ở Mỹ"
     },
     {
       "id": "https://nyheder.tv2.dk/samfund/2026-12-29-parkeringsselskab-holder-fast-men-han-vil-ikke-betale",
@@ -1384,50 +1384,6 @@
       "titleVi": "Khoản lợi nhuận triệu đô của Ernst Kirchsteiger - đó là số tiền mà hồ sơ TV4 kiếm được!"
     },
     {
-      "id": "https://www.svenskdam.se/noje/carolina-klueft-visar-upp-karleken-foljarna-jublar-harligt/11779537",
-      "source": "svenskdam",
-      "title": "Carolina Klüft visar upp kärleken – följarna jublar: \"Härligt\"",
-      "url": "https://www.svenskdam.se/noje/carolina-klueft-visar-upp-karleken-foljarna-jublar-harligt/11779537",
-      "date": "27/12/2026",
-      "publishedAt": "2026-12-27T17:00:00+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-27T20:03:17.529Z",
-      "titleVi": "Carolina Klüft khoe tình tứ – người theo dõi cổ vũ: “Đáng yêu”"
-    },
-    {
-      "id": "https://www.svenskdam.se/kungligt/victorias-beslut-for-barnen-vacker-reaktioner-sprids-snabbt/11779440",
-      "source": "svenskdam",
-      "title": "Victorias beslut för barnen väcker reaktioner – sprids snabbt",
-      "url": "https://www.svenskdam.se/kungligt/victorias-beslut-for-barnen-vacker-reaktioner-sprids-snabbt/11779440",
-      "date": "27/12/2026",
-      "publishedAt": "2026-12-27T12:02:07+01:00",
-      "type": "Kungligt",
-      "firstSeenAt": "2026-12-27T15:31:42.775Z",
-      "titleVi": "Quyết định của Victoria dành cho các con gây ra nhiều phản ứng – lan truyền nhanh chóng"
-    },
-    {
-      "id": "https://www.svenskdam.se/noje/charlotte-perrellis-sorg-over-pappa-berth-vill-stanna-tiden/11779345",
-      "source": "svenskdam",
-      "title": "Charlotte Perrellis sorg över pappa Berth: \"Vill stanna tiden\"",
-      "url": "https://www.svenskdam.se/noje/charlotte-perrellis-sorg-over-pappa-berth-vill-stanna-tiden/11779345",
-      "date": "27/12/2026",
-      "publishedAt": "2026-12-27T08:00:00+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-27T08:18:42.497Z",
-      "titleVi": "Nỗi buồn của Charlotte Perrelli về người cha Berth: \"Tôi muốn thời gian ngừng trôi\""
-    },
-    {
-      "id": "https://www.svenskdam.se/noje/carolina-gynning-erkanner-krisen-med-viktor-kollaps/11779137",
-      "source": "svenskdam",
-      "title": "Carolina Gynning erkänner krisen med Viktor: \"Kollaps\"",
-      "url": "https://www.svenskdam.se/noje/carolina-gynning-erkanner-krisen-med-viktor-kollaps/11779137",
-      "date": "26/12/2026",
-      "publishedAt": "2026-12-26T18:00:00+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-26T18:25:22.498Z",
-      "titleVi": "Carolina Gynning thừa nhận cuộc khủng hoảng với Viktor: \"Sụp đổ\""
-    },
-    {
       "id": "https://www.svenskdam.se/kungligt/nya-bilder-pa-prins-george-13-vacker-reaktioner-slaende/11779476",
       "source": "svenskdam",
       "title": "Nya bilder på prins George, 13, väcker reaktioner: \"Slående\"",
@@ -1437,6 +1393,17 @@
       "type": "Kungligt",
       "firstSeenAt": "2026-12-27T20:03:17.529Z",
       "titleVi": "Những bức ảnh mới của Hoàng tử George, 13 tuổi, gây phản ứng: 'Nổi bật'"
+    },
+    {
+      "id": "https://www.svenskdam.se/noje/carolina-klueft-visar-upp-karleken-foljarna-jublar-harligt/11779537",
+      "source": "svenskdam",
+      "title": "Carolina Klüft visar upp kärleken – följarna jublar: \"Härligt\"",
+      "url": "https://www.svenskdam.se/noje/carolina-klueft-visar-upp-karleken-foljarna-jublar-harligt/11779537",
+      "date": "27/12/2026",
+      "publishedAt": "2026-12-27T17:00:00+01:00",
+      "type": "Nöje",
+      "firstSeenAt": "2026-12-27T20:03:17.529Z",
+      "titleVi": "Carolina Klüft khoe tình tứ – người theo dõi cổ vũ: “Đáng yêu”"
     },
     {
       "id": "https://www.svenskdam.se/kungligt/drottningen-sjuk-lyser-med-sin-franvaro-pa-nya-bilderna/11779568",
