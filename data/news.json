@@ -1,6 +1,6 @@
 {
   "monitoringStartedAt": "2026-09-28T00:17:35.319Z",
-  "updatedAt": "2026-12-30T22:53:57.071Z",
+  "updatedAt": "2026-12-31T03:26:30.538Z",
   "sources": {
     "kongehuset": {
       "name": "Kongehuset",
@@ -1186,6 +1186,17 @@
       "titleVi": "Được mời tham dự bữa tiệc Giáng sinh riêng tư của Hoàng gia - Danh sách đóng gói bí mật được tiết lộ"
     },
     {
+      "id": "https://www.svenskdam.se/kungligt/svt-anmals-efter-bilderna-pa-kronprinsessan-victoria/11782291",
+      "source": "svenskdam",
+      "title": "SVT anmäls – efter bilderna på kronprinsessan Victoria",
+      "url": "https://www.svenskdam.se/kungligt/svt-anmals-efter-bilderna-pa-kronprinsessan-victoria/11782291",
+      "date": "31/12/2026",
+      "publishedAt": "2026-12-31T00:00:00+01:00",
+      "type": "Kungligt",
+      "firstSeenAt": "2026-12-31T03:26:30.538Z",
+      "titleVi": "SVT bị tố cáo – sau những bức ảnh chụp Công chúa kế vị Victoria"
+    },
+    {
       "id": "https://www.svenskdam.se/kungligt/sa-har-kungen-och-silvia-tillbringat-mellandagarna-holls-hemligt-av-hovet/11782520",
       "source": "svenskdam",
       "title": "Så tillbringade kungen och Silvia mellandagarna – hölls hemligt av hovet",
@@ -1384,39 +1395,6 @@
       "titleVi": "Công chúa Isabella gây chú ý tại nhà: \"Điên rồ\""
     },
     {
-      "id": "https://www.svenskdam.se/noje/jenny-stromstedts-dubbelycka-med-niklas-karleken-flodar/11779695",
-      "source": "svenskdam",
-      "title": "Jenny Strömstedts dubbelycka med Niklas – kärleken flödar",
-      "url": "https://www.svenskdam.se/noje/jenny-stromstedts-dubbelycka-med-niklas-karleken-flodar/11779695",
-      "date": "28/12/2026",
-      "publishedAt": "2026-12-28T10:00:00+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-28T14:17:25.040Z",
-      "titleVi": "Niềm hạnh phúc nhân đôi của Jenny Strömstedt với Niklas – tình yêu đang dâng trào"
-    },
-    {
-      "id": "https://www.svenskdam.se/noje/anders-pihlblads-nya-besked-efter-alla-ar-pa-tv4-sista/11779671",
-      "source": "svenskdam",
-      "title": "Anders Pihlblads nya besked – efter alla år på TV4: \"Sista\"",
-      "url": "https://www.svenskdam.se/noje/anders-pihlblads-nya-besked-efter-alla-ar-pa-tv4-sista/11779671",
-      "date": "28/12/2026",
-      "publishedAt": "2026-12-28T08:00:00+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-28T14:17:25.040Z",
-      "titleVi": "Thông báo mới của Anders Pihlblad – sau nhiều năm làm việc tại TV4: \"Lần cuối cùng\""
-    },
-    {
-      "id": "https://www.svenskdam.se/noje/carolina-klueft-visar-upp-karleken-foljarna-jublar-harligt/11779537",
-      "source": "svenskdam",
-      "title": "Carolina Klüft visar upp kärleken – följarna jublar: \"Härligt\"",
-      "url": "https://www.svenskdam.se/noje/carolina-klueft-visar-upp-karleken-foljarna-jublar-harligt/11779537",
-      "date": "27/12/2026",
-      "publishedAt": "2026-12-27T17:00:00+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-27T20:03:17.529Z",
-      "titleVi": "Carolina Klüft khoe tình tứ – người theo dõi cổ vũ: “Đáng yêu”"
-    },
-    {
       "id": "https://www.svenskdam.se/noje/tv4-profilens-ord-om-braket-i-lets-dance-skitforbannad/11780778",
       "source": "svenskdam",
       "title": "TV4-profilens ord om bråket i Let's Dance: \"Skitförbannad\"",
@@ -1448,17 +1426,6 @@
       "type": "Nöje",
       "firstSeenAt": "2026-12-28T23:54:33.624Z",
       "titleVi": "Lena Olin trải lòng về cái chết trong gia đình: \"Vết thương\""
-    },
-    {
-      "id": "https://www.svenskdam.se/noje/carolina-gynnings-arliga-ord-om-livet-med-kungavannens-son/11780212",
-      "source": "svenskdam",
-      "title": "Carolina Gynnings ärliga ord om livet med kungavännens son",
-      "url": "https://www.svenskdam.se/noje/carolina-gynnings-arliga-ord-om-livet-med-kungavannens-son/11780212",
-      "date": "28/12/2026",
-      "publishedAt": "2026-12-28T15:00:00+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-28T14:17:25.040Z",
-      "titleVi": "Những lời chân thành của Carolina Gynning về cuộc sống với con trai của người bạn của nhà vua"
     },
     {
       "id": "https://www.kongehuset.no/nyheter/dronning-sonja-pa-julebesok",
