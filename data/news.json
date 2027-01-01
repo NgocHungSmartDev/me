@@ -1,6 +1,6 @@
 {
   "monitoringStartedAt": "2026-09-28T00:17:35.319Z",
-  "updatedAt": "2027-01-01T00:08:13.522Z",
+  "updatedAt": "2027-01-01T06:55:05.952Z",
   "sources": {
     "kongehuset": {
       "name": "Kongehuset",
@@ -524,22 +524,32 @@
     {
       "id": "https://nyheder.tv2.dk/live/kort-nyt",
       "source": "tv2",
-      "title": "Beboere evakueret fra lejlighedsbrand i Holstebro",
+      "title": "'La Bamba'-stjerne er død",
       "url": "https://nyheder.tv2.dk/live/kort-nyt",
       "date": "—",
       "type": "Live",
       "firstSeenAt": "2026-09-28T00:30:42.330Z",
-      "titleVi": "Cư dân được sơ tán khỏi đám cháy căn hộ ở Holstebro"
+      "titleVi": "Ngôi sao 'La Bamba' qua đời"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/udland/2027-01-01-trump-genantaender-handelskrig-med-canada",
+      "source": "tv2",
+      "title": "Trump genantænder handelskrig med Canada",
+      "url": "https://nyheder.tv2.dk/udland/2027-01-01-trump-genantaender-handelskrig-med-canada",
+      "date": "01/01/2027",
+      "type": "Udland",
+      "firstSeenAt": "2027-01-01T06:55:05.952Z",
+      "titleVi": "Trump khơi lại cuộc chiến thương mại với Canada"
     },
     {
       "id": "https://nyheder.tv2.dk/live/samfund/2026-12-29-nytaar-i-danmark",
       "source": "tv2",
-      "title": "Nytåret bliver skudt ind på Rådhuspladsen i København",
+      "title": "Nytår i Danmark",
       "url": "https://nyheder.tv2.dk/live/samfund/2026-12-29-nytaar-i-danmark",
       "date": "29/12/2026",
       "type": "Live",
       "firstSeenAt": "2026-12-31T18:56:46.834Z",
-      "titleVi": "Năm mới được chào đón bằng pháo hoa tại Quảng trường Tòa thị chính ở Copenhagen"
+      "titleVi": "Năm mới ở Đan Mạch"
     },
     {
       "id": "https://nyheder.tv2.dk/live/2024-09-08-seneste-nyt-om-krigen-i-ukraine-70b1d6cc-0720-404e-9878-45546e1999e7",
@@ -550,6 +560,16 @@
       "type": "Live",
       "firstSeenAt": "2026-09-28T00:30:42.330Z",
       "titleVi": "Trump đã nói chuyện với Putin và có 'cảm giác mạnh mẽ'"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/udland/2027-01-01-ruslands-fremrykning-er-gaaet-i-staa-vurderer-taenketank",
+      "source": "tv2",
+      "title": "Ruslands fremrykning er gået i stå, vurderer tænketank",
+      "url": "https://nyheder.tv2.dk/udland/2027-01-01-ruslands-fremrykning-er-gaaet-i-staa-vurderer-taenketank",
+      "date": "01/01/2027",
+      "type": "Udland",
+      "firstSeenAt": "2027-01-01T06:55:05.952Z",
+      "titleVi": "Sự tiến bộ của Nga đã bị đình trệ, think tank"
     },
     {
       "id": "https://nyheder.tv2.dk/live/udland/2026-12-25-usa-angriber-cuba",
@@ -790,26 +810,6 @@
       "type": "Samfund",
       "firstSeenAt": "2026-12-30T17:28:24.220Z",
       "titleVi": "Con dấu tạo thành hàng dài trên một con đường lớn ở Horsens"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/live/politik/2025-08-11-dansk-politik",
-      "source": "tv2",
-      "title": "Socialdemokratiet afviser at udvide tørklædeforbud til lægdommere",
-      "url": "https://nyheder.tv2.dk/live/politik/2025-08-11-dansk-politik",
-      "date": "11/08/2025",
-      "type": "Live",
-      "firstSeenAt": "2026-12-23T15:04:01.613Z",
-      "titleVi": "Đảng Dân chủ Xã hội từ chối gia hạn lệnh cấm khăn trùm đầu đối với thẩm phán giáo dân"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/business/2026-12-28-ai-feberen-er-faldet-nu-peger-eksperter-paa-nye-aktievindere",
-      "source": "tv2",
-      "title": "AI-feberen er faldet – nu peger eksperter på nye aktievindere",
-      "url": "https://nyheder.tv2.dk/business/2026-12-28-ai-feberen-er-faldet-nu-peger-eksperter-paa-nye-aktievindere",
-      "date": "28/12/2026",
-      "type": "Business",
-      "firstSeenAt": "2026-12-30T17:28:24.220Z",
-      "titleVi": "Cơn sốt AI đã hạ nhiệt - giờ đây các chuyên gia chỉ ra những cổ phiếu mới chiến thắng"
     },
     {
       "id": "https://www.kungahuset.se/arkiv/nyheter/2026-12-30-kungaparet-besokte-nationalmuseum",
@@ -1395,26 +1395,15 @@
       "titleVi": "Anders Pihlblad xác nhận việc di chuyển mà không có Henrik - vấp phải nhiều câu hỏi"
     },
     {
-      "id": "https://www.svenskdam.se/kungligt/mette-marits-dyra-nota-efter-installda-besoket/11781279",
+      "id": "https://www.svenskdam.se/noje/charlotte-kalla-visar-upp-nya-barnlyckan-har-trivs-jag/11781660",
       "source": "svenskdam",
-      "title": "Mette-Marits dyra nota – efter inställda besöket",
-      "url": "https://www.svenskdam.se/kungligt/mette-marits-dyra-nota-efter-installda-besoket/11781279",
-      "date": "29/12/2026",
-      "publishedAt": "2026-12-29T15:00:00+01:00",
-      "type": "Kungligt",
-      "firstSeenAt": "2026-12-29T15:00:20.144Z",
-      "titleVi": "Hóa đơn đắt đỏ của Mette-Marit – sau khi hủy chuyến tham quan"
-    },
-    {
-      "id": "https://www.svenskdam.se/noje/pernilla-wahlgrens-arliga-ord-om-svardottern-sa-ligger-det-till/11781082",
-      "source": "svenskdam",
-      "title": "Pernilla Wahlgrens ärliga ord om svärdottern – så ligger det till",
-      "url": "https://www.svenskdam.se/noje/pernilla-wahlgrens-arliga-ord-om-svardottern-sa-ligger-det-till/11781082",
-      "date": "29/12/2026",
-      "publishedAt": "2026-12-29T14:00:00+01:00",
+      "title": "Charlotte Kalla visar upp nya barnlyckan: \"Här trivs jag!\"",
+      "url": "https://www.svenskdam.se/noje/charlotte-kalla-visar-upp-nya-barnlyckan-har-trivs-jag/11781660",
+      "date": "30/12/2026",
+      "publishedAt": "2026-12-30T07:00:00+01:00",
       "type": "Nöje",
-      "firstSeenAt": "2026-12-29T15:00:20.144Z",
-      "titleVi": "Những lời chân thật của Pernilla Wahlgren về con dâu - sự thật là thế"
+      "firstSeenAt": "2026-12-30T09:46:03.778Z",
+      "titleVi": "Charlotte Kalla khoe niềm hạnh phúc khi có con mới chào đời: \"Tôi hạnh phúc ở đây!\""
     },
     {
       "id": "https://www.svenskdam.se/kungligt/nya-bilderna-pa-ingrid-alexandra-sticker-ut-speciella-detaljen/11781374",
@@ -1426,17 +1415,6 @@
       "type": "Kungligt",
       "firstSeenAt": "2026-12-30T09:46:03.778Z",
       "titleVi": "Bộ ảnh mới của Ingrid Alexandra nổi bật - chi tiết đặc biệt"
-    },
-    {
-      "id": "https://www.svenskdam.se/noje/charlotte-kalla-visar-upp-nya-barnlyckan-har-trivs-jag/11781660",
-      "source": "svenskdam",
-      "title": "Charlotte Kalla visar upp nya barnlyckan: \"Här trivs jag!\"",
-      "url": "https://www.svenskdam.se/noje/charlotte-kalla-visar-upp-nya-barnlyckan-har-trivs-jag/11781660",
-      "date": "30/12/2026",
-      "publishedAt": "2026-12-30T07:00:00+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-30T09:46:03.778Z",
-      "titleVi": "Charlotte Kalla khoe niềm hạnh phúc khi có con mới chào đời: \"Tôi hạnh phúc ở đây!\""
     },
     {
       "id": "https://www.svenskdam.se/kungligt/marys-klanning-pa-kungens-80-arsfest-hyllas-vagat-val/11781288",
