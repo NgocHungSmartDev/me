@@ -1,6 +1,6 @@
 {
   "monitoringStartedAt": "2026-09-28T00:17:35.319Z",
-  "updatedAt": "2027-01-01T15:37:57.981Z",
+  "updatedAt": "2027-01-01T21:50:14.199Z",
   "sources": {
     "kongehuset": {
       "name": "Kongehuset",
@@ -33,9 +33,9 @@
       "language": "sv",
       "monitoringStartedAt": "2026-10-01T16:20:13.213Z",
       "status": {
-        "state": "ok",
-        "message": "",
-        "changedAt": "2026-12-30T22:53:57.071Z"
+        "state": "error",
+        "message": "fetch failed",
+        "changedAt": "2027-01-01T21:50:14.199Z"
       }
     },
     "svenskdam": {
@@ -58,19 +58,63 @@
       "monitoringStartedAt": "2026-10-01T16:30:06.936Z",
       "status": {
         "state": "error",
-        "message": "The Norwegian Royal House Atom feed returned no entries",
-        "changedAt": "2026-12-30T22:53:57.071Z"
+        "message": "HTTP 401 Unauthorized",
+        "changedAt": "2027-01-01T21:50:14.199Z"
       }
     }
   },
   "translation": {
     "status": {
-      "state": "ok",
-      "message": "",
-      "changedAt": "2026-12-30T22:53:57.071Z"
+      "state": "error",
+      "message": "14 tiêu đề chưa dịch được. Lỗi gần nhất: Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests",
+      "changedAt": "2027-01-01T21:50:14.199Z"
     }
   },
   "articles": [
+    {
+      "id": "https://www.kongehuset.dk/nyheder/blomsterdekorationer-ved-nytaarskur-og--taffel-den-1-januar-2027",
+      "source": "kongehuset",
+      "title": "Blomsterdekorationer ved nytårskur og -taffel den 1. januar 2027",
+      "url": "https://www.kongehuset.dk/nyheder/blomsterdekorationer-ved-nytaarskur-og--taffel-den-1-januar-2027",
+      "date": "1. januar 2027",
+      "type": "Nyhed",
+      "firstSeenAt": "2027-01-01T21:50:14.199Z",
+      "titleVi": "",
+      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
+    },
+    {
+      "id": "https://www.kongehuset.dk/nyheder/menu-og-musik-ved-nytaarskur-og--taffel-den-1-januar-2027",
+      "source": "kongehuset",
+      "title": "Menu og musik ved nytårskur og -taffel den 1. januar 2027",
+      "url": "https://www.kongehuset.dk/nyheder/menu-og-musik-ved-nytaarskur-og--taffel-den-1-januar-2027",
+      "date": "1. januar 2027",
+      "type": "Nyhed",
+      "firstSeenAt": "2027-01-01T21:50:14.199Z",
+      "titleVi": "",
+      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
+    },
+    {
+      "id": "https://www.kongehuset.dk/foto-video/den-kongelige-families-ankomst-til-nytaarskur-og--taffel-2027",
+      "source": "kongehuset",
+      "title": "Den kongelige families ankomst til nytårskur og -taffel 2027",
+      "url": "https://www.kongehuset.dk/foto-video/den-kongelige-families-ankomst-til-nytaarskur-og--taffel-2027",
+      "date": "1. januar 2027",
+      "type": "Galleri",
+      "firstSeenAt": "2027-01-01T21:50:14.199Z",
+      "titleVi": "",
+      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
+    },
+    {
+      "id": "https://www.kongehuset.dk/nyheder/gaesteliste-ved-nytaarskur-og--taffel-den-1-januar-2027",
+      "source": "kongehuset",
+      "title": "Gæsteliste ved nytårskur og -taffel den 1. januar 2027",
+      "url": "https://www.kongehuset.dk/nyheder/gaesteliste-ved-nytaarskur-og--taffel-den-1-januar-2027",
+      "date": "1. januar 2027",
+      "type": "Nyhed",
+      "firstSeenAt": "2027-01-01T21:50:14.199Z",
+      "titleVi": "",
+      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
+    },
     {
       "id": "https://www.kongehuset.dk/nyheder/dekoreringer-og-udnaevnelser-pr-1-januar-2027",
       "source": "kongehuset",
@@ -482,56 +526,6 @@
       "titleVi": "Chủ nhật đầu tiên của Mùa Vọng"
     },
     {
-      "id": "https://www.kongehuset.dk/foto-video/h-m-dronningens-besoeg-i-colombia---dag-3",
-      "source": "kongehuset",
-      "title": "H.M. Dronningens besøg i Colombia - dag 3",
-      "url": "https://www.kongehuset.dk/foto-video/h-m-dronningens-besoeg-i-colombia---dag-3",
-      "date": "27. november 2026",
-      "type": "Galleri",
-      "firstSeenAt": "2026-11-27T21:32:08.043Z",
-      "titleVi": "Chuyến thăm của Nữ hoàng đến Colombia - Ngày 3"
-    },
-    {
-      "id": "https://www.kongehuset.dk/nyheder/uddelinger-fra-dronning-margrethes-og-prins-henriks-fond-12",
-      "source": "kongehuset",
-      "title": "Uddelinger fra Dronning Margrethes og Prins Henriks Fond",
-      "url": "https://www.kongehuset.dk/nyheder/uddelinger-fra-dronning-margrethes-og-prins-henriks-fond-12",
-      "date": "27. november 2026",
-      "type": "Nyhed",
-      "firstSeenAt": "2026-11-27T21:32:08.043Z",
-      "titleVi": "Các khoản tài trợ từ Quỹ Nữ hoàng Margrethe và Hoàng tử Henrik"
-    },
-    {
-      "id": "https://www.kongehuset.dk/foto-video/repremiere-paa-noeddeknaekkeren-i-tivoli-2026",
-      "source": "kongehuset",
-      "title": "Repremiere på Nøddeknækkeren i Tivoli",
-      "url": "https://www.kongehuset.dk/foto-video/repremiere-paa-noeddeknaekkeren-i-tivoli-2026",
-      "date": "26. november 2026",
-      "type": "Galleri",
-      "firstSeenAt": "2026-11-27T03:04:40.617Z",
-      "titleVi": "Biểu diễn lại vở Kẹp Hạt Dẻ tại Tivoli"
-    },
-    {
-      "id": "https://www.kongehuset.dk/foto-video/h-m-dronningens-besoeg-i-colombia---dag-2",
-      "source": "kongehuset",
-      "title": "H.M. Dronningens besøg i Colombia - dag 2",
-      "url": "https://www.kongehuset.dk/foto-video/h-m-dronningens-besoeg-i-colombia---dag-2",
-      "date": "25. november 2026",
-      "type": "Galleri",
-      "firstSeenAt": "2026-11-26T11:23:54.572Z",
-      "titleVi": "Chuyến thăm của Nữ hoàng đến Colombia - Ngày 2"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/live/politik/2027-01-01-statsministerens-nytaarstale-2027",
-      "source": "tv2",
-      "title": "Mette Frederiksen kan gå tilfreds ind i det nye år",
-      "url": "https://nyheder.tv2.dk/live/politik/2027-01-01-statsministerens-nytaarstale-2027",
-      "date": "01/01/2027",
-      "type": "Live",
-      "firstSeenAt": "2027-01-01T15:37:57.981Z",
-      "titleVi": "Bà Mette Frederiksen có thể hài lòng bước sang năm mới"
-    },
-    {
       "id": "https://nyheder.tv2.dk/live/2024-09-08-seneste-nyt-om-krigen-i-ukraine-70b1d6cc-0720-404e-9878-45546e1999e7",
       "source": "tv2",
       "title": "Mette Frederiksen har sendt Zelenskyj nytårshilsner på vegne af Danmark",
@@ -542,24 +536,15 @@
       "titleVi": "Bà Mette Frederiksen đã gửi lời chúc mừng năm mới đến ông Zelenskyj thay mặt cho Đan Mạch"
     },
     {
-      "id": "https://nyheder.tv2.dk/samfund/2027-01-01-hvalpen-theo-er-forsvundet-sporloest",
+      "id": "https://nyheder.tv2.dk/live/kort-nyt",
       "source": "tv2",
-      "title": "Hvalpen Theo er forsvundet sporløst",
-      "url": "https://nyheder.tv2.dk/samfund/2027-01-01-hvalpen-theo-er-forsvundet-sporloest",
-      "date": "01/01/2027",
-      "type": "Samfund",
-      "firstSeenAt": "2027-01-01T15:37:57.981Z",
-      "titleVi": "Chú chó con Theo đã biến mất không dấu vết"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/live/samfund/2026-12-29-nytaar-i-danmark",
-      "source": "tv2",
-      "title": "Meterhøje flammer på tag i lejlighedskompleks grundet fyrværkeri",
-      "url": "https://nyheder.tv2.dk/live/samfund/2026-12-29-nytaar-i-danmark",
-      "date": "29/12/2026",
+      "title": "Politi afblæser eftersøgning efter mand i vandet – er ikke fundet",
+      "url": "https://nyheder.tv2.dk/live/kort-nyt",
+      "date": "—",
       "type": "Live",
-      "firstSeenAt": "2026-12-31T18:56:46.834Z",
-      "titleVi": "Ngọn lửa cao cả mét bốc lên trên mái nhà của một khu chung cư do pháo hoa gây ra"
+      "firstSeenAt": "2026-09-28T00:30:42.330Z",
+      "titleVi": "",
+      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
     },
     {
       "id": "https://nyheder.tv2.dk/live/udland/2026-12-25-usa-angriber-cuba",
@@ -572,14 +557,69 @@
       "titleVi": "Ông Trump hy vọng gia đình Castro sẽ rời khỏi Cuba"
     },
     {
-      "id": "https://nyheder.tv2.dk/live/kort-nyt",
+      "id": "https://nyheder.tv2.dk/krimi/2027-01-01-ny-udvikling-i-sag-om-britisk-millionarvings-doed-i-sommerhus-ved-varde",
       "source": "tv2",
-      "title": "Næsten 300 personer fanget på færge – alle afgange aflyst",
-      "url": "https://nyheder.tv2.dk/live/kort-nyt",
-      "date": "—",
+      "title": "Ny udvikling i sag om britisk millionarvings død i sommerhus ved Varde",
+      "url": "https://nyheder.tv2.dk/krimi/2027-01-01-ny-udvikling-i-sag-om-britisk-millionarvings-doed-i-sommerhus-ved-varde",
+      "date": "01/01/2027",
+      "type": "Krimi",
+      "firstSeenAt": "2027-01-01T21:50:14.199Z",
+      "titleVi": "",
+      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/live/politik/2027-01-01-statsministerens-nytaarstale-2027",
+      "source": "tv2",
+      "title": "Mette Frederiksen rejser til Rwanda",
+      "url": "https://nyheder.tv2.dk/live/politik/2027-01-01-statsministerens-nytaarstale-2027",
+      "date": "01/01/2027",
       "type": "Live",
-      "firstSeenAt": "2026-09-28T00:30:42.330Z",
-      "titleVi": "Gần 300 người bị mắc kẹt trên phà – tất cả các chuyến khởi hành đều bị hủy"
+      "firstSeenAt": "2027-01-01T15:37:57.981Z",
+      "titleVi": "",
+      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/live/samfund/2027-01-01-nytaarstaffel-2027",
+      "source": "tv2",
+      "title": "Kongelig debutant til årets nytårstaffel",
+      "url": "https://nyheder.tv2.dk/live/samfund/2027-01-01-nytaarstaffel-2027",
+      "date": "01/01/2027",
+      "type": "Live",
+      "firstSeenAt": "2027-01-01T21:50:14.199Z",
+      "titleVi": "",
+      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/samfund/2027-01-01-350-nytaarsmenuer-roeg-paa-gulvet-saa-begyndte-stor-redningsaktion",
+      "source": "tv2",
+      "title": "350 nytårsmenuer røg på gulvet – så begyndte stor redningsaktion",
+      "url": "https://nyheder.tv2.dk/samfund/2027-01-01-350-nytaarsmenuer-roeg-paa-gulvet-saa-begyndte-stor-redningsaktion",
+      "date": "01/01/2027",
+      "type": "Samfund",
+      "firstSeenAt": "2027-01-01T21:50:14.199Z",
+      "titleVi": "",
+      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/live/samfund/2026-12-29-nytaar-i-danmark",
+      "source": "tv2",
+      "title": "Dreng faldt mindst 20 meter nytårsnat – både droner, helikopter og megafon var med til redning",
+      "url": "https://nyheder.tv2.dk/live/samfund/2026-12-29-nytaar-i-danmark",
+      "date": "29/12/2026",
+      "type": "Live",
+      "firstSeenAt": "2026-12-31T18:56:46.834Z",
+      "titleVi": "",
+      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
+    },
+    {
+      "id": "https://nyheder.tv2.dk/samfund/2027-01-01-hvalpen-theo-er-forsvundet-sporloest",
+      "source": "tv2",
+      "title": "Hvalpen Theo er forsvundet sporløst",
+      "url": "https://nyheder.tv2.dk/samfund/2027-01-01-hvalpen-theo-er-forsvundet-sporloest",
+      "date": "01/01/2027",
+      "type": "Samfund",
+      "firstSeenAt": "2027-01-01T15:37:57.981Z",
+      "titleVi": "Chú chó con Theo đã biến mất không dấu vết"
     },
     {
       "id": "https://livsstil.tv2.dk/live/2025-12-01-danskernes-sundhed",
@@ -780,36 +820,6 @@
       "type": "Live",
       "firstSeenAt": "2026-12-29T15:00:20.144Z",
       "titleVi": "Thẩm phán bác bỏ yêu cầu của gã khổng lồ công nghệ về luật mới"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/udland/2026-12-29-gaar-det-galt-har-mit-liv-vaeret-fantastisk-siger-dansk-dronepilot-i-ukraine-til-tv-2",
-      "source": "tv2",
-      "title": "Går det galt, har mit liv været fantastisk, siger dansk dronepilot i Ukraine til TV 2",
-      "url": "https://nyheder.tv2.dk/udland/2026-12-29-gaar-det-galt-har-mit-liv-vaeret-fantastisk-siger-dansk-dronepilot-i-ukraine-til-tv-2",
-      "date": "29/12/2026",
-      "type": "Udland",
-      "firstSeenAt": "2026-12-31T11:27:23.334Z",
-      "titleVi": "Nếu nó sai, cuộc sống của tôi thật tuyệt vời, một phi công lái máy bay không người lái người Đan Mạch ở Ukraine nói với TV 2"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/samfund/2026-12-30-isabell-druknede-paa-sit-bosted-nu-er-region-syddanmark-tiltalt-i-straffesag",
-      "source": "tv2",
-      "title": "Isabell druknede på sit bosted: Nu er Region Syddanmark tiltalt i straffesag",
-      "url": "https://nyheder.tv2.dk/samfund/2026-12-30-isabell-druknede-paa-sit-bosted-nu-er-region-syddanmark-tiltalt-i-straffesag",
-      "date": "30/12/2026",
-      "type": "Samfund",
-      "firstSeenAt": "2026-12-30T22:53:57.071Z",
-      "titleVi": "Isabell chết đuối tại nơi ở: Hiện vùng Nam Đan Mạch đang bị buộc tội hình sự"
-    },
-    {
-      "id": "https://nyheder.tv2.dk/udland/2026-12-30-gucci-chef-kalder-kunder-for-skoere",
-      "source": "tv2",
-      "title": "Gucci-chef kalder kunder for \"skøre\"",
-      "url": "https://nyheder.tv2.dk/udland/2026-12-30-gucci-chef-kalder-kunder-for-skoere",
-      "date": "30/12/2026",
-      "type": "Udland",
-      "firstSeenAt": "2026-12-30T22:53:57.071Z",
-      "titleVi": "Ông chủ Gucci gọi khách hàng là 'điên'"
     },
     {
       "id": "https://www.kungahuset.se/arkiv/nyheter/2026-12-30-kungaparet-besokte-nationalmuseum",
@@ -1032,26 +1042,28 @@
       "titleVi": "Hoàng tử Carl Philip trao giải tại Triển lãm Ngựa Quốc tế Thụy Điển"
     },
     {
-      "id": "https://www.svenskdam.se/kungligt/kungafamiljens-nyarsbild-skal/11782774",
+      "id": "https://www.svenskdam.se/kungligt/svensk-dam-listar-6-av-de-storsta-kungliga-snackisarna-2026/11782962",
       "source": "svenskdam",
-      "title": "Kungafamiljens nyårshälsning – se underbara videon här!",
-      "url": "https://www.svenskdam.se/kungligt/kungafamiljens-nyarsbild-skal/11782774",
-      "date": "31/12/2026",
-      "publishedAt": "2026-12-31T12:34:33+01:00",
+      "title": "Svensk Dam listar: 6 av de största kungliga snackisarna 2026!",
+      "url": "https://www.svenskdam.se/kungligt/svensk-dam-listar-6-av-de-storsta-kungliga-snackisarna-2026/11782962",
+      "date": "1/1/2027",
+      "publishedAt": "2027-01-01T18:00:00+01:00",
       "type": "Kungligt",
-      "firstSeenAt": "2026-12-31T18:56:46.834Z",
-      "titleVi": "Lời chúc mừng năm mới của Hoàng gia – xem video tuyệt vời tại đây!"
+      "firstSeenAt": "2027-01-01T21:50:14.199Z",
+      "titleVi": "",
+      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
     },
     {
-      "id": "https://www.svenskdam.se/kungligt/kungliga-superaret-2027-har-ar-allt-du-behover-veta/11691579",
+      "id": "https://www.svenskdam.se/kungligt/prinsessan-isabella-stjal-showen-pa-nyarstaffel-for-forsta-gangen/11783420",
       "source": "svenskdam",
-      "title": "Kungliga superåret 2027 – här är allt du behöver veta!",
-      "url": "https://www.svenskdam.se/kungligt/kungliga-superaret-2027-har-ar-allt-du-behover-veta/11691579",
-      "date": "30/12/2026",
-      "publishedAt": "2026-12-30T08:00:00+01:00",
+      "title": "Prinsessan Isabella stjäl showen – på nyårstaffel för första gången",
+      "url": "https://www.svenskdam.se/kungligt/prinsessan-isabella-stjal-showen-pa-nyarstaffel-for-forsta-gangen/11783420",
+      "date": "1/1/2027",
+      "publishedAt": "2027-01-01T20:58:24+01:00",
       "type": "Kungligt",
-      "firstSeenAt": "2026-12-30T09:46:03.778Z",
-      "titleVi": "Siêu năm hoàng gia 2027 - đây là tất cả những gì bạn cần biết!"
+      "firstSeenAt": "2027-01-01T21:50:14.199Z",
+      "titleVi": "",
+      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
     },
     {
       "id": "https://www.svenskdam.se/kungligt/flaggan-pa-stockholms-slott-pa-halv-stang-hovet-bekraftar-situationen/11781589",
@@ -1076,26 +1088,26 @@
       "titleVi": "Quyết định của Gustaf Hammarsten – sau sự hỗn loạn của đếm ngược"
     },
     {
-      "id": "https://www.svenskdam.se/kungligt/norska-folkets-dom-mot-kungafamiljen-efter-tuffa-aret/11780365",
+      "id": "https://www.svenskdam.se/kungligt/estelles-lattnad-efter-beskedet-pa-campus-manilla-nu-slipper-hon/11783080",
       "source": "svenskdam",
-      "title": "Norska folkets dom mot kungafamiljen – efter tuffa året",
-      "url": "https://www.svenskdam.se/kungligt/norska-folkets-dom-mot-kungafamiljen-efter-tuffa-aret/11780365",
-      "date": "28/12/2026",
-      "publishedAt": "2026-12-28T19:00:00+01:00",
+      "title": "Prinsessan Estelles lättnad efter beskedet på Campus Manilla – nu slipper hon",
+      "url": "https://www.svenskdam.se/kungligt/estelles-lattnad-efter-beskedet-pa-campus-manilla-nu-slipper-hon/11783080",
+      "date": "1/1/2027",
+      "publishedAt": "2027-01-01T14:00:00+01:00",
       "type": "Kungligt",
-      "firstSeenAt": "2026-12-28T23:54:33.624Z",
-      "titleVi": "Phán quyết của người dân Na Uy đối với hoàng gia – sau một năm khó khăn"
+      "firstSeenAt": "2027-01-01T15:37:57.981Z",
+      "titleVi": "Công chúa Estelle nhẹ nhõm sau thông báo tại Khu học xá Manilla – giờ đây cô không phải chịu đựng nữa"
     },
     {
-      "id": "https://www.svenskdam.se/kungligt/oroliga-bilderna-pa-kungen-far-alla-att-undra-samma-sak/11780820",
+      "id": "https://www.svenskdam.se/kungligt/kungafamiljens-nyarsbild-skal/11782774",
       "source": "svenskdam",
-      "title": "Oroliga bilderna på kungen – får alla att undra samma sak",
-      "url": "https://www.svenskdam.se/kungligt/oroliga-bilderna-pa-kungen-far-alla-att-undra-samma-sak/11780820",
-      "date": "29/12/2026",
-      "publishedAt": "2026-12-29T08:00:00+01:00",
+      "title": "Kungafamiljens nyårshälsning – se underbara videon här!",
+      "url": "https://www.svenskdam.se/kungligt/kungafamiljens-nyarsbild-skal/11782774",
+      "date": "31/12/2026",
+      "publishedAt": "2026-12-31T12:34:33+01:00",
       "type": "Kungligt",
-      "firstSeenAt": "2026-12-29T15:00:20.144Z",
-      "titleVi": "Những hình ảnh đáng lo ngại của nhà vua – khiến ai cũng thắc mắc giống nhau"
+      "firstSeenAt": "2026-12-31T18:56:46.834Z",
+      "titleVi": "Lời chúc mừng năm mới của Hoàng gia – xem video tuyệt vời tại đây!"
     },
     {
       "id": "https://www.svenskdam.se/kungligt/johan-t-lindwall-sa-blir-nasta-ar-for-kungafamiljen/11776961",
@@ -1107,28 +1119,6 @@
       "type": "Kungligt",
       "firstSeenAt": "2026-12-24T14:51:09.594Z",
       "titleVi": "Johan T Lindwall trong siêu năm hoàng gia 2027: \"Hãy mang nó lên\""
-    },
-    {
-      "id": "https://www.svenskdam.se/kungligt/bakom-kulisserna-hos-victoria-och-daniel-unika-inblicken/11779759",
-      "source": "svenskdam",
-      "title": "Bakom kulisserna hos Victoria och Daniel – unika inblicken",
-      "url": "https://www.svenskdam.se/kungligt/bakom-kulisserna-hos-victoria-och-daniel-unika-inblicken/11779759",
-      "date": "28/12/2026",
-      "publishedAt": "2026-12-28T16:00:00+01:00",
-      "type": "Kungligt",
-      "firstSeenAt": "2026-12-28T23:54:33.624Z",
-      "titleVi": "Hậu trường cuộc sống của Victoria và Daniel – cái nhìn độc đáo"
-    },
-    {
-      "id": "https://www.svenskdam.se/kungligt/historien-bakom-silvias-tradition-med-barnbarnen-maktigt/11779605",
-      "source": "svenskdam",
-      "title": "Historien bakom Silvias tradition med barnbarnen: \"Mäktigt\"",
-      "url": "https://www.svenskdam.se/kungligt/historien-bakom-silvias-tradition-med-barnbarnen-maktigt/11779605",
-      "date": "28/12/2026",
-      "publishedAt": "2026-12-28T11:00:00+01:00",
-      "type": "Kungligt",
-      "firstSeenAt": "2026-12-28T14:17:25.040Z",
-      "titleVi": "Câu chuyện đằng sau truyền thống của Hoàng hậu Silvia với các cháu: \"Thật tuyệt vời\""
     },
     {
       "id": "https://www.svenskdam.se/kungligt/modetrenderna-som-brot-monstret-drottning-marys-mest-overraskande-looks-2026/11776909",
@@ -1153,6 +1143,18 @@
       "titleVi": "Được mời tham dự bữa tiệc Giáng sinh riêng tư của Hoàng gia - Danh sách đóng gói bí mật được tiết lộ"
     },
     {
+      "id": "https://www.svenskdam.se/noje/tv4s-nya-besked-med-succeprogrammet-avslojar-forandringen/11782599",
+      "source": "svenskdam",
+      "title": "TV4:s nya besked med succéprogrammet – avslöjar förändringen",
+      "url": "https://www.svenskdam.se/noje/tv4s-nya-besked-med-succeprogrammet-avslojar-forandringen/11782599",
+      "date": "1/1/2027",
+      "publishedAt": "2027-01-01T22:00:00+01:00",
+      "type": "Nöje",
+      "firstSeenAt": "2027-01-01T21:50:14.199Z",
+      "titleVi": "",
+      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
+    },
+    {
       "id": "https://www.svenskdam.se/noje/lars-lerin-har-bestamt-sig-bryter-upp-med-gamla-utmaning/11782865",
       "source": "svenskdam",
       "title": "Lars Lerin har bestämt sig – bryter upp med gamla: ”Utmaning”",
@@ -1162,17 +1164,6 @@
       "type": "Nöje",
       "firstSeenAt": "2027-01-01T15:37:57.981Z",
       "titleVi": "Lars Lerin đã quyết định – chia tay với cái cũ: \"Thử thách\""
-    },
-    {
-      "id": "https://www.svenskdam.se/kungligt/estelles-lattnad-efter-beskedet-pa-campus-manilla-nu-slipper-hon/11783080",
-      "source": "svenskdam",
-      "title": "Prinsessan Estelles lättnad efter beskedet på Campus Manilla – nu slipper hon",
-      "url": "https://www.svenskdam.se/kungligt/estelles-lattnad-efter-beskedet-pa-campus-manilla-nu-slipper-hon/11783080",
-      "date": "1/1/2027",
-      "publishedAt": "2027-01-01T14:00:00+01:00",
-      "type": "Kungligt",
-      "firstSeenAt": "2027-01-01T15:37:57.981Z",
-      "titleVi": "Công chúa Estelle nhẹ nhõm sau thông báo tại Khu học xá Manilla – giờ đây cô không phải chịu đựng nữa"
     },
     {
       "id": "https://www.svenskdam.se/noje/har-tvingas-svt-reportern-lamna-mitt-i-sandning-markliga-scenerna/11782424",
@@ -1287,13 +1278,14 @@
     {
       "id": "https://www.svenskdam.se/noje/runar-sogaard-ryter-ifran-barska-orden-efter-carolas-diss/11782097",
       "source": "svenskdam",
-      "title": "Runar Sögaard ryter ifrån – bärska orden efter Carolas diss",
+      "title": "Runar Sögaard ryter ifrån – barska orden efter Carolas diss",
       "url": "https://www.svenskdam.se/noje/runar-sogaard-ryter-ifran-barska-orden-efter-carolas-diss/11782097",
       "date": "31/12/2026",
       "publishedAt": "2026-12-31T09:00:00+01:00",
       "type": "Nöje",
       "firstSeenAt": "2026-12-31T11:27:23.334Z",
-      "titleVi": "Runar Sögaard gầm lên - chịu lời sau lời phản bác của Carola"
+      "titleVi": "",
+      "translationError": "Google HTTP 429 Too Many Requests; MyMemory HTTP 429 Too Many Requests"
     },
     {
       "id": "https://www.svenskdam.se/kungligt/kates-stenharda-markering-mot-meghan-markle-i-nya-videon/11782523",
@@ -1351,15 +1343,15 @@
       "titleVi": "Nỗi đau buồn của Casper Janebrink – người mẹ qua đời vào đêm biểu tình ngồi"
     },
     {
-      "id": "https://www.svenskdam.se/noje/pernilla-wahlgren-har-lamnat-christian-bauer-nu-bryter-han-tystnaden/11782260",
+      "id": "https://www.svenskdam.se/kungligt/kungliga-superaret-2027-har-ar-allt-du-behover-veta/11691579",
       "source": "svenskdam",
-      "title": "Pernilla Wahlgren har lämnat Christian Bauer – nu bryter han tystnaden",
-      "url": "https://www.svenskdam.se/noje/pernilla-wahlgren-har-lamnat-christian-bauer-nu-bryter-han-tystnaden/11782260",
+      "title": "Kungliga superåret 2027 – här är allt du behöver veta!",
+      "url": "https://www.svenskdam.se/kungligt/kungliga-superaret-2027-har-ar-allt-du-behover-veta/11691579",
       "date": "30/12/2026",
-      "publishedAt": "2026-12-30T17:00:00+01:00",
-      "type": "Nöje",
-      "firstSeenAt": "2026-12-30T17:28:24.220Z",
-      "titleVi": "Pernilla Wahlgren đã rời bỏ Christian Bauer - giờ anh ấy phá vỡ sự im lặng"
+      "publishedAt": "2026-12-30T08:00:00+01:00",
+      "type": "Kungligt",
+      "firstSeenAt": "2026-12-30T09:46:03.778Z",
+      "titleVi": "Siêu năm hoàng gia 2027 - đây là tất cả những gì bạn cần biết!"
     },
     {
       "id": "https://www.svenskdam.se/noje/anders-pihlblad-bekraftar-flytten-utan-henrik-mots-av-fragor/11781669",
@@ -1393,6 +1385,17 @@
       "type": "Kungligt",
       "firstSeenAt": "2026-12-29T21:49:54.910Z",
       "titleVi": "Lời nhắn lo lắng gửi Hoàng tử Daniel - từ Ockelbo yêu dấu"
+    },
+    {
+      "id": "https://www.svenskdam.se/noje/pernilla-wahlgren-har-lamnat-christian-bauer-nu-bryter-han-tystnaden/11782260",
+      "source": "svenskdam",
+      "title": "Pernilla Wahlgren har lämnat Christian Bauer – nu bryter han tystnaden",
+      "url": "https://www.svenskdam.se/noje/pernilla-wahlgren-har-lamnat-christian-bauer-nu-bryter-han-tystnaden/11782260",
+      "date": "30/12/2026",
+      "publishedAt": "2026-12-30T17:00:00+01:00",
+      "type": "Nöje",
+      "firstSeenAt": "2026-12-30T17:28:24.220Z",
+      "titleVi": "Pernilla Wahlgren đã rời bỏ Christian Bauer - giờ anh ấy phá vỡ sự im lặng"
     },
     {
       "id": "https://www.svenskdam.se/kungligt/nya-beslutet-for-ingrid-alexandra-ar-som-man-trott/11782005",
